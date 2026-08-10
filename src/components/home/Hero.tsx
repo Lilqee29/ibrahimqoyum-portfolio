@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import Link from "next/link";
+import { ArrowDown, Play, Sparkles, Zap } from "lucide-react";
 import Button from "@/components/shared/Button";
 
 export default function Hero() {
@@ -13,13 +14,11 @@ export default function Hero() {
   const decorRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    // Check for reduced motion
     const prefersReducedMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)"
     ).matches;
 
     if (prefersReducedMotion) {
-      // Just show everything without animation
       [nameRef, taglineRef, subtitleRef, ctaRef, decorRef].forEach((ref) => {
         if (ref.current) {
           ref.current.style.opacity = "1";
@@ -29,60 +28,20 @@ export default function Hero() {
       return;
     }
 
-    // Dynamic import GSAP
     import("gsap").then(({ gsap }) => {
       const tl = gsap.timeline({ defaults: { ease: "power3.out" } });
 
-      // Set initial states
       gsap.set([nameRef.current, taglineRef.current, subtitleRef.current, ctaRef.current, decorRef.current], {
         opacity: 0,
         y: 40,
       });
 
-      // Staggered entrance
-      tl.to(decorRef.current, {
-        opacity: 1,
-        y: 0,
-        duration: 1,
-      })
-        .to(
-          nameRef.current,
-          {
-            opacity: 1,
-            y: 0,
-            duration: 1.2,
-          },
-          "-=0.6"
-        )
-        .to(
-          taglineRef.current,
-          {
-            opacity: 1,
-            y: 0,
-            duration: 0.8,
-          },
-          "-=0.4"
-        )
-        .to(
-          subtitleRef.current,
-          {
-            opacity: 1,
-            y: 0,
-            duration: 0.8,
-          },
-          "-=0.3"
-        )
-        .to(
-          ctaRef.current,
-          {
-            opacity: 1,
-            y: 0,
-            duration: 0.8,
-          },
-          "-=0.3"
-        );
+      tl.to(decorRef.current, { opacity: 1, y: 0, duration: 1 })
+        .to(nameRef.current, { opacity: 1, y: 0, duration: 1.2 }, "-=0.6")
+        .to(taglineRef.current, { opacity: 1, y: 0, duration: 0.8 }, "-=0.4")
+        .to(subtitleRef.current, { opacity: 1, y: 0, duration: 0.8 }, "-=0.3")
+        .to(ctaRef.current, { opacity: 1, y: 0, duration: 0.8 }, "-=0.3");
 
-      // Floating animation for decoration
       gsap.to(decorRef.current, {
         y: -15,
         duration: 2,
@@ -96,36 +55,52 @@ export default function Hero() {
   return (
     <section
       ref={heroRef}
-      className="min-h-screen flex flex-col items-center justify-center px-6 relative overflow-hidden checkered-bg"
+      className="min-h-screen flex flex-col items-center justify-center px-6 relative overflow-hidden"
     >
-      {/* Background decorations */}
-      <div ref={decorRef} className="absolute inset-0 pointer-events-none">
-        {/* Large burgundy circle */}
-        <div className="absolute -top-32 -right-32 w-96 h-96 bg-burgundy/8 rounded-full blur-3xl" />
-        {/* Gold accent circle */}
-        <div className="absolute bottom-1/4 -left-20 w-72 h-72 bg-racing-gold/10 rounded-full blur-3xl" />
-        {/* Racing stripe */}
-        <div className="absolute top-1/2 left-0 w-full h-px bg-gradient-to-r from-transparent via-burgundy/20 to-transparent" />
-        {/* Decorative dots */}
-        <div className="absolute top-20 right-20 grid grid-cols-3 gap-2 opacity-20">
-          {[...Array(9)].map((_, i) => (
-            <div key={i} className="w-2 h-2 bg-burgundy rounded-full" />
-          ))}
+      {/* F1 Background Image */}
+      <div className="absolute inset-0 z-0">
+        <img
+          src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=1920&q=80"
+          alt=""
+          className="w-full h-full object-cover opacity-10"
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-cream/80 via-cream/90 to-cream" />
+      </div>
+
+      {/* Decorations */}
+      <div ref={decorRef} className="absolute inset-0 pointer-events-none z-10">
+        {/* Racing stripes */}
+        <div className="absolute top-0 left-[15%] w-px h-32 bg-gradient-to-b from-transparent via-burgundy/20 to-transparent" />
+        <div className="absolute top-0 right-[15%] w-px h-32 bg-gradient-to-b from-transparent via-burgundy/20 to-transparent" />
+        
+        {/* F1 car silhouette hint */}
+        <div className="absolute bottom-20 right-10 opacity-5">
+          <svg viewBox="0 0 200 60" fill="currentColor" className="w-64 text-burgundy">
+            <path d="M10 45 Q20 20 50 18 L80 15 Q100 12 120 15 L150 18 Q180 20 190 30 L195 35 Q198 40 195 42 L185 44 Q170 46 160 45 L140 43 Q120 42 100 42 Q80 42 60 43 L40 45 Q25 46 15 44 L10 42 Q8 40 10 45Z M30 40 A8 8 0 1 1 30 40.01Z M170 38 A8 8 0 1 1 170 38.01Z"/>
+          </svg>
         </div>
-        {/* Speed lines */}
-        <div className="absolute bottom-32 left-10 space-y-2 opacity-10">
-          {[...Array(3)].map((_, i) => (
-            <div
-              key={i}
-              className="h-px bg-gradient-to-r from-burgundy to-transparent"
-              style={{ width: `${60 + i * 30}px` }}
-            />
+
+        {/* Floating elements */}
+        <div className="absolute top-32 left-10 text-burgundy/10">
+          <Sparkles size={40} />
+        </div>
+        <div className="absolute bottom-40 left-20 text-racing-gold/10">
+          <Zap size={32} />
+        </div>
+        <div className="absolute top-40 right-20 text-neon-amber/10">
+          <Play size={36} />
+        </div>
+
+        {/* Grid dots */}
+        <div className="absolute top-24 right-16 grid grid-cols-4 gap-3 opacity-15">
+          {[...Array(16)].map((_, i) => (
+            <div key={i} className="w-1.5 h-1.5 bg-burgundy rounded-full" />
           ))}
         </div>
       </div>
 
       {/* Content */}
-      <div className="relative z-10 max-w-5xl mx-auto text-center">
+      <div className="relative z-20 max-w-5xl mx-auto text-center">
         {/* Handwritten intro */}
         <p
           ref={taglineRef}
@@ -134,7 +109,7 @@ export default function Hero() {
           Hey, how you dey? 👋
         </p>
 
-        {/* Main name - big and bold */}
+        {/* Main name */}
         <h1
           ref={nameRef}
           className="font-[family-name:var(--font-playfair)] text-6xl md:text-8xl lg:text-9xl font-bold mb-8 leading-[0.9] tracking-tight"
@@ -147,65 +122,56 @@ export default function Hero() {
         {/* Tagline */}
         <p
           ref={subtitleRef}
-          className="text-xl md:text-2xl text-deep-wine/80 mb-4 max-w-2xl mx-auto leading-relaxed"
+          className="text-xl md:text-2xl text-deep-wine/80 mb-6 max-w-2xl mx-auto leading-relaxed"
         >
           I dey build digital things wey actually work.
         </p>
 
-        {/* Skills badges */}
-        <div className="flex flex-wrap justify-center gap-3 mb-10">
-          {[
-            { label: "Web Design", color: "bg-burgundy" },
-            { label: "Video Editing", color: "bg-racing-gold" },
-            { label: "AI Automation", color: "bg-neon-amber" },
-          ].map((skill) => (
-            <span
-              key={skill.label}
-              className={`${skill.color} text-cream px-5 py-2 rounded-full text-sm font-medium`}
-            >
-              {skill.label}
-            </span>
-          ))}
-        </div>
+        {/* Skills with icons */}
+        <div ref={ctaRef} className="flex flex-col items-center gap-6">
+          <div className="flex flex-wrap justify-center gap-3">
+            {[
+              { label: "Web Design", icon: <Sparkles size={16} />, color: "bg-burgundy" },
+              { label: "Video Editing", icon: <Play size={16} />, color: "bg-racing-gold" },
+              { label: "AI Automation", icon: <Zap size={16} />, color: "bg-neon-amber" },
+            ].map((skill) => (
+              <span
+                key={skill.label}
+                className={`${skill.color} text-cream px-5 py-2.5 rounded-full text-sm font-medium flex items-center gap-2`}
+              >
+                {skill.icon}
+                {skill.label}
+              </span>
+            ))}
+          </div>
 
-        {/* CTA buttons */}
-        <div ref={ctaRef} className="flex flex-col sm:flex-row gap-4 justify-center">
-          <Link href="/works">
-            <Button size="lg" className="min-w-[200px]">
-              See Wetin I Don Create
-            </Button>
-          </Link>
-          <Link href="/services">
-            <Button variant="secondary" size="lg" className="min-w-[200px]">
-              You Need This
-            </Button>
-          </Link>
-        </div>
+          {/* CTA buttons */}
+          <div className="flex flex-col sm:flex-row gap-4">
+            <Link href="/works">
+              <Button size="lg" className="min-w-[220px]">
+                See Wetin I Don Create
+              </Button>
+            </Link>
+            <Link href="/services">
+              <Button variant="secondary" size="lg" className="min-w-[220px]">
+                You Need This
+              </Button>
+            </Link>
+          </div>
 
-        {/* Handwritten note */}
-        <p className="font-[family-name:var(--font-caveat)] text-lg text-racing-gold mt-12 animate-float">
-          * Web • Video • AI • All in one place
-        </p>
+          {/* Handwritten note */}
+          <p className="font-[family-name:var(--font-caveat)] text-lg text-racing-gold animate-float">
+            * Web • Video • AI • All in one place
+          </p>
+        </div>
       </div>
 
       {/* Scroll indicator */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce">
+      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce z-20">
         <span className="font-[family-name:var(--font-caveat)] text-sm text-burgundy/50">
           Scroll down
         </span>
-        <svg
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="2"
-          className="w-5 h-5 text-burgundy/50"
-        >
-          <path
-            d="M19 14l-7 7m0 0l-7-7m7 7V3"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          />
-        </svg>
+        <ArrowDown size={20} className="text-burgundy/50" />
       </div>
     </section>
   );

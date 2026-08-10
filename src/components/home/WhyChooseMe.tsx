@@ -1,31 +1,36 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { Zap, Bot, MapPin, Film } from "lucide-react";
 
 const reasons = [
   {
     number: "01",
     title: "One-shot, no drama",
     description: "€1,000 and everything dey set. No hidden fees, no long contracts.",
-    icon: "⚡",
+    icon: <Zap size={24} />,
+    image: "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=400&q=80",
   },
   {
     number: "02",
     title: "24/7 AI support",
     description: "Chatbot wey dey answer your customers while you dey sleep.",
-    icon: "🤖",
+    icon: <Bot size={24} />,
+    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&q=80",
   },
   {
     number: "03",
     title: "Local SEO magic",
     description: "Google Business Profile wey go make dem find you for Rennes.",
-    icon: "📍",
+    icon: <MapPin size={24} />,
+    image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400&q=80",
   },
   {
     number: "04",
     title: "Video + Web combo",
     description: "No be everybody fit do both. I fit handle your entire digital presence.",
-    icon: "🎬",
+    icon: <Film size={24} />,
+    image: "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=400&q=80",
   },
 ];
 
@@ -74,13 +79,14 @@ export default function WhyChooseMe() {
 
   return (
     <section ref={sectionRef} className="py-28 px-6 bg-burgundy text-cream relative overflow-hidden">
-      {/* Background decoration */}
+      {/* Background */}
       <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-0 right-0 w-96 h-96 bg-racing-gold/5 rounded-full blur-3xl" />
-        <div className="absolute bottom-0 left-0 w-72 h-72 bg-cream/5 rounded-full blur-3xl" />
-        {/* Racing stripes */}
-        <div className="absolute top-0 left-1/4 w-px h-full bg-cream/5" />
-        <div className="absolute top-0 right-1/4 w-px h-full bg-cream/5" />
+        <img
+          src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=1920&q=80"
+          alt=""
+          className="w-full h-full object-cover opacity-10"
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-burgundy/90 via-burgundy to-burgundy/90" />
       </div>
 
       <div className="max-w-6xl mx-auto relative z-10">
@@ -103,24 +109,40 @@ export default function WhyChooseMe() {
               ref={(el) => { itemsRef.current[index] = el; }}
               className="opacity-0 translate-y-8 transition-all duration-700 ease-out"
             >
-              <div className="glass-card-dark rounded-2xl p-6 h-full group hover:shadow-xl hover:shadow-racing-gold/10 transition-all duration-300 hover:-translate-y-2 border border-cream/10">
-                {/* Number */}
-                <span className="font-[family-name:var(--font-playfair)] text-5xl font-bold text-cream/10 group-hover:text-racing-gold/30 transition-colors">
-                  {reason.number}
-                </span>
+              <div className="glass-card-dark rounded-2xl overflow-hidden h-full group hover:shadow-xl hover:shadow-racing-gold/10 transition-all duration-300 hover:-translate-y-2 border border-cream/10">
+                {/* Image */}
+                <div className="aspect-video relative overflow-hidden">
+                  <img
+                    src={reason.image}
+                    alt={reason.title}
+                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-burgundy/80 to-transparent" />
+                  {/* Number overlay */}
+                  <div className="absolute bottom-2 left-3">
+                    <span className="font-[family-name:var(--font-playfair)] text-4xl font-bold text-cream/20 group-hover:text-racing-gold/40 transition-colors">
+                      {reason.number}
+                    </span>
+                  </div>
+                </div>
 
-                {/* Icon */}
-                <div className="text-4xl mb-4">{reason.icon}</div>
+                {/* Content */}
+                <div className="p-5">
+                  {/* Icon */}
+                  <div className="text-racing-gold mb-3 group-hover:scale-110 transition-transform">
+                    {reason.icon}
+                  </div>
 
-                {/* Title */}
-                <h3 className="font-[family-name:var(--font-playfair)] text-xl font-bold mb-2 group-hover:text-racing-gold transition-colors">
-                  {reason.title}
-                </h3>
+                  {/* Title */}
+                  <h3 className="font-[family-name:var(--font-playfair)] text-xl font-bold mb-2 group-hover:text-racing-gold transition-colors">
+                    {reason.title}
+                  </h3>
 
-                {/* Description */}
-                <p className="text-cream/70 text-sm leading-relaxed">
-                  {reason.description}
-                </p>
+                  {/* Description */}
+                  <p className="text-cream/70 text-sm leading-relaxed">
+                    {reason.description}
+                  </p>
+                </div>
               </div>
             </div>
           ))}
@@ -129,7 +151,7 @@ export default function WhyChooseMe() {
         {/* Bottom quote */}
         <div className="text-center mt-16">
           <p className="font-[family-name:var(--font-caveat)] text-2xl text-racing-gold">
-            "You need this. I fit deliver." 🔥
+            &ldquo;You need this. I fit deliver.&rdquo; 🔥
           </p>
         </div>
       </div>

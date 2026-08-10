@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import Link from "next/link";
+import { ExternalLink, ArrowRight } from "lucide-react";
 import Button from "@/components/shared/Button";
 
 const featuredProjects = [
@@ -10,7 +11,7 @@ const featuredProjects = [
     title: "[PROJECT NAME]",
     category: "Web Design",
     description: "Landing page wey convert like madness",
-    image: "/illustrations/placeholder.jpg",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
     color: "bg-burgundy",
   },
   {
@@ -18,7 +19,7 @@ const featuredProjects = [
     title: "[PROJECT NAME]",
     category: "Video Editing",
     description: "Brand video wey dey tell story",
-    image: "/illustrations/placeholder.jpg",
+    image: "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=600&q=80",
     color: "bg-racing-gold",
   },
   {
@@ -26,7 +27,7 @@ const featuredProjects = [
     title: "[PROJECT NAME]",
     category: "AI Automation",
     description: "AI chatbot wey dey answer customers 24/7",
-    image: "/illustrations/placeholder.jpg",
+    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&q=80",
     color: "bg-neon-amber",
   },
 ];
@@ -75,8 +76,18 @@ export default function FeaturedWork() {
   }, []);
 
   return (
-    <section ref={sectionRef} className="py-28 px-6 bg-cream relative">
-      <div className="max-w-6xl mx-auto">
+    <section ref={sectionRef} className="py-28 px-6 bg-cream relative overflow-hidden">
+      {/* Background decoration */}
+      <div className="absolute inset-0 pointer-events-none">
+        <img
+          src="https://images.unsplash.com/photo-1504215680853-026ed2a45def?w=1920&q=80"
+          alt=""
+          className="w-full h-full object-cover opacity-5"
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-cream via-cream/95 to-cream" />
+      </div>
+
+      <div className="max-w-6xl mx-auto relative z-10">
         {/* Section header */}
         <div className="text-center mb-16">
           <p className="font-[family-name:var(--font-caveat)] text-xl text-racing-gold mb-3">
@@ -88,7 +99,7 @@ export default function FeaturedWork() {
           <div className="w-20 h-1 bg-gradient-to-r from-burgundy to-racing-gold mx-auto rounded-full" />
         </div>
 
-        {/* Projects preview */}
+        {/* Projects grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
           {featuredProjects.map((project, index) => (
             <div
@@ -96,32 +107,39 @@ export default function FeaturedWork() {
               ref={(el) => { cardsRef.current[index] = el; }}
               className="opacity-0 -translate-x-8 transition-all duration-700 ease-out"
             >
-              <div className="glass-card rounded-2xl overflow-hidden group hover:shadow-xl hover:shadow-burgundy/10 transition-all duration-300 hover:-translate-y-2">
-                {/* Image placeholder */}
-                <div className="aspect-video bg-burgundy/5 relative overflow-hidden">
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <span className="text-burgundy/20 text-4xl font-[family-name:var(--font-playfair)]">
-                      {String(index + 1).padStart(2, "0")}
+              <div className="glass-card rounded-2xl overflow-hidden group hover:shadow-xl hover:shadow-burgundy/10 transition-all duration-300 hover:-translate-y-2 h-full">
+                {/* Image */}
+                <div className="aspect-video relative overflow-hidden">
+                  <img
+                    src={project.image}
+                    alt={project.title}
+                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-burgundy/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                  {/* Hover overlay */}
+                  <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    <div className="bg-cream/90 p-3 rounded-full">
+                      <ExternalLink size={20} className="text-burgundy" />
+                    </div>
+                  </div>
+                  {/* Category badge */}
+                  <div className="absolute top-4 left-4">
+                    <span className={`${project.color} text-cream px-3 py-1 rounded-full text-xs font-medium`}>
+                      {project.category}
                     </span>
                   </div>
-                  {/* Hover overlay */}
-                  <div className="absolute inset-0 bg-burgundy/0 group-hover:bg-burgundy/10 transition-all duration-300" />
                 </div>
 
                 {/* Content */}
                 <div className="p-6">
-                  <div className="flex items-center gap-2 mb-3">
-                    <span className={`${project.color} text-cream px-3 py-1 rounded-full text-xs font-medium`}>
-                      {project.category}
-                    </span>
-                    <span className="font-[family-name:var(--font-caveat)] text-sm text-racing-gold opacity-0 group-hover:opacity-100 transition-opacity">
-                      🔥
-                    </span>
-                  </div>
                   <h3 className="font-[family-name:var(--font-playfair)] text-xl font-bold text-burgundy mb-2">
                     {project.title}
                   </h3>
-                  <p className="text-deep-wine/60 text-sm">{project.description}</p>
+                  <p className="text-deep-wine/60 text-sm mb-4">{project.description}</p>
+                  <div className="flex items-center gap-2 text-burgundy group-hover:text-racing-gold transition-colors">
+                    <span className="text-sm font-medium">View project</span>
+                    <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
+                  </div>
                 </div>
               </div>
             </div>
@@ -132,7 +150,7 @@ export default function FeaturedWork() {
         <div className="text-center">
           <Link href="/works">
             <Button variant="secondary" size="lg">
-              View All Projects →
+              View All Projects
             </Button>
           </Link>
         </div>
