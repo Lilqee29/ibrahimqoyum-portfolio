@@ -9,6 +9,7 @@
   --color-soft-rose: #E8B4B8;
   --color-off-white: #FAF9F6;
   --color-deep-wine: #4A0012;
+  --color-warm-black: #1A0A0A;
 
   /* Fonts */
   --font-playfair: var(--font-playfair-display);
@@ -26,17 +27,18 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-helvetica);
+  overflow-x: hidden;
 }
 
 /* Selection color */
 ::selection {
-  background: rgba(128, 0, 32, 0.2);
+  background: rgba(128, 0, 32, 0.3);
   color: #4A0012;
 }
 
 /* Scrollbar styling */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 6px;
 }
 
 ::-webkit-scrollbar-track {
@@ -45,7 +47,7 @@ body {
 
 ::-webkit-scrollbar-thumb {
   background: #800020;
-  border-radius: 4px;
+  border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
@@ -54,10 +56,153 @@ body {
 
 /* Glass card utility */
 .glass-card {
-  background: rgba(255, 253, 208, 0.1);
-  border: 1px solid rgba(128, 0, 32, 0.2);
-  backdrop-filter: blur(10px);
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  background: rgba(255, 253, 208, 0.4);
+  border: 1px solid rgba(128, 0, 32, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow:
+    0 8px 32px rgba(128, 0, 32, 0.08),
+    inset 0 1px 0 rgba(255, 253, 208, 0.5);
+}
+
+.glass-card-dark {
+  background: rgba(128, 0, 32, 0.85);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow:
+    0 8px 32px rgba(128, 0, 32, 0.3),
+    inset 0 1px 0 rgba(255, 253, 208, 0.1);
+}
+
+/* Racing stripe accent */
+.racing-stripe {
+  position: relative;
+}
+
+.racing-stripe::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, #800020, #D4AF37);
+  border-radius: 2px;
+}
+
+/* Text gradient */
+.text-gradient {
+  background: linear-gradient(135deg, #800020 0%, #D4AF37 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Animated underline */
+.animated-underline {
+  position: relative;
+  display: inline-block;
+}
+
+.animated-underline::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #800020, #D4AF37);
+  transition: width 0.3s ease;
+}
+
+.animated-underline:hover::after {
+  width: 100%;
+}
+
+/* Floating animation */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Pulse glow */
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(128, 0, 32, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(212, 175, 55, 0.3);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* Slide up animation */
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.8s ease-out forwards;
+}
+
+/* Fade in */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.6s ease-out forwards;
+}
+
+/* Scale in */
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-scale-in {
+  animation: scale-in 0.5s ease-out forwards;
+}
+
+/* Checkered flag pattern */
+.checkered-bg {
+  background-image:
+    linear-gradient(45deg, rgba(128, 0, 32, 0.03) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(128, 0, 32, 0.03) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(128, 0, 32, 0.03) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(128, 0, 32, 0.03) 75%);
+  background-size: 20px 20px;
+  background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
 }
 
 /* Reduced motion */

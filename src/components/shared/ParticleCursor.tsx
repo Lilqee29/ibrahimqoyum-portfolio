@@ -16,7 +16,6 @@ interface Particle {
 export default function ParticleCursor() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const particles = useRef<Particle[]>([]);
-  const mouse = useRef({ x: 0, y: 0 });
   const animationFrame = useRef<number>(0);
 
   useEffect(() => {
@@ -35,32 +34,40 @@ export default function ParticleCursor() {
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
 
-    // Set canvas size
+    // Set canvas size with DPI scaling
     const resize = () => {
-      canvas.width = window.innerWidth;
-      canvas.height = window.innerHeight;
+      const dpr = window.devicePixelRatio || 1;
+      canvas.width = window.innerWidth * dpr;
+      canvas.height = window.innerHeight * dpr;
+      canvas.style.width = `${window.innerWidth}px`;
+      canvas.style.height = `${window.innerHeight}px`;
+      ctx.scale(dpr, dpr);
     };
     resize();
     window.addEventListener("resize", resize);
 
-    // Colors
+    // Colors - warm palette
     const colors = ["#800020", "#D4AF37", "#FF9F1C", "#E8B4B8"];
 
-    // Mouse tracking
+    // Mouse tracking with smoothing
+    let mouseX = 0;
+    let mouseY = 0;
+
     const handleMouseMove = (e: MouseEvent) => {
-      mouse.current = { x: e.clientX, y: e.clientY };
+      mouseX = e.clientX;
+      mouseY = e.clientY;
 
       // Add particles on move
       for (let i = 0; i < 2; i++) {
         particles.current.push({
-          x: e.clientX,
-          y: e.clientY,
-          vx: (Math.random() - 0.5) * 2,
-          vy: (Math.random() - 0.5) * 2,
+          x: mouseX + (Math.random() - 0.5) * 10,
+          y: mouseY + (Math.random() - 0.5) * 10,
+          vx: (Math.random() - 0.5) * 1.5,
+          vy: (Math.random() - 0.5) * 1.5,
           life: 0,
-          maxLife: 30 + Math.random() * 20,
+          maxLife: 40 + Math.random() * 30,
           color: colors[Math.floor(Math.random() * colors.length)],
-          size: 2 + Math.random() * 3,
+          size: 2 + Math.random() * 4,
         });
       }
     };
@@ -69,32 +76,41 @@ export default function ParticleCursor() {
 
     // Animation loop
     const animate = () => {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
 
       // Update and draw particles
       particles.current = particles.current.filter((p) => {
         p.life++;
         p.x += p.vx;
         p.y += p.vy;
-        p.vx *= 0.98;
-        p.vy *= 0.98;
+        p.vx *= 0.97;
+        p.vy *= 0.97;
 
         const alpha = 1 - p.life / p.maxLife;
         if (alpha <= 0) return false;
 
+        // Draw particle with glow
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.size * alpha, 0, Math.PI * 2);
         ctx.fillStyle = p.color;
-        ctx.globalAlpha = alpha * 0.6;
+        ctx.globalAlpha = alpha * 0.5;
         ctx.fill();
+
+        // Add subtle glow
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.size * alpha * 2, 0, Math.PI * 2);
+        ctx.fillStyle = p.color;
+        ctx.globalAlpha = alpha * 0.1;
+        ctx.fill();
+
         ctx.globalAlpha = 1;
 
         return true;
       });
 
       // Cap particle count
-      if (particles.current.length > 60) {
-        particles.current = particles.current.slice(-60);
+      if (particles.current.length > 50) {
+        particles.current = particles.current.slice(-50);
       }
 
       animationFrame.current = requestAnimationFrame(animate);

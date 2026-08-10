@@ -10,19 +10,19 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 const Button = forwardRef<HTMLButtonElement, ButtonProps>(
   ({ variant = "primary", size = "md", className = "", children, ...props }, ref) => {
     const baseStyles =
-      "inline-flex items-center justify-center font-medium transition-all duration-200 rounded-lg";
+      "inline-flex items-center justify-center font-medium transition-all duration-300 rounded-xl cursor-pointer relative overflow-hidden";
 
     const variants = {
       primary:
-        "bg-burgundy text-cream hover:bg-neon-amber hover:scale-105 hover:shadow-lg hover:shadow-neon-amber/20",
+        "bg-gradient-to-r from-burgundy to-burgundy/90 text-cream hover:from-burgundy hover:to-racing-gold hover:shadow-lg hover:shadow-burgundy/30 hover:scale-105 active:scale-95",
       secondary:
-        "bg-transparent border-2 border-burgundy text-burgundy hover:bg-burgundy hover:text-cream",
+        "bg-cream/50 border-2 border-burgundy/30 text-burgundy hover:bg-burgundy hover:text-cream hover:border-burgundy hover:shadow-lg hover:shadow-burgundy/20 active:scale-95",
       ghost:
-        "bg-transparent text-burgundy hover:bg-burgundy/10",
+        "bg-transparent text-burgundy hover:bg-burgundy/10 active:scale-95",
     };
 
     const sizes = {
-      sm: "px-4 py-2 text-sm",
+      sm: "px-5 py-2.5 text-sm",
       md: "px-6 py-3 text-base",
       lg: "px-8 py-4 text-lg",
     };
