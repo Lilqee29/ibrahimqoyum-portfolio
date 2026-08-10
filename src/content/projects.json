@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "[PROJECT NAME]",
+    "category": "web",
+    "description": "Landing page wey convert like madness",
+    "image": "/illustrations/placeholder.jpg",
+    "link": "https://example.com"
+  },
+  {
+    "id": 2,
+    "title": "[PROJECT NAME]",
+    "category": "video",
+    "description": "Brand video wey dey tell story",
+    "video": "/videos/placeholder.mp4"
+  },
+  {
+    "id": 3,
+    "title": "[PROJECT NAME]",
+    "category": "ai",
+    "description": "AI chatbot wey dey answer customers 24/7",
+    "image": "/illustrations/placeholder.jpg"
+  },
+  {
+    "id": 4,
+    "title": "[PROJECT NAME]",
+    "category": "branding",
+    "description": "Complete brand identity wey dey shine",
+    "image": "/illustrations/placeholder.jpg"
+  },
+  {
+    "id": 5,
+    "title": "[PROJECT NAME]",
+    "category": "web",
+    "description": "E-commerce site wey dey sell well well",
+    "image": "/illustrations/placeholder.jpg"
+  }
+]
