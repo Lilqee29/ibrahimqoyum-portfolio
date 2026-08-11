@@ -1,155 +1,154 @@
 @import "tailwindcss";
 
 @theme inline {
-  /* Burgundy Cream Palette - Pit Lane Theme */
-  --color-burgundy: #800020;
-  --color-cream: #FFFDD0;
-  --color-racing-gold: #D4AF37;
-  --color-neon-amber: #FF9F1C;
-  --color-soft-rose: #E8B4B8;
-  --color-off-white: #FAF9F6;
-  --color-deep-wine: #4A0012;
-  --color-warm-black: #1A0A0A;
-
+  /* Luxury Color Palette - Researched & Proven */
+  /* Based on: Navy + Cream + Burgundy + Gold (Ralph Lauren / Old Money aesthetic) */
+  
+  /* Primary - Deep Navy (anchors everything) */
+  --color-navy: #0A1628;
+  --color-navy-light: #1A2A44;
+  
+  /* Secondary - Rich Burgundy (sophisticated accent) */
+  --color-burgundy: #6B1D2A;
+  --color-burgundy-deep: #4A0E1C;
+  --color-burgundy-light: #8B2D3E;
+  
+  /* Accent - Champagne Gold (aspirational layer) */
+  --color-gold: #C9A84C;
+  --color-gold-light: #D4B86A;
+  --color-gold-muted: #B89A45;
+  
+  /* Neutrals - Warm Cream & Taupe */
+  --color-cream: #F5F0E8;
+  --color-cream-dark: #E8E0D4;
+  --color-ivory: #FDFBF7;
+  --color-taupe: #A69882;
+  --color-warm-gray: #6B6560;
+  
+  /* Text */
+  --color-text-primary: #1A1614;
+  --color-text-secondary: #4A4540;
+  --color-text-muted: #8A8580;
+  
+  /* Status */
+  --color-success: #2D6A4F;
+  --color-error: #9B2335;
+  
   /* Fonts */
   --font-playfair: var(--font-playfair-display);
-  --font-helvetica: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-inter: var(--font-inter);
   --font-caveat: var(--font-caveat);
 }
 
 /* Base styles */
 :root {
-  --background: #FFFDD0;
-  --foreground: #4A0012;
+  --background: #F5F0E8;
+  --foreground: #1A1614;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-helvetica);
+  font-family: var(--font-inter);
   overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-/* Selection color */
+/* Selection */
 ::selection {
-  background: rgba(128, 0, 32, 0.3);
-  color: #4A0012;
+  background: rgba(107, 29, 42, 0.2);
+  color: #1A1614;
 }
 
-/* Scrollbar styling */
+/* Scrollbar */
 ::-webkit-scrollbar {
   width: 6px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #FAF9F6;
+  background: #F5F0E8;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #800020;
+  background: #6B1D2A;
   border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #D4AF37;
+  background: #C9A84C;
 }
 
-/* Glass card utility */
-.glass-card {
-  background: rgba(255, 253, 208, 0.4);
-  border: 1px solid rgba(128, 0, 32, 0.15);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  box-shadow:
-    0 8px 32px rgba(128, 0, 32, 0.08),
-    inset 0 1px 0 rgba(255, 253, 208, 0.5);
+/* Glass morphism */
+.glass {
+  background: rgba(245, 240, 232, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(201, 168, 76, 0.15);
 }
 
-.glass-card-dark {
-  background: rgba(128, 0, 32, 0.85);
-  border: 1px solid rgba(212, 175, 55, 0.2);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  box-shadow:
-    0 8px 32px rgba(128, 0, 32, 0.3),
-    inset 0 1px 0 rgba(255, 253, 208, 0.1);
-}
-
-/* Racing stripe accent */
-.racing-stripe {
-  position: relative;
-}
-
-.racing-stripe::after {
-  content: "";
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 60px;
-  height: 3px;
-  background: linear-gradient(90deg, #800020, #D4AF37);
-  border-radius: 2px;
+.glass-dark {
+  background: rgba(10, 22, 40, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(201, 168, 76, 0.2);
 }
 
 /* Text gradient */
-.text-gradient {
-  background: linear-gradient(135deg, #800020 0%, #D4AF37 100%);
+.text-gradient-gold {
+  background: linear-gradient(135deg, #C9A84C 0%, #D4B86A 50%, #C9A84C 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
-/* Animated underline */
-.animated-underline {
-  position: relative;
-  display: inline-block;
+.text-gradient-navy {
+  background: linear-gradient(135deg, #0A1628 0%, #1A2A44 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
-.animated-underline::after {
-  content: "";
-  position: absolute;
-  bottom: -2px;
-  left: 0;
-  width: 0;
-  height: 2px;
-  background: linear-gradient(90deg, #800020, #D4AF37);
-  transition: width 0.3s ease;
+/* Luxury border */
+.border-gold {
+  border-color: rgba(201, 168, 76, 0.3);
 }
 
-.animated-underline:hover::after {
-  width: 100%;
+/* Hover effects */
+.hover-gold {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-/* Floating animation */
+.hover-gold:hover {
+  color: #C9A84C;
+  text-shadow: 0 0 20px rgba(201, 168, 76, 0.3);
+}
+
+/* Animations */
 @keyframes float {
-  0%, 100% {
-    transform: translateY(0px);
-  }
-  50% {
-    transform: translateY(-10px);
-  }
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
 }
 
-.animate-float {
-  animation: float 3s ease-in-out infinite;
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
 }
 
-/* Pulse glow */
 @keyframes pulse-glow {
-  0%, 100% {
-    box-shadow: 0 0 20px rgba(128, 0, 32, 0.2);
-  }
-  50% {
-    box-shadow: 0 0 40px rgba(212, 175, 55, 0.3);
-  }
+  0%, 100% { box-shadow: 0 0 20px rgba(201, 168, 76, 0.2); }
+  50% { box-shadow: 0 0 40px rgba(201, 168, 76, 0.4); }
 }
 
-.animate-pulse-glow {
-  animation: pulse-glow 2s ease-in-out infinite;
-}
-
-/* Slide up animation */
-@keyframes slide-up {
+@keyframes fade-in-up {
   from {
     opacity: 0;
     transform: translateY(30px);
@@ -160,49 +159,56 @@ body {
   }
 }
 
-.animate-slide-up {
-  animation: slide-up 0.8s ease-out forwards;
-}
-
-/* Fade in */
-@keyframes fade-in {
+@keyframes slide-in-left {
   from {
     opacity: 0;
+    transform: translateX(-50px);
   }
   to {
     opacity: 1;
+    transform: translateX(0);
   }
 }
 
-.animate-fade-in {
-  animation: fade-in 0.6s ease-out forwards;
+.animate-float { animation: float 3s ease-in-out infinite; }
+.animate-shimmer { 
+  background: linear-gradient(90deg, transparent, rgba(201, 168, 76, 0.3), transparent);
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite; 
+}
+.animate-pulse-glow { animation: pulse-glow 2s ease-in-out infinite; }
+.animate-fade-in-up { animation: fade-in-up 0.8s ease-out forwards; }
+.animate-slide-in-left { animation: slide-in-left 0.8s ease-out forwards; }
+
+/* Racing stripe */
+.racing-stripe {
+  position: relative;
 }
 
-/* Scale in */
-@keyframes scale-in {
-  from {
-    opacity: 0;
-    transform: scale(0.9);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1);
-  }
+.racing-stripe::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(90deg, #6B1D2A, #C9A84C);
+  border-radius: 2px;
 }
 
-.animate-scale-in {
-  animation: scale-in 0.5s ease-out forwards;
+/* Luxury divider */
+.luxury-divider {
+  display: flex;
+  align-items: center;
+  gap: 16px;
 }
 
-/* Checkered flag pattern */
-.checkered-bg {
-  background-image:
-    linear-gradient(45deg, rgba(128, 0, 32, 0.03) 25%, transparent 25%),
-    linear-gradient(-45deg, rgba(128, 0, 32, 0.03) 25%, transparent 25%),
-    linear-gradient(45deg, transparent 75%, rgba(128, 0, 32, 0.03) 75%),
-    linear-gradient(-45deg, transparent 75%, rgba(128, 0, 32, 0.03) 75%);
-  background-size: 20px 20px;
-  background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+.luxury-divider::before,
+.luxury-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(201, 168, 76, 0.4), transparent);
 }
 
 /* Reduced motion */
@@ -217,13 +223,13 @@ body {
   }
 }
 
-/* Particle cursor canvas */
-#particle-canvas {
-  position: fixed;
-  top: 0;
-  left: 0;
+/* Lottie container */
+.lottie-container {
   width: 100%;
   height: 100%;
-  pointer-events: none;
-  z-index: 9999;
+}
+
+.lottie-container svg {
+  width: 100%;
+  height: 100%;
 }

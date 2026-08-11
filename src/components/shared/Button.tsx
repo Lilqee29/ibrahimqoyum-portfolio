@@ -1,24 +1,27 @@
 "use client";
 
-import { ButtonHTMLAttributes, forwardRef } from "react";
+import { ButtonHTMLAttributes, forwardRef, ReactNode } from "react";
 
 interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
-  variant?: "primary" | "secondary" | "ghost";
+  variant?: "gold" | "outline" | "outline-light" | "ghost";
   size?: "sm" | "md" | "lg";
+  children: ReactNode;
 }
 
 const Button = forwardRef<HTMLButtonElement, ButtonProps>(
-  ({ variant = "primary", size = "md", className = "", children, ...props }, ref) => {
+  ({ variant = "gold", size = "md", className = "", children, ...props }, ref) => {
     const baseStyles =
-      "inline-flex items-center justify-center font-medium transition-all duration-300 rounded-xl cursor-pointer relative overflow-hidden";
+      "inline-flex items-center justify-center font-medium transition-all duration-300 rounded-lg cursor-pointer relative overflow-hidden";
 
     const variants = {
-      primary:
-        "bg-gradient-to-r from-burgundy to-burgundy/90 text-cream hover:from-burgundy hover:to-racing-gold hover:shadow-lg hover:shadow-burgundy/30 hover:scale-105 active:scale-95",
-      secondary:
-        "bg-cream/50 border-2 border-burgundy/30 text-burgundy hover:bg-burgundy hover:text-cream hover:border-burgundy hover:shadow-lg hover:shadow-burgundy/20 active:scale-95",
+      gold:
+        "bg-gradient-to-r from-gold to-gold-light text-navy hover:from-gold-light hover:to-gold hover:shadow-lg hover:shadow-gold/30 hover:scale-105 active:scale-95 font-semibold",
+      outline:
+        "bg-transparent border-2 border-gold/40 text-gold hover:bg-gold/10 hover:border-gold hover:shadow-lg hover:shadow-gold/20 active:scale-95",
+      "outline-light":
+        "bg-transparent border-2 border-cream/30 text-cream hover:bg-cream/10 hover:border-cream hover:shadow-lg hover:shadow-cream/20 active:scale-95",
       ghost:
-        "bg-transparent text-burgundy hover:bg-burgundy/10 active:scale-95",
+        "bg-transparent text-gold hover:bg-gold/10 active:scale-95",
     };
 
     const sizes = {
