@@ -162,6 +162,20 @@ h1 .accent{font-size:1.04em}
 .jstep:hover{border-color:var(--lime);color:var(--ink);transform:translateY(-1px)}
 .jarrow{color:var(--dim);font-size:13px}
 
+/* mobile hero — tight rhythm, buttons stacked with clear spacing */
+@media(max-width:759px){
+  .hero{padding-top:var(--f4);padding-bottom:var(--f4)}
+  .hero-badges{gap:8px}
+  .avail,.badge-pill{padding:7px 11px;font-size:12.5px}
+  h1{margin:var(--f3) 0 var(--f2)}
+  .hero-sub{font-size:18px;line-height:1.5;margin-bottom:var(--f3)}
+  .hero-ctas{display:grid;grid-template-columns:1fr;gap:var(--f2)}
+  .hero-ctas .btn{width:100%;min-height:52px;padding:0 var(--f3);font-size:15.5px}
+  .journey{margin-top:var(--f4);padding-top:var(--f3)}
+  .journey-label{margin-bottom:var(--f1)}
+  .demo-sec{padding-top:var(--f4)}
+}
+
 /* ---------- sections ---------- */
 section{padding:var(--f5) 0;scroll-margin-top:118px}
 @media(min-width:760px){section{padding:var(--f5) 0}}
@@ -2123,9 +2137,9 @@ setTimeout(showWelcome,1250);
   intro.from(".hero-badges > *",{y:21,opacity:0,duration:.7,stagger:.09})
     .from("h1 > span",{y:55,opacity:0,duration:.95,stagger:.13},"-=.4")
     .from(".hero-sub",{y:34,opacity:0,duration:.8},"-=.55")
-    .from(".hero-ctas .btn",{y:21,opacity:0,duration:.65,stagger:.09},"-=.5")
-    .from(".journey",{y:21,opacity:0,duration:.7},"-=.4")
-    .from(".hero-ghost",{x:89,opacity:0,duration:1.2},"-=1");
+    .from(".hero-ctas .btn",{y:13,opacity:0,duration:.65,stagger:.09,clearProps:"transform,opacity"},"-=.5")
+    .from(".journey",{y:21,opacity:0,duration:.7,clearProps:"transform,opacity"},"-=.4")
+    .from(".hero-ghost",{x:89,opacity:0,duration:1.2,clearProps:"transform,opacity"},"-=1");
 
   /* pinned hero sequence on desktop; scrub parallax elsewhere */
   var mm=gsap.matchMedia();
@@ -2140,8 +2154,8 @@ setTimeout(showWelcome,1250);
     return function(){};
   });
   mm.add("(max-width: 899px)",function(){
+    /* ghost drifts only — moving h1 opened a gap under the headline on phones */
     gsap.to(".hero-ghost",{xPercent:-22,ease:"none",scrollTrigger:{trigger:"#hero",start:"top top",end:"bottom top",scrub:.5}});
-    gsap.to("h1",{yPercent:-6,opacity:.55,ease:"none",scrollTrigger:{trigger:"#hero",start:"top top",end:"bottom 30%",scrub:.5}});
     return function(){};
   });
 
