@@ -164,11 +164,11 @@ h1 .accent{font-size:1.04em}
 
 /* ---------- sections ---------- */
 section{padding:var(--f5) 0;scroll-margin-top:118px}
-@media(min-width:760px){section{padding:var(--f6) 0}}
+@media(min-width:760px){section{padding:var(--f5) 0}}
 .sec-num{font-family:"JetBrains Mono",monospace;color:var(--lime);font-size:13px;font-weight:700;display:block;margin-bottom:var(--f2)}
 h2{font-size:clamp(34px,6vw,55px);font-weight:800;letter-spacing:-.03em;line-height:1.06}
 h2 .accent{font-size:1.05em}
-.sec-sub{color:var(--mut);font-size:17px;line-height:1.55;max-width:600px;margin:var(--f3) 0 var(--f5);letter-spacing:-.01em}
+.sec-sub{color:var(--mut);font-size:17px;line-height:1.55;max-width:600px;margin:var(--f3) 0 var(--f4);letter-spacing:-.01em}
 
 /* ---------- demo ---------- */
 .demo-sec{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -599,10 +599,10 @@ tr.fresh td,.mission.fresh{animation:flash 1.6s ease;border-radius:8px}
       </div>
 
       <div class="ops-strip">
-        <div class="ops"><div class="num"><span class="count-num" data-count="4">0</span></div><div class="lbl" id="ops-svc-lbl">Services listed &amp; bookable</div></div>
-        <div class="ops"><div class="num"><span class="count-num" data-count="24">0</span>/7</div><div class="lbl" data-i18n="ops_cover">AI concierge answering</div></div>
-        <div class="ops"><div class="num"><span class="count-num" data-count="2">0</span></div><div class="lbl" data-i18n="ops_lang">Languages — FR / EN</div></div>
-        <div class="ops"><div class="num"><span class="count-num" data-count="3">0</span></div><div class="lbl" data-i18n="ops_roles">Portal roles &amp; permissions</div></div>
+        <div class="ops"><div class="num"><span class="count-num" data-count="4">4</span></div><div class="lbl" id="ops-svc-lbl">Services listed &amp; bookable</div></div>
+        <div class="ops"><div class="num"><span class="count-num" data-count="24">24</span>/7</div><div class="lbl" data-i18n="ops_cover">AI concierge answering</div></div>
+        <div class="ops"><div class="num"><span class="count-num" data-count="2">2</span></div><div class="lbl" data-i18n="ops_lang">Languages — FR / EN</div></div>
+        <div class="ops"><div class="num"><span class="count-num" data-count="3">3</span></div><div class="lbl" data-i18n="ops_roles">Portal roles &amp; permissions</div></div>
       </div>
 
       <div class="demo-grid">
@@ -765,7 +765,7 @@ tr.fresh td,.mission.fresh{animation:flash 1.6s ease;border-radius:8px}
     <div class="wrap">
       <span class="sec-num reveal">05 — FAQ</span>
       <h2 class="reveal" data-i18n-html="faq_h">Questions, <span class='accent'>answered</span></h2>
-      <div style="height:var(--f5)"></div>
+      <div style="height:var(--f4)"></div>
       <div class="faq" id="faq"></div>
     </div>
   </section>
@@ -1788,13 +1788,13 @@ document.getElementById("book-btn").addEventListener("click",function(){
 
 /* voice */
 var voiceTimer=null;
-function renderVoice(){
+function renderVoice(shown){
   document.getElementById("voice-lines").innerHTML=cur().voice.map(function(v){
-    return '<div class="vline '+v.cls+'"><span class="who">'+esc(v.who)+'</span>'+esc(v.text)+'</div>';
+    return '<div class="vline '+v.cls+(shown===false?"":" show")+'"><span class="who">'+esc(v.who)+'</span>'+esc(v.text)+'</div>';
   }).join("");
 }
 document.getElementById("voice-play").addEventListener("click",function(){
-  renderVoice();
+  renderVoice(false);
   var lines=document.querySelectorAll("#voice-lines .vline"),i=0;
   clearInterval(voiceTimer);
   var show=function(){if(i<lines.length){lines[i].classList.add("show");i++;}else clearInterval(voiceTimer);};
@@ -2109,6 +2109,8 @@ setTimeout(showWelcome,1250);
 
   /* ---------- GSAP scroll motion ---------- */
   if(reduced||!window.gsap||!window.ScrollTrigger){
+    /* no animation library: show everything, never leave content hidden */
+    document.querySelectorAll(".reveal").forEach(function(el){el.classList.add("in");});
     document.querySelectorAll(".count-num").forEach(function(el){el.textContent=el.getAttribute("data-count");});
     return;
   }
@@ -2128,7 +2130,7 @@ setTimeout(showWelcome,1250);
   /* pinned hero sequence on desktop; scrub parallax elsewhere */
   var mm=gsap.matchMedia();
   mm.add("(min-width: 900px)",function(){
-    var tl=gsap.timeline({scrollTrigger:{trigger:"#hero",start:"top 118px",end:"+=68%",scrub:.6,pin:true,anticipatePin:1}});
+    var tl=gsap.timeline({scrollTrigger:{trigger:"#hero",start:"top 118px",end:"+=34%",scrub:.6,pin:true,anticipatePin:1}});
     tl.to(".hero-ghost",{xPercent:-34,opacity:.25,ease:"none"},0)
       .to("h1",{yPercent:-13,scale:.965,opacity:.22,ease:"none"},0)
       .to(".hero-sub",{y:-34,opacity:0,ease:"none"},0)
@@ -2146,11 +2148,11 @@ setTimeout(showWelcome,1250);
   /* parallax ghost + demo cards coming alive */
   gsap.to(".demo-ghost",{xPercent:16,ease:"none",scrollTrigger:{trigger:"#demo",start:"top bottom",end:"bottom top",scrub:.6}});
   gsap.utils.toArray(".demo-card").forEach(function(card,i){
-    gsap.from(card,{y:55,opacity:0,rotate:i%2? .6:-.6,duration:.95,
+    gsap.from(card,{y:55,opacity:0,rotate:i%2? .6:-.6,duration:.95,immediateRender:false,clearProps:"opacity,transform",
       scrollTrigger:{trigger:card,start:"top 90%",once:true}});
   });
   gsap.utils.toArray(".ops").forEach(function(el,i){
-    gsap.from(el,{y:34,opacity:0,duration:.75,delay:i*.07,scrollTrigger:{trigger:".ops-strip",start:"top 88%",once:true}});
+    gsap.from(el,{y:34,opacity:0,duration:.75,delay:i*.07,immediateRender:false,clearProps:"opacity,transform",scrollTrigger:{trigger:".ops-strip",start:"top 88%",once:true}});
   });
 
   /* animated counters */
@@ -2163,18 +2165,18 @@ setTimeout(showWelcome,1250);
 
   /* section headings + lines */
   gsap.utils.toArray("section .sec-num").forEach(function(el){
-    gsap.from(el,{x:-21,opacity:0,duration:.7,scrollTrigger:{trigger:el,start:"top 90%",once:true}});
+    gsap.from(el,{x:-21,opacity:0,duration:.7,immediateRender:false,clearProps:"opacity,transform",scrollTrigger:{trigger:el,start:"top 90%",once:true}});
   });
   gsap.utils.toArray("section h2").forEach(function(el){
-    gsap.from(el,{y:42,opacity:0,duration:.9,scrollTrigger:{trigger:el,start:"top 90%",once:true}});
+    gsap.from(el,{y:42,opacity:0,duration:.9,immediateRender:false,clearProps:"opacity,transform",scrollTrigger:{trigger:el,start:"top 90%",once:true}});
   });
   gsap.utils.toArray(".sec-sub,.about-lead,.about-p").forEach(function(el){
-    gsap.from(el,{y:26,opacity:0,duration:.8,scrollTrigger:{trigger:el,start:"top 92%",once:true}});
+    gsap.from(el,{y:26,opacity:0,duration:.8,immediateRender:false,clearProps:"opacity,transform",scrollTrigger:{trigger:el,start:"top 92%",once:true}});
   });
-  gsap.from(".contact",{scale:.96,y:34,opacity:0,duration:.95,scrollTrigger:{trigger:".contact",start:"top 90%",once:true}});
-  gsap.from(".eng-strip",{y:42,opacity:0,duration:.9,scrollTrigger:{trigger:".eng-strip",start:"top 90%",once:true}});
+  gsap.from(".contact",{scale:.96,y:34,opacity:0,duration:.95,immediateRender:false,clearProps:"opacity,transform",scrollTrigger:{trigger:".contact",start:"top 90%",once:true}});
+  gsap.from(".eng-strip",{y:42,opacity:0,duration:.9,immediateRender:false,clearProps:"opacity,transform",scrollTrigger:{trigger:".eng-strip",start:"top 90%",once:true}});
   gsap.utils.toArray(".eng-badges span").forEach(function(el,i){
-    gsap.from(el,{y:16,opacity:0,duration:.55,delay:i*.06,scrollTrigger:{trigger:".eng-badges",start:"top 94%",once:true}});
+    gsap.from(el,{y:16,opacity:0,duration:.55,delay:i*.06,immediateRender:false,clearProps:"opacity,transform",scrollTrigger:{trigger:".eng-badges",start:"top 94%",once:true}});
   });
 
   /* dynamic grids (rebuilt on language switch) */
@@ -2186,7 +2188,7 @@ setTimeout(showWelcome,1250);
       if(panel&&panel.hidden)return;
       var r=el.getBoundingClientRect();
       if(r.top<window.innerHeight*.92)return; /* already on screen: leave it */
-      gsap.from(el,{y:34,opacity:0,duration:.75,delay:(i%4)*.05,clearProps:"transform",
+      gsap.from(el,{y:34,opacity:0,duration:.75,delay:(i%4)*.05,immediateRender:false,clearProps:"opacity,transform",
         scrollTrigger:{id:"dyn-"+i,trigger:el,start:"top 92%",once:true}});
     });
     ScrollTrigger.refresh();
