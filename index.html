@@ -1,0 +1,2221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c6f135'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='38' font-weight='800' text-anchor='middle' fill='%23141a05'%3EQ%3C/text%3E%3C/svg%3E">
+<title>Qoyum — Full-Stack Developer &amp; Motion Designer in Rennes</title>
+<meta name="description" content="Qoyum (Ibrahim Qoyum) is a full-stack developer and motion designer in Rennes, France. I build booking systems, secure admin dashboards, multilingual AI voice concierge and scroll-stopping video — one system adapted to your business: security, restaurants, gyms, driving schools and more. Open for work and collaborations, remote worldwide.">
+<meta name="keywords" content="Qoyum, Ibrahim Qoyum, full-stack developer Rennes, web developer Rennes, développeur web Rennes, booking system, système de réservation, AI voice concierge, secure admin dashboard, Next.js developer, motion designer, video editor, After Effects, Premiere Pro, Stripe, Paystack, Lemon Squeezy, Supabase, Clerk">
+<meta name="author" content="Ibrahim Qoyum">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://lilqee29.github.io/">
+<meta name="theme-color" content="#0a0a09">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Qoyum">
+<meta property="og:title" content="Qoyum — Full-Stack Developer &amp; Motion Designer in Rennes">
+<meta property="og:description" content="I don't just build websites — I build the first impression that makes people trust your business. Booking systems, secure admin, AI concierge and motion, adapted to your business. Open for work, remote worldwide.">
+<meta property="og:url" content="https://lilqee29.github.io/">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Qoyum — Full-Stack Developer &amp; Motion Designer in Rennes">
+<meta name="twitter:description" content="Booking systems, secure admin, AI voice concierge and motion design — one system adapted to your business. Based in Rennes, working worldwide.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://lilqee29.github.io/#qoyum",
+      "name": "Ibrahim Qoyum",
+      "alternateName": "Qoyum",
+      "jobTitle": "Full-Stack Developer & Motion Designer",
+      "url": "https://lilqee29.github.io/",
+      "email": "mailto:iqoyum08@gmail.com",
+      "address": { "@type": "PostalAddress", "addressLocality": "Rennes", "addressCountry": "FR" },
+      "sameAs": [
+        "https://github.com/Lilqee29",
+        "https://www.tiktok.com/@qomex_",
+        "https://www.instagram.com/qoyum.motion/"
+      ],
+      "knowsLanguage": ["en", "fr"],
+      "knowsAbout": ["JavaScript", "Next.js", "Node.js", "Vercel", "Supabase", "Clerk authentication", "Stripe payments", "Paystack payments", "Lemon Squeezy payments", "Expo mobile apps", "Booking systems", "AI voice concierge", "Secure admin dashboards", "After Effects", "Premiere Pro", "Motion design", "Video editing"]
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://lilqee29.github.io/#service",
+      "name": "Qoyum — Web Development & Motion Design",
+      "description": "Booking websites with calendar, secure admin dashboards, listings, multilingual AI voice concierge and promo video editing, adapted to each business.",
+      "url": "https://lilqee29.github.io/",
+      "founder": { "@id": "https://lilqee29.github.io/#qoyum" },
+      "areaServed": [
+        { "@type": "City", "name": "Rennes" },
+        { "@type": "Country", "name": "France" },
+        { "@type": "Place", "name": "Remote — worldwide" }
+      ],
+      "availableLanguage": ["en", "fr"],
+      "sameAs": [
+        "https://github.com/Lilqee29",
+        "https://www.tiktok.com/@qomex_",
+        "https://www.instagram.com/qoyum.motion/"
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,600;0,700;0,800;1,700;1,800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Fibonacci scale — spacing & type: 8 · 13 · 21 · 34 · 55 · 89 · 144 */
+:root{
+  --f1:8px; --f2:13px; --f3:21px; --f4:34px; --f5:55px; --f6:89px; --f7:144px;
+  --bg:#0a0a09; --bg2:#0e0e0d; --panel:#131311; --panel2:#1a1a17;
+  --ink:#f5f3ec; --mut:#a8a59a; --dim:#6f6d64;
+  --lime:#c6f135; --lime-ink:#141a05; --orange:#ff5c28;
+  --line:rgba(245,243,236,.09); --line2:rgba(245,243,236,.18);
+  --r:21px; --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  padding-bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 89px)}
+@media(min-width:760px){body{padding-bottom:0}}
+::selection{background:var(--lime);color:var(--lime-ink)}
+a{color:inherit}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3,.display{font-family:"Archivo",-apple-system,system-ui,sans-serif}
+.accent{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:400;color:var(--lime);letter-spacing:-.01em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--f3)}
+@media(min-width:760px){.wrap{padding:0 var(--f4)}}
+
+/* scroll progress */
+#progress{position:fixed;top:0;left:0;height:2px;background:var(--lime);width:0;z-index:90}
+
+/* ---------- top bar ---------- */
+.top{position:sticky;top:0;z-index:70;background:rgba(10,10,9,.72);backdrop-filter:blur(21px) saturate(1.4);-webkit-backdrop-filter:blur(21px) saturate(1.4);border-bottom:1px solid var(--line)}
+.top-in{display:flex;align-items:center;gap:var(--f2);height:55px}
+.logo{font-family:"Archivo",sans-serif;font-weight:800;font-size:21px;letter-spacing:-.02em;text-decoration:none}
+.logo sup{color:var(--lime);font-size:11px}
+.top-loc{font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--dim);letter-spacing:.08em;display:none}
+@media(min-width:640px){.top-loc{display:block}}
+.top-right{margin-left:auto;display:flex;align-items:center;gap:var(--f1)}
+.lang{display:flex;border:1px solid var(--line2);border-radius:999px;overflow:hidden}
+.lang button{background:transparent;border:0;color:var(--mut);font-family:"JetBrains Mono",monospace;font-size:12px;font-weight:700;padding:8px 13px;min-height:34px;transition:all .2s var(--ease)}
+.lang button.on{background:var(--lime);color:var(--lime-ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--f1);border-radius:999px;font-weight:600;text-decoration:none;border:1px solid transparent;transition:transform .25s var(--ease),background .25s,border-color .25s;min-height:44px;padding:0 var(--f3);font-size:15px;letter-spacing:-.01em}
+.btn:active{transform:scale(.97)}
+.btn-lime{background:var(--lime);color:var(--lime-ink)}
+.btn-lime:hover{background:#d6ff4d}
+.btn-ghost{background:rgba(245,243,236,.04);color:var(--ink);border-color:var(--line2)}
+.btn-ghost:hover{border-color:var(--ink)}
+.top .btn{padding:0 var(--f3);min-height:34px;font-size:14px}
+@media(max-width:520px){.top .btn{display:none}}
+
+/* ---------- tab nav ---------- */
+[hidden]{display:none!important}
+.tabs{display:flex;align-items:center;gap:4px;padding-bottom:10px}
+@media(min-width:760px){.tabs{gap:8px;padding-bottom:13px}}
+.tab{background:transparent;border:0;color:var(--mut);font-size:13.5px;font-weight:600;letter-spacing:-.01em;padding:8px 10px;border-radius:999px;min-height:38px;position:relative;transition:color .2s,background .2s;white-space:nowrap}
+@media(min-width:760px){.tab{font-size:15px;padding:8px 16px}}
+@media(max-width:520px){.tabs{gap:2px}.tab{font-size:12.5px;padding:8px 6px}}
+.tab:hover{color:var(--ink)}
+.tab.on{color:var(--ink);background:rgba(245,243,236,.08)}
+.tab.on::after{content:"";position:absolute;left:50%;transform:translateX(-50%);bottom:3px;width:16px;height:2px;border-radius:2px;background:var(--lime)}
+.tab-book{margin-left:auto;background:var(--lime);color:var(--lime-ink);text-decoration:none;display:inline-flex;align-items:center;font-weight:700}
+.tab-book:hover{color:var(--lime-ink);background:#d6ff4d}
+.handles-grid{display:grid;gap:13px;margin-top:var(--f3)}
+@media(min-width:700px){.handles-grid{grid-template-columns:1fr 1fr}}
+.handle-card{display:flex;justify-content:space-between;align-items:baseline;gap:13px;border:1px solid var(--line);border-radius:16px;padding:var(--f3);text-decoration:none;background:var(--panel);transition:border-color .25s}
+a.handle-card:hover{border-color:rgba(198,241,53,.55)}
+.handle-card .plat{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.handle-card .at{font-family:"Archivo",sans-serif;font-weight:700;font-size:17px;letter-spacing:-.01em}
+
+/* ---------- hero ---------- */
+.hero{padding-top:var(--f5);padding-bottom:var(--f5);position:relative;overflow:clip}
+@media(min-width:760px){.hero{padding-top:var(--f6);padding-bottom:var(--f6)}}
+.avail{display:inline-flex;align-items:center;gap:var(--f1);border:1px solid var(--line2);border-radius:999px;padding:8px 13px;font-size:13px;color:var(--mut);font-weight:500}
+.hero-badges{display:flex;flex-wrap:wrap;gap:8px}
+.badge-pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line2);border-radius:999px;padding:8px 13px;font-size:13px;color:var(--mut);font-weight:500;background:rgba(245,243,236,.03)}
+.badge-pill b{color:var(--lime);font-weight:700}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 0 rgba(198,241,53,.5);animation:pulse 2s infinite;flex:none}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(198,241,53,0)}100%{box-shadow:0 0 0 0 rgba(198,241,53,0)}}
+h1{font-size:clamp(40px,6.8vw,69px);line-height:1.08;letter-spacing:-.032em;font-weight:800;margin:var(--f4) 0 var(--f3);max-width:980px}
+h1 .thin{display:block;color:transparent;-webkit-text-stroke:1.5px rgba(245,243,236,.85)}
+h1 .accent{font-size:1.04em}
+.hero-sub{font-size:21px;line-height:1.45;color:var(--mut);max-width:620px;margin-bottom:var(--f4);font-weight:400;letter-spacing:-.01em}
+.hero-sub strong{color:var(--ink);font-weight:600}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:var(--f2)}
+.hero-ctas .btn{min-height:55px;padding:0 var(--f4);font-size:16px}
+
+/* journey rail — the hand-holding path */
+.journey{margin-top:var(--f5);border-top:1px solid var(--line);padding-top:var(--f3)}
+.journey-label{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin-bottom:var(--f2);display:flex;align-items:center;gap:var(--f1)}
+.journey-label::before{content:"";width:21px;height:1px;background:var(--lime)}
+.journey-path{display:flex;flex-wrap:wrap;align-items:center;gap:var(--f1)}
+.jstep{display:inline-flex;align-items:center;gap:8px;background:transparent;border:1px solid var(--line2);color:var(--mut);border-radius:999px;padding:8px 13px;font-size:13.5px;font-weight:600;min-height:38px;transition:all .25s var(--ease)}
+.jstep b{font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--lime)}
+.jstep:hover{border-color:var(--lime);color:var(--ink);transform:translateY(-1px)}
+.jarrow{color:var(--dim);font-size:13px}
+
+/* ---------- sections ---------- */
+section{padding:var(--f5) 0;scroll-margin-top:118px}
+@media(min-width:760px){section{padding:var(--f6) 0}}
+.sec-num{font-family:"JetBrains Mono",monospace;color:var(--lime);font-size:13px;font-weight:700;display:block;margin-bottom:var(--f2)}
+h2{font-size:clamp(34px,6vw,55px);font-weight:800;letter-spacing:-.03em;line-height:1.06}
+h2 .accent{font-size:1.05em}
+.sec-sub{color:var(--mut);font-size:17px;line-height:1.55;max-width:600px;margin:var(--f3) 0 var(--f5);letter-spacing:-.01em}
+
+/* ---------- demo ---------- */
+.demo-sec{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.demo-badge{display:inline-block;background:var(--orange);color:#1a0b04;font-family:"JetBrains Mono",monospace;font-weight:700;font-size:11px;letter-spacing:.1em;padding:5px 10px;border-radius:8px;transform:rotate(-1.5deg);vertical-align:2px;margin-right:8px}
+.demo-grid{display:grid;gap:var(--f3)}
+@media(min-width:920px){.demo-grid{grid-template-columns:1.05fr .95fr;align-items:start;gap:var(--f4)}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;scroll-margin-top:130px}
+.card-head{display:flex;align-items:center;gap:8px;padding:13px var(--f3);border-bottom:1px solid var(--line);font-family:"JetBrains Mono",monospace;font-size:11.5px;color:var(--mut);letter-spacing:.06em}
+.win-dot{width:10px;height:10px;border-radius:50%;background:#33322d;flex:none}
+.win-dot:first-child{background:var(--orange)}
+.card-head .right{margin-left:auto;color:var(--lime);white-space:nowrap}
+.card-body{padding:var(--f3)}
+@media(min-width:760px){.card-body{padding:var(--f4)}}
+.rest-name{font-family:"Archivo",sans-serif;font-size:34px;font-weight:800;letter-spacing:-.02em}
+.rest-meta{color:var(--mut);font-size:14.5px;margin:5px 0 var(--f4)}
+.field-label{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.12em;color:var(--dim);text-transform:uppercase;margin:var(--f3) 0 var(--f1)}
+.field-label:first-of-type{margin-top:0}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{background:var(--panel2);border:1px solid var(--line2);color:var(--ink);border-radius:13px;padding:10px 16px;font-size:14.5px;font-weight:600;min-height:44px;transition:all .2s var(--ease)}
+.opt:hover{border-color:var(--ink)}
+.opt.on{background:var(--lime);color:var(--lime-ink);border-color:var(--lime)}
+.opt small{display:block;font-size:11px;font-weight:500;opacity:.65;font-family:"JetBrains Mono",monospace}
+.stepper{display:flex;align-items:center;gap:var(--f2)}
+.stepper button{width:44px;height:44px;border-radius:50%;background:var(--panel2);border:1px solid var(--line2);color:var(--ink);font-size:21px;font-weight:600;line-height:1;transition:all .2s}
+.stepper button:active{background:var(--lime);color:var(--lime-ink)}
+.stepper .n{font-family:"Archivo",sans-serif;font-size:26px;font-weight:800;min-width:34px;text-align:center}
+.stepper .lbl{color:var(--mut);font-size:14px}
+.name-in{width:100%;background:var(--panel2);border:1px solid var(--line2);border-radius:13px;color:var(--ink);padding:13px 16px;font-size:16px;font-family:inherit;outline:none;min-height:50px;transition:border-color .2s}
+.name-in:focus{border-color:var(--lime)}
+.name-in::placeholder{color:var(--dim)}
+.book-btn{width:100%;margin-top:var(--f3);min-height:55px;font-size:16px;border-radius:16px}
+.confirm{display:none;margin-top:var(--f3);background:rgba(198,241,53,.08);border:1px solid rgba(198,241,53,.4);border-radius:16px;padding:var(--f3)}
+.confirm.show{display:block;animation:pop .45s var(--ease)}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.confirm .t{font-weight:700;font-size:17px;color:var(--lime)}
+.confirm p{color:var(--mut);font-size:14.5px;line-height:1.55;margin-top:5px}
+.confirm .code{font-family:"JetBrains Mono",monospace;color:var(--ink);font-weight:700}
+.admin-table{width:100%;border-collapse:collapse;font-size:14px}
+.admin-table th{font-family:"JetBrains Mono",monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);text-align:left;padding:0 10px 13px 0;font-weight:700}
+.admin-table td{padding:13px 10px 13px 0;border-top:1px solid var(--line);font-weight:500;vertical-align:top}
+.admin-table td.mut{color:var(--mut)}
+.pill{display:inline-block;font-family:"JetBrains Mono",monospace;font-size:10.5px;font-weight:700;padding:4px 9px;border-radius:999px}
+.pill-ok{background:rgba(198,241,53,.14);color:var(--lime)}
+.pill-new{background:var(--lime);color:var(--lime-ink)}
+tr.fresh td{animation:flash 1.6s ease}
+@keyframes flash{0%{background:rgba(198,241,53,.16)}100%{background:transparent}}
+.admin-empty{color:var(--dim);font-size:14px;padding-top:5px;line-height:1.5}
+.voice-lines{display:flex;flex-direction:column;gap:13px;min-height:196px}
+.vline{max-width:88%;padding:13px 16px;border-radius:18px;font-size:14.5px;line-height:1.5;opacity:0;transform:translateY(8px);transition:all .45s var(--ease)}
+.vline.show{opacity:1;transform:none}
+.vline .who{display:block;font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:5px;opacity:.65}
+.vline.ai{background:var(--panel2);border:1px solid var(--line2);border-bottom-left-radius:5px;align-self:flex-start}
+.vline.ai .who{color:var(--lime)}
+.vline.caller{background:var(--lime);color:var(--lime-ink);border-bottom-right-radius:5px;align-self:flex-end;font-weight:500}
+.voice-foot{display:flex;align-items:center;gap:13px;margin-top:var(--f3);flex-wrap:wrap}
+.play-btn{background:var(--ink);color:#111;border:0;border-radius:999px;font-weight:600;padding:0 var(--f3);min-height:44px;font-size:14.5px;display:inline-flex;align-items:center;gap:8px;transition:transform .2s var(--ease)}
+.play-btn:active{transform:scale(.97)}
+.voice-note{color:var(--dim);font-size:12.5px;font-family:"JetBrains Mono",monospace}
+.demo-stack{display:grid;gap:var(--f3)}
+@media(min-width:920px){.demo-stack{gap:var(--f4)}}
+
+/* ---------- services ---------- */
+.svc-grid{display:grid;gap:13px}
+@media(min-width:700px){.svc-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1020px){.svc-grid{grid-template-columns:1fr 1fr 1fr}}
+.svc{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:var(--f4);transition:border-color .3s,transform .3s var(--ease)}
+.svc:hover{border-color:rgba(198,241,53,.55);transform:translateY(-3px)}
+.svc .ic{width:44px;height:44px;border-radius:13px;background:rgba(198,241,53,.1);display:flex;align-items:center;justify-content:center;margin-bottom:var(--f3)}
+.svc .ic svg{width:21px;height:21px;stroke:var(--lime);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-size:19px;font-weight:700;letter-spacing:-.015em;margin-bottom:8px}
+.svc p{color:var(--mut);font-size:14.5px;line-height:1.6}
+.svc .tag{margin-top:var(--f2);font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--lime);letter-spacing:.05em}
+.sec-strip{margin-top:13px;background:var(--lime);color:var(--lime-ink);border-radius:var(--r);padding:var(--f4)}
+@media(min-width:760px){.sec-strip{padding:var(--f5)}}
+.sec-strip h3{font-size:clamp(24px,4vw,34px);font-weight:800;letter-spacing:-.025em;display:flex;align-items:center;gap:13px;flex-wrap:wrap}
+.sec-strip h3 svg{width:30px;height:30px;stroke:var(--lime-ink);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.sec-items{display:flex;flex-wrap:wrap;gap:8px;margin-top:var(--f3)}
+.sec-items span{border:1.5px solid rgba(20,26,5,.35);border-radius:999px;padding:8px 15px;font-weight:600;font-size:14px}
+.sec-strip p{margin-top:var(--f3);font-size:15px;line-height:1.55;max-width:660px;opacity:.85}
+
+/* ---------- editing ---------- */
+.edit-grid{display:grid;gap:var(--f4)}
+@media(min-width:920px){.edit-grid{grid-template-columns:1.1fr .9fr;align-items:center;gap:var(--f5)}}
+.edit-list{list-style:none;display:flex;flex-direction:column}
+.edit-list li{display:flex;gap:13px;padding:var(--f3) 0;border-top:1px solid var(--line);font-size:16px;line-height:1.5;color:var(--mut)}
+.edit-list li:last-child{border-bottom:1px solid var(--line)}
+.edit-list li b{color:var(--ink);font-weight:600}
+.edit-list .n{font-family:"JetBrains Mono",monospace;color:var(--lime);font-size:12px;font-weight:700;padding-top:3px;flex:none}
+.edit-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:var(--f4)}
+.edit-card .handles{display:flex;flex-direction:column;gap:13px;margin-bottom:var(--f4)}
+.handle{display:flex;justify-content:space-between;align-items:baseline;gap:13px;border-bottom:1px solid var(--line);padding-bottom:13px}
+.handle .plat{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.handle .at{font-family:"Archivo",sans-serif;font-weight:700;font-size:19px;letter-spacing:-.01em}
+.edit-offer{display:flex;flex-direction:column;gap:8px}
+.edit-offer .offer-title{font-family:"Archivo",sans-serif;font-size:clamp(34px,6vw,44px);font-weight:800;letter-spacing:-.03em;line-height:1.05}
+.edit-offer .offer-title .accent{font-size:1.02em}
+.edit-offer .offer-sub{color:var(--mut);font-size:14.5px;line-height:1.55}
+.edit-card .btn{width:100%;margin-top:var(--f4);min-height:52px}
+
+/* ---------- projects ---------- */
+.proj{border-top:1px solid var(--line);padding:var(--f4) 0;display:grid;gap:13px}
+.proj:last-of-type{border-bottom:1px solid var(--line)}
+@media(min-width:860px){.proj{grid-template-columns:55px 1fr 1.1fr;gap:var(--f4);align-items:start;padding:var(--f5) 0}}
+.proj .idx{font-family:"JetBrains Mono",monospace;color:var(--dim);font-size:13px;font-weight:700;padding-top:8px}
+.proj h3{font-size:clamp(28px,5vw,40px);font-weight:800;letter-spacing:-.025em;line-height:1.05}
+.proj h3 a{text-decoration:none}
+.proj h3 a:hover{color:var(--lime)}
+.proj .kind{font-family:"JetBrains Mono",monospace;font-size:11.5px;color:var(--lime);letter-spacing:.08em;text-transform:uppercase;margin-top:10px}
+.proj p{color:var(--mut);font-size:15.5px;line-height:1.65}
+.proj .gh-link{display:inline-flex;align-items:center;gap:6px;margin-top:13px;font-weight:600;font-size:14.5px;color:var(--lime);text-decoration:none}
+.proj .gh-link:hover{text-decoration:underline}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:var(--f2)}
+.tags span{font-family:"JetBrains Mono",monospace;font-size:11px;border:1px solid var(--line2);border-radius:999px;padding:5px 11px;color:var(--mut)}
+.gh-more{display:inline-flex;align-items:center;gap:8px;margin-top:var(--f4);font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--line2);border-radius:999px;padding:13px var(--f3);transition:all .25s var(--ease)}
+.gh-more:hover{border-color:var(--lime);color:var(--lime)}
+.stack-label{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin:var(--f5) 0 13px}
+.stack-line{display:flex;flex-wrap:wrap;gap:10px}
+.stack-line span{font-family:"Archivo",sans-serif;font-size:clamp(17px,3vw,23px);font-weight:700;letter-spacing:-.01em;color:var(--dim)}
+.stack-line span.hot{color:var(--ink)}
+.stack-line span.sep{color:var(--lime)}
+.stack-grid{display:grid;gap:13px}
+@media(min-width:640px){.stack-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1020px){.stack-grid{grid-template-columns:1fr 1fr 1fr}}
+.stack-card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:var(--f3);transition:border-color .25s,transform .25s var(--ease)}
+.stack-card:hover{border-color:rgba(198,241,53,.55);transform:translateY(-2px)}
+.stack-card .s-name{font-family:"Archivo",sans-serif;font-weight:800;font-size:19px;letter-spacing:-.02em}
+.stack-card .s-name i{font-style:normal;color:var(--lime);font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:700;margin-left:8px;letter-spacing:.06em}
+.stack-card .s-purpose{color:var(--mut);font-size:14px;line-height:1.55;margin-top:6px}
+.stack-note{margin-top:var(--f3);color:var(--mut);font-size:15px;line-height:1.6;max-width:720px}
+.stack-note strong{color:var(--lime);font-weight:700}
+
+/* ---------- about ---------- */
+.about-grid{display:grid;gap:var(--f4)}
+@media(min-width:920px){.about-grid{grid-template-columns:1.05fr .95fr;gap:var(--f5);align-items:start}}
+.about-lead{font-size:clamp(19px,2.6vw,23px);line-height:1.55;color:var(--mut);letter-spacing:-.01em;margin-top:var(--f3)}
+.about-lead strong{color:var(--ink);font-weight:600}
+.about-p{font-size:16.5px;line-height:1.65;color:var(--mut);margin-top:var(--f3);max-width:560px}
+.traits{display:flex;flex-wrap:wrap;gap:8px;margin-top:var(--f4)}
+.traits span{border:1px solid rgba(198,241,53,.5);color:var(--lime);border-radius:999px;padding:8px 15px;font-weight:600;font-size:13.5px}
+.about-ctas{display:flex;flex-wrap:wrap;gap:13px;margin-top:var(--f4)}
+.about-ctas .btn{min-height:52px;padding:0 var(--f4);font-size:15.5px}
+.fact-list{border-top:1px solid var(--line)}
+.fact{display:flex;justify-content:space-between;align-items:baseline;gap:var(--f3);padding:var(--f3) 0;border-bottom:1px solid var(--line)}
+.fact dt{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);flex:none}
+.fact dd{font-weight:600;font-size:15.5px;text-align:right;letter-spacing:-.01em}
+.fact dd a{color:var(--lime);text-decoration:none}
+.fact dd a:hover{text-decoration:underline}
+/* repo grid */
+.repo-grid{display:grid;gap:13px}
+@media(min-width:700px){.repo-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1020px){.repo-grid{grid-template-columns:1fr 1fr 1fr}}
+.repo-card{display:flex;align-items:baseline;justify-content:space-between;gap:13px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:var(--f3);text-decoration:none;transition:border-color .25s,transform .25s var(--ease)}
+.repo-card:hover{border-color:rgba(198,241,53,.55);transform:translateY(-2px)}
+.repo-card .rname{font-family:"Archivo",sans-serif;font-weight:700;font-size:18px;letter-spacing:-.015em;word-break:break-word}
+.repo-card .rlang{font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--lime);white-space:nowrap}
+.repo-card .rarrow{color:var(--dim);font-size:15px}
+/* booking */
+.book-primary{min-height:55px;padding:0 var(--f5);font-size:17px;font-weight:700}
+
+/* ---------- process ---------- */
+.steps{display:grid;gap:13px}
+@media(min-width:860px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{border:1px solid var(--line);border-radius:var(--r);padding:var(--f4);background:var(--panel)}
+.step .n{font-family:"Archivo",sans-serif;font-size:44px;font-weight:800;color:transparent;-webkit-text-stroke:1.4px var(--lime);line-height:1}
+.step h3{font-size:17px;font-weight:700;margin:var(--f2) 0 7px}
+.step p{color:var(--mut);font-size:14px;line-height:1.6}
+
+.proc-note{margin-top:var(--f3);border:1px solid rgba(198,241,53,.4);background:rgba(198,241,53,.06);border-radius:16px;padding:var(--f3);color:var(--mut);font-size:15px;line-height:1.6}
+.proc-note strong{color:var(--lime);font-weight:700}
+
+/* ---------- faq ---------- */
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;font-weight:600;font-size:17px;padding:var(--f3) 4px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:var(--f2);min-height:44px;letter-spacing:-.01em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--lime);font-size:26px;font-weight:700;flex:none;line-height:1;transition:transform .3s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .a{color:var(--mut);font-size:15px;line-height:1.65;padding:0 4px var(--f3);max-width:720px}
+
+/* ---------- contact ---------- */
+.contact{background:var(--lime);color:var(--lime-ink);border-radius:34px;padding:var(--f4) var(--f3);scroll-margin-top:130px}
+@media(min-width:760px){.contact{padding:var(--f5)}}
+.contact h2{color:var(--lime-ink)}
+.contact h2 .outline{color:transparent;-webkit-text-stroke:1.6px var(--lime-ink)}
+.contact p{font-size:17px;line-height:1.55;max-width:560px;margin:var(--f3) 0 var(--f4);opacity:.85}
+.contact .row{display:flex;flex-wrap:wrap;gap:13px}
+.contact .btn-dark{background:var(--lime-ink);color:var(--lime);min-height:55px;padding:0 var(--f4);font-size:16px}
+.contact .btn-line{border-color:rgba(20,26,5,.4);color:var(--lime-ink);min-height:55px;padding:0 var(--f3);font-size:15px;background:transparent}
+.socials{display:flex;flex-wrap:wrap;gap:8px;margin-top:var(--f4)}
+.socials span,.socials a{font-family:"JetBrains Mono",monospace;font-size:12.5px;font-weight:700;border:1.5px solid rgba(20,26,5,.32);border-radius:999px;padding:8px 14px;text-decoration:none}
+.socials a:hover{background:rgba(20,26,5,.08)}
+footer{padding:var(--f4) 0 var(--f5);color:var(--dim);font-size:13px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px var(--f3);justify-content:space-between}
+footer a{color:var(--mut);text-decoration:none;font-weight:600}
+footer a:hover{color:var(--lime)}
+
+/* sticky mobile cta */
+.sticky-cta{position:fixed;left:13px;right:13px;bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 13px);z-index:60;display:flex;gap:8px;background:rgba(17,17,16,.82);backdrop-filter:blur(21px);-webkit-backdrop-filter:blur(21px);border:1px solid var(--line2);border-radius:21px;padding:8px}
+.sticky-cta .btn{flex:1;min-height:50px;font-size:15px}
+@media(min-width:760px){.sticky-cta{display:none}}
+body.guide-open .sticky-cta{display:none}
+.toast{position:fixed;left:50%;transform:translate(-50%,21px);bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 89px);background:var(--ink);color:#111;font-weight:600;font-size:14px;padding:13px var(--f3);border-radius:999px;opacity:0;pointer-events:none;transition:all .35s var(--ease);z-index:95;white-space:nowrap}
+@media(min-width:760px){.toast{bottom:var(--f4)}}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- guided tour ---------- */
+.spotlight{position:relative;z-index:65;border-radius:var(--r);
+  box-shadow:0 0 0 2px var(--lime),0 0 0 9999px rgba(5,5,4,.78);
+  transition:box-shadow .45s var(--ease)}
+section.spotlight,.hero.spotlight{border-radius:0;box-shadow:0 0 0 9999px rgba(5,5,4,.78),inset 0 2px 0 var(--lime),inset 0 -2px 0 var(--lime)}
+#guide{position:fixed;left:13px;right:13px;z-index:80;
+  bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 13px);
+  background:rgba(22,22,20,.92);backdrop-filter:blur(21px) saturate(1.4);-webkit-backdrop-filter:blur(21px) saturate(1.4);
+  border:1px solid rgba(198,241,53,.45);border-radius:21px;padding:var(--f3);
+  transform:translateY(34px);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .5s var(--ease),transform .5s var(--ease),visibility .5s;
+  box-shadow:0 21px 55px rgba(0,0,0,.55)}
+@media(min-width:760px){#guide{left:auto;right:var(--f4);bottom:var(--f4);width:420px;padding:var(--f4)}}
+#guide.show{transform:none;opacity:1;visibility:visible;pointer-events:auto}
+.guide-top{display:flex;align-items:center;gap:8px;margin-bottom:13px}
+.guide-avatar{width:34px;height:34px;border-radius:50%;background:var(--lime);color:var(--lime-ink);display:flex;align-items:center;justify-content:center;font-family:"Archivo",sans-serif;font-weight:800;font-size:16px;flex:none}
+.guide-who{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+.guide-count{margin-left:auto;font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--lime);font-weight:700}
+.guide-x{background:transparent;border:0;color:var(--dim);font-size:21px;line-height:1;padding:5px;min-width:34px;min-height:34px}
+.guide-x:hover{color:var(--ink)}
+.guide-bar{height:3px;background:rgba(245,243,236,.12);border-radius:999px;overflow:hidden;margin-bottom:var(--f3)}
+.guide-bar i{display:block;height:100%;background:var(--lime);border-radius:999px;width:0;transition:width .5s var(--ease)}
+#guide h3{font-size:21px;font-weight:700;letter-spacing:-.02em;margin-bottom:8px}
+#guide p{color:var(--mut);font-size:14.5px;line-height:1.55}
+.guide-actions{display:flex;gap:8px;margin-top:var(--f3)}
+.guide-actions .btn{min-height:48px;font-size:15px}
+.guide-actions .grow{flex:1}
+.guide-skip{background:transparent;border:0;color:var(--dim);font-size:13.5px;font-weight:600;padding:8px 5px;min-height:44px}
+.guide-skip:hover{color:var(--ink)}
+.guide-foot{display:flex;align-items:center;justify-content:space-between;margin-top:5px}
+
+
+/* ---------- loader ---------- */
+#loader{position:fixed;inset:0;z-index:200;overflow:hidden;max-width:100vw;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--f3);animation:loader-hide .45s ease 1.12s forwards}
+#loader.done{opacity:0;visibility:hidden;transition:opacity .45s var(--ease),visibility .45s;animation:none}
+@keyframes loader-hide{to{opacity:0;visibility:hidden}}
+.loader-mark{width:76px;height:76px;border-radius:21px;background:var(--lime);color:var(--lime-ink);display:flex;align-items:center;justify-content:center;font-family:"Archivo",sans-serif;font-weight:800;font-size:42px;animation:loader-pop .7s var(--ease) both}
+@keyframes loader-pop{from{transform:scale(.8) rotate(-4deg);opacity:0}to{transform:none;opacity:1}}
+.loader-name{max-width:100vw;overflow:hidden;font-family:"Archivo",sans-serif;font-weight:800;font-size:21px;letter-spacing:.34em;text-indent:.34em}
+.loader-name sup{color:var(--lime);font-size:11px;letter-spacing:0}
+.loader-bar{width:144px;height:3px;background:rgba(245,243,236,.14);border-radius:999px;overflow:hidden}
+.loader-bar i{display:block;height:100%;width:0;background:var(--lime);border-radius:999px;animation:loader-fill .85s var(--ease) forwards}
+@keyframes loader-fill{to{width:100%}}
+.loader-skip{background:transparent;border:0;color:var(--dim);font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:10px;min-height:40px}
+.loader-skip:hover{color:var(--ink)}
+#particles{position:fixed;inset:0;z-index:2;pointer-events:none;opacity:.55}
+.top{z-index:70} #guide{z-index:80} .sticky-cta{z-index:60}
+
+/* ---------- hero ghost + marquee ---------- */
+.hero-ghost{position:absolute;right:-13px;top:34px;font-family:"Archivo",sans-serif;font-weight:800;font-size:clamp(89px,17vw,199px);line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(198,241,53,.22);pointer-events:none;user-select:none;letter-spacing:-.04em}
+.hero>*{position:relative;z-index:1}
+.hero>.hero-ghost{position:absolute;z-index:0}
+@media(max-width:760px){.hero-ghost{top:auto;bottom:21px;right:-34px;font-size:89px;opacity:.7}}
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:13px 0;background:var(--bg2)}
+.marquee-track{display:flex;gap:0;width:max-content;animation:marquee 26s linear infinite}
+.marquee-track span{font-family:"JetBrains Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);padding-right:34px;white-space:nowrap}
+.marquee-track b{color:var(--lime);font-weight:700}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* ---------- security demo ---------- */
+.demo-sec{position:relative;overflow:hidden}
+.demo-ghost{position:absolute;left:-21px;top:21px;font-family:"Archivo",sans-serif;font-weight:800;font-size:clamp(89px,15vw,178px);line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(245,243,236,.07);pointer-events:none;user-select:none;letter-spacing:-.03em}
+.demo-sec .wrap{position:relative;z-index:1}
+.ops-strip{display:grid;grid-template-columns:repeat(2,1fr);gap:13px;margin-bottom:var(--f4)}
+@media(min-width:760px){.ops-strip{grid-template-columns:repeat(4,1fr)}}
+.ops{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:var(--f3)}
+.ops .num{font-family:"Archivo",sans-serif;font-size:34px;font-weight:800;letter-spacing:-.03em;color:var(--lime);line-height:1}
+.ops .lbl{font-family:"JetBrains Mono",monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-top:8px;line-height:1.5}
+.svc-pick{display:grid;gap:8px}
+@media(min-width:480px){.svc-pick{grid-template-columns:1fr 1fr}}
+.pick{text-align:left;background:var(--panel2);border:1px solid var(--line2);color:var(--ink);border-radius:16px;padding:13px 16px;min-height:44px;transition:all .2s var(--ease)}
+.pick:hover{border-color:var(--ink)}
+.pick.on{border-color:var(--lime);background:rgba(198,241,53,.09);box-shadow:inset 0 0 0 1px var(--lime)}
+.pick .pt{font-weight:700;font-size:15px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.pick .pt i{font-style:normal;color:var(--lime);font-family:"JetBrains Mono",monospace;font-size:11px}
+.pick .pd{color:var(--mut);font-size:12.5px;line-height:1.45;margin-top:5px;display:block}
+.pick .ptag{font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.08em;color:var(--lime);display:block;margin-top:8px;text-transform:uppercase}
+.two-fields{display:grid;gap:13px}
+@media(min-width:560px){.two-fields{grid-template-columns:1fr 1fr}}
+.mission{border-top:1px solid var(--line);padding:13px 0;display:grid;gap:5px}
+.mission:first-child{border-top:0;padding-top:0}
+.mission .m-top{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.mission .m-client{font-weight:700;font-size:15.5px;letter-spacing:-.01em}
+.mission .m-ref{font-family:"JetBrains Mono",monospace;font-size:10.5px;color:var(--dim)}
+.mission .m-meta{color:var(--mut);font-size:13.5px;line-height:1.5}
+.mission .m-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:3px}
+.mission .m-agent{font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--mut)}
+.pill-assign{background:rgba(255,92,40,.16);color:#ff8a5c}
+.pill-run{background:rgba(198,241,53,.14);color:var(--lime)}
+.pill-done{background:rgba(245,243,236,.1);color:var(--mut)}
+.advance-btn{margin-left:auto;background:transparent;border:1px solid var(--line2);color:var(--ink);border-radius:999px;padding:7px 13px;font-size:12.5px;font-weight:600;min-height:36px;transition:all .2s}
+.advance-btn:hover{border-color:var(--lime);color:var(--lime)}
+tr.fresh td,.mission.fresh{animation:flash 1.6s ease;border-radius:8px}
+.roster-row{display:flex;align-items:center;gap:13px;padding:11px 0;border-top:1px solid var(--line)}
+.roster-row:first-child{border-top:0;padding-top:0}
+.avatar{width:38px;height:38px;border-radius:50%;background:var(--panel2);border:1px solid var(--line2);display:flex;align-items:center;justify-content:center;font-family:"Archivo",sans-serif;font-weight:800;font-size:13px;color:var(--lime);flex:none}
+.roster-row .r-name{font-weight:700;font-size:14.5px}
+.roster-row .r-role{color:var(--dim);font-size:12.5px;font-family:"JetBrains Mono",monospace}
+.r-status{margin-left:auto;display:inline-flex;align-items:center;gap:7px;font-family:"JetBrains Mono",monospace;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.r-status i{width:8px;height:8px;border-radius:50%;background:var(--lime);flex:none}
+.r-status.busy{color:#ff8a5c}.r-status.busy i{background:var(--orange)}
+.r-status.rest{color:var(--dim)}.r-status.rest i{background:#4a4942}
+.r-status.free{color:var(--lime)}
+.log-row{display:flex;gap:13px;padding:10px 0;border-top:1px solid var(--line);font-size:13.5px;line-height:1.5;color:var(--mut)}
+.log-row:first-child{border-top:0;padding-top:0}
+.log-row time{font-family:"JetBrains Mono",monospace;font-size:11.5px;color:var(--lime);font-weight:700;flex:none;padding-top:2px}
+.log-row b{color:var(--ink);font-weight:600}
+.demo-below{display:grid;gap:var(--f3);margin-top:var(--f3)}
+@media(min-width:920px){.demo-below{grid-template-columns:1fr 1fr 1.15fr;gap:var(--f4);margin-top:var(--f4);align-items:start}}
+.role-opts{display:flex;gap:8px;flex-wrap:wrap}
+.portal-field{background:var(--panel2);border:1px solid var(--line2);border-radius:13px;padding:12px 16px;font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--mut);margin-top:8px;word-break:break-all}
+.perm-chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px}
+.perm-chips span{font-family:"JetBrains Mono",monospace;font-size:10.5px;border:1px solid rgba(198,241,53,.45);color:var(--lime);border-radius:999px;padding:5px 11px}
+.portal-ok{display:none;margin-top:13px;background:rgba(198,241,53,.08);border:1px solid rgba(198,241,53,.4);border-radius:13px;padding:13px 16px;font-size:13.5px;line-height:1.55;color:var(--mut)}
+.portal-ok.show{display:block;animation:pop .45s var(--ease)}
+.portal-ok b{color:var(--lime)}
+.eng-strip{margin-top:var(--f3);border:1px solid rgba(198,241,53,.4);background:rgba(198,241,53,.05);border-radius:var(--r);padding:var(--f4)}
+@media(min-width:920px){.eng-strip{margin-top:var(--f4)}}
+.eng-strip h3{font-size:clamp(21px,3.4vw,28px);font-weight:800;letter-spacing:-.02em}
+.eng-badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:var(--f3)}
+.eng-badges span{border:1px solid var(--line2);background:var(--panel);border-radius:999px;padding:8px 15px;font-weight:600;font-size:13.5px}
+.eng-badges span b{color:var(--lime);font-weight:700}
+.eng-strip p{margin-top:var(--f3);color:var(--mut);font-size:14.5px;line-height:1.6;max-width:760px}
+.card-note{color:var(--dim);font-size:12.5px;font-family:"JetBrains Mono",monospace;margin-top:13px;line-height:1.6}
+@media(max-width:520px){
+  .card-body{padding:var(--f3)}
+  .rest-name{font-size:28px}
+  .ops .num{font-size:28px}
+  .advance-btn{margin-left:0}
+  .voice-lines{min-height:0}
+  h1{font-size:38px}
+}
+
+/* industry switcher */
+.industry-switch{display:flex;flex-wrap:wrap;align-items:center;gap:13px;margin:-21px 0 var(--f4)}
+.is-label{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.is-opts{display:flex;flex-wrap:wrap;gap:8px}
+.is-opt{background:var(--panel);border:1px solid var(--line2);color:var(--mut);border-radius:999px;padding:10px 18px;font-size:14.5px;font-weight:700;min-height:44px;transition:all .25s var(--ease)}
+.is-opt:hover{border-color:var(--ink);color:var(--ink)}
+.is-opt.on{background:var(--lime);color:var(--lime-ink);border-color:var(--lime)}
+/* reveal */
+.reveal{opacity:0;transform:translateY(21px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  .marquee-track{animation:none}
+  #loader{display:none}
+  #particles{display:none}
+  .reveal{opacity:1;transform:none;transition:none}
+  .dot{animation:none} html{scroll-behavior:auto}
+  #guide,.spotlight{transition:none}
+}
+</style>
+</head>
+<body>
+<div id="loader" role="status" aria-label="Loading">
+  <div class="loader-mark">Q</div>
+  <div class="loader-name">QOYUM<sup>®</sup></div>
+  <div class="loader-bar"><i></i></div>
+  <button class="loader-skip" id="loader-skip" type="button">Skip intro →</button>
+</div>
+<canvas id="particles" aria-hidden="true"></canvas>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="#top">QOYUM<sup>®</sup></a>
+    <span class="top-loc">RENNES · FRANCE</span>
+    <div class="top-right">
+      <div class="lang" role="group" aria-label="Language">
+        <button id="lang-en" class="on" type="button">EN</button>
+        <button id="lang-fr" type="button">FR</button>
+      </div>
+    </div>
+  </div>
+  <nav class="wrap tabs" role="tablist" aria-label="Portfolio">
+    <button class="tab on" type="button" role="tab" aria-selected="true" data-view="home" data-i18n="tab_home">Home</button>
+    <button class="tab" type="button" role="tab" aria-selected="false" data-view="about" data-i18n="tab_about">About</button>
+    <button class="tab" type="button" role="tab" aria-selected="false" data-view="projects" data-i18n="tab_projects">Projects</button>
+    <a class="tab tab-book js-book" href="https://docs.google.com/forms/d/e/1FAIpQLSfS9npvXvXZksSeAhQI0YQd8WdLGgnFvyGvYAKSNMdAsUpLbA/viewform" target="_blank" rel="noopener" data-i18n="tab_book">Book me</a>
+  </nav>
+</header>
+
+<main id="top">
+  <div data-view-panel="home" id="view-home" role="tabpanel">
+  <!-- HERO -->
+  <div class="wrap hero" id="hero">
+    <div class="hero-ghost" aria-hidden="true">24/7</div>
+    <div class="hero-badges">
+      <span class="avail"><span class="dot"></span><span data-i18n="avail">Open for work</span></span>
+      <span class="badge-pill"><b>✦</b><span data-i18n="badge_collab">Open to contributions / collaborations</span></span>
+      <span class="badge-pill"><b>◎</b><span data-i18n="badge_remote">Remote · Worldwide</span></span>
+    </div>
+    <h1>
+      <span data-i18n="h1a">I don't just build websites.</span>
+      <span class="thin" data-i18n="h1b">I build the first impression</span>
+      <span class="accent" data-i18n="h1c">that makes people trust your business.</span>
+    </h1>
+    <p class="hero-sub" data-i18n-html="hero_sub"><strong>Qoyum — full-stack developer &amp; motion designer.</strong> Booking systems, secure admin, AI concierge and motion — designed in Rennes, working with clients anywhere.</p>
+    <div class="hero-ctas">
+      <button class="btn btn-lime" id="tour-start" type="button" data-i18n="cta_tour">✦ Take the guided tour</button>
+      <a class="btn btn-ghost" href="#demo" data-i18n="cta_demo">▶ Try the live demo</a>
+      <a class="btn btn-ghost js-book" href="https://docs.google.com/forms/d/e/1FAIpQLSfS9npvXvXZksSeAhQI0YQd8WdLGgnFvyGvYAKSNMdAsUpLbA/viewform" target="_blank" rel="noopener" data-i18n="book_cta">Book me →</a>
+    </div>
+
+    <nav class="journey" aria-label="Guided path">
+      <div class="journey-label" data-i18n="journey_label">Follow the path — I'll hold your hand</div>
+      <div class="journey-path" id="journey-path"></div>
+    </nav>
+  </div>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee-track"></div></div>
+
+  <!-- DEMO -->
+  <section class="demo-sec" id="demo" aria-label="Live demo — one system adapted to your business">
+    <div class="demo-ghost" id="demo-ghost" aria-hidden="true">SENTINEL</div>
+    <div class="wrap">
+      <span class="sec-num reveal">01 — <span data-i18n="k_demo">Live demo</span></span>
+      <h2 class="reveal" data-i18n-html="demo_h">One system. <span class='accent'>Adapted to your business.</span></h2>
+      <p class="sec-sub reveal"><span class="demo-badge" data-i18n="demo_badge">DEMO CONCEPT</span><span id="demo-sub">Sentinel Sécurité is a fictional security company — a demo concept, not a client. Pick a service, book a mission, then run it from the dispatch dashboard: assign an agent, start the mission, read the incident log. This is the system I'd build for a real security firm.</span></p>
+
+      <div class="industry-switch" id="industry-switch">
+        <span class="is-label" id="is-label">Same system, adapted live — pick a business</span>
+        <div class="is-opts" id="is-opts" role="tablist" aria-label="Choose an industry for the demo"></div>
+      </div>
+
+      <div class="ops-strip">
+        <div class="ops"><div class="num"><span class="count-num" data-count="4">0</span></div><div class="lbl" id="ops-svc-lbl">Services listed &amp; bookable</div></div>
+        <div class="ops"><div class="num"><span class="count-num" data-count="24">0</span>/7</div><div class="lbl" data-i18n="ops_cover">AI concierge answering</div></div>
+        <div class="ops"><div class="num"><span class="count-num" data-count="2">0</span></div><div class="lbl" data-i18n="ops_lang">Languages — FR / EN</div></div>
+        <div class="ops"><div class="num"><span class="count-num" data-count="3">0</span></div><div class="lbl" data-i18n="ops_roles">Portal roles &amp; permissions</div></div>
+      </div>
+
+      <div class="demo-grid">
+        <div class="card demo-card" id="booking-card">
+          <div class="card-head"><span class="win-dot"></span><span class="win-dot"></span><span class="win-dot"></span><span id="demo-domain">sentinel-securite.demo</span><span class="right" data-i18n="demo_live">● LIVE DEMO</span></div>
+          <div class="card-body">
+            <div class="rest-name" id="demo-brand">Sentinel <span class="accent">Sécurité</span></div>
+            <p class="rest-meta" id="demo-meta">Security company · Rennes — guarding, patrols, events &amp; remote monitoring, bookable online</p>
+            <div class="field-label" id="lbl-service">1 · Choose a service</div>
+            <div class="svc-pick" id="service-opts"></div>
+            <div class="field-label" id="lbl-site">2 · Site to protect</div>
+            <input class="name-in" id="bk-site" type="text" data-i18n-ph="site_ph" placeholder="e.g. Warehouse, Zone Nord, Rennes">
+            <div class="field-label" id="lbl-day">3 · Day</div>
+            <div class="opts" id="day-opts"></div>
+            <div class="field-label" id="lbl-slot">Time slot</div>
+            <div class="opts" id="slot-opts"></div>
+            <div class="field-label" id="lbl-qty">Agents needed</div>
+            <div class="stepper">
+              <button type="button" id="g-minus" aria-label="Fewer agents">−</button>
+              <span class="n" id="g-n">2</span>
+              <button type="button" id="g-plus" aria-label="More agents">+</button>
+              <span class="lbl" id="qty-unit">agents on site</span>
+            </div>
+            <div class="two-fields">
+              <div>
+                <div class="field-label" id="lbl-name">Your name / company</div>
+                <input class="name-in" id="bk-name" type="text" autocomplete="name" data-i18n-ph="name_ph" placeholder="e.g. Marie Dupont">
+              </div>
+              <div>
+                <div class="field-label" data-i18n="f_phone">Phone</div>
+                <input class="name-in" id="bk-phone" type="tel" autocomplete="tel" data-i18n-ph="phone_ph" placeholder="+33 6 00 00 00 00">
+              </div>
+            </div>
+            <button class="btn btn-lime book-btn" id="book-btn" type="button" data-i18n="book_btn">Request this mission →</button>
+            <div class="confirm" id="confirm">
+              <div class="t" id="conf-title">✓ Mission request received!</div>
+              <p id="confirm-text"></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="demo-stack">
+          <div class="card demo-card" id="admin-card">
+            <div class="card-head"><span id="admin-head-txt">DISPATCH — MISSIONS</span><span class="right">🔒 <span data-i18n="admin_lock">protected admin</span></span></div>
+            <div class="card-body">
+              <div id="mission-list"></div>
+              <p class="card-note" id="dispatch-note">New requests land here instantly. Advance a mission: Nouveau → Assigné → En cours → Terminé.</p>
+            </div>
+          </div>
+
+          <div class="card demo-card" id="roster-card">
+            <div class="card-head"><span id="roster-head-txt">AGENT ROSTER — AVAILABILITY</span><span class="right" id="roster-count"></span></div>
+            <div class="card-body">
+              <div id="roster-list"></div>
+              <p class="card-note" id="roster-note">Assigning a mission pulls the first available agent — watch the roster update.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="demo-below">
+        <div class="card demo-card" id="portal-card">
+          <div class="card-head"><span id="portal-head-txt">SECURE CLIENT PORTAL</span><span class="right">2FA · TLS</span></div>
+          <div class="card-body">
+            <div class="field-label" id="portal-role-lbl">Sign in as (demo)</div>
+            <div class="role-opts" id="role-opts"></div>
+            <div class="portal-field" id="portal-email">demo@sentinel-securite.demo</div>
+            <div class="portal-field">••••••••••</div>
+            <button class="btn btn-lime book-btn" id="portal-btn" type="button" data-i18n="portal_btn">Sign in to the portal →</button>
+            <div class="portal-ok" id="portal-ok"></div>
+            <div class="perm-chips" id="perm-chips"></div>
+          </div>
+        </div>
+
+        <div class="card demo-card" id="log-card">
+          <div class="card-head"><span id="log-head-txt">INCIDENT &amp; AUDIT LOG</span><span class="right" data-i18n="log_live">● recording</span></div>
+          <div class="card-body">
+            <div id="log-list"></div>
+            <p class="card-note" id="log-note">Every mission, assignment and login is written to the audit log — who did what, and when.</p>
+          </div>
+        </div>
+
+        <div class="card demo-card" id="voice-card">
+          <div class="card-head"><span id="voice-head-txt">AI VOICE CONCIERGE — 02:37, URGENT CALL</span><span class="right">FR / EN</span></div>
+          <div class="card-body">
+            <div class="voice-lines" id="voice-lines"></div>
+            <div class="voice-foot">
+              <button class="play-btn" id="voice-play" type="button">▶ <span data-i18n="voice_play">Play the call</span></button>
+              <span class="voice-note" id="voice-note-txt">answers 24/7 · dispatches · sends you the summary</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="eng-strip reveal">
+        <h3 data-i18n-html="eng_h">The engineering <span class='accent'>underneath</span></h3>
+        <div class="eng-badges" id="eng-badges"></div>
+        <p data-i18n="eng_p">Honest demo wording: this page is a front-end maquette with demo data — nothing is sent or saved. In a real build, the same screens sit on secure authentication with roles and permissions, an audit log on every action, encrypted transport (HTTPS/TLS), and a protected admin only your team can open.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <span class="sec-num reveal">02 — <span data-i18n="k_svc">Services</span></span>
+      <h2 class="reveal" data-i18n-html="svc_h">What I <span class='accent'>build</span></h2>
+      <p class="sec-sub reveal" data-i18n="svc_sub">One person for the whole system — site, bookings, admin, AI phone and the video that brings people in. No agency layers, no hand-offs.</p>
+      <div class="svc-grid" id="svc-grid"></div>
+      <div class="sec-strip reveal">
+        <h3>
+          <svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+          <span data-i18n="sec_h">Security, built in — not bolted on</span>
+        </h3>
+        <div class="sec-items" id="sec-items"></div>
+        <p data-i18n="sec_p">Honest version: I build on proven, maintained tools (Clerk authentication, Supabase database, Stripe, Paystack & Lemon Squeezy payments, HTTPS everywhere) and lock down what matters — your admin, your customer data, your money. No fake certifications, just solid engineering.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDITING -->
+  <section id="editing" style="padding-top:0">
+    <div class="wrap">
+      <span class="sec-num reveal">03 — <span data-i18n="k_edit">Motion editing</span></span>
+      <div class="edit-grid">
+        <div class="reveal">
+          <h2 data-i18n-html="edit_h">I also cut video that <span class='accent'>stops the scroll.</span></h2>
+          <p class="sec-sub" style="margin-bottom:var(--f4)" data-i18n="edit_sub">Editing is where I started — motion design in After Effects and Premiere Pro, posted on my own channels every week. The same craft, pointed at your business: edits that make people stop, watch, and book.</p>
+          <ul class="edit-list" id="edit-list"></ul>
+        </div>
+        <div class="edit-card reveal">
+          <div class="handles">
+            <div class="handle"><span class="plat">TikTok</span><span class="at">@qomex_</span></div>
+            <div class="handle"><span class="plat">Instagram</span><span class="at">@qoyum.motion</span></div>
+            <div class="handle"><span class="plat" data-i18n="edit_tools_lbl">Tools</span><span class="at" style="font-size:16px">After Effects · Premiere Pro</span></div>
+          </div>
+          <div class="edit-offer">
+            <span class="offer-title" data-i18n-html="edit_offer">Tailored <span class='accent'>to you.</span></span>
+            <span class="offer-sub" data-i18n="edit_offer_sub">Affordable pricing shaped around your project and your pocket — tell me what you need, and we'll find a formula that fits your budget.</span>
+          </div>
+          <a class="btn btn-lime" href="mailto:iqoyum08@gmail.com?subject=Video%20edit%20—%20Qoyum" data-i18n="edit_cta">Order an edit →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <span class="sec-num reveal">04 — <span data-i18n="k_proc">Process</span></span>
+      <h2 class="reveal" data-i18n-html="proc_h">How it <span class='accent'>works</span></h2>
+      <p class="sec-sub reveal" data-i18n="proc_sub">Simple, fast, and you see it before you commit.</p>
+      <div class="steps" id="steps"></div>
+      <p class="proc-note reveal" data-i18n-html="proc_note"><strong>Pricing?</strong> Tailored to your project and your pocket — affordable and flexible. Free demo first, then a quote that fits your budget, agreed before we start.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <span class="sec-num reveal">05 — FAQ</span>
+      <h2 class="reveal" data-i18n-html="faq_h">Questions, <span class='accent'>answered</span></h2>
+      <div style="height:var(--f5)"></div>
+      <div class="faq" id="faq"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" style="padding-top:0">
+    <div class="wrap">
+      <div class="contact reveal" id="contact-card">
+        <h2 data-i18n-html="contact_h">Got a business<br><span class='outline'>losing bookings?</span></h2>
+        <p data-i18n="contact_p">Tell me what you run and where it hurts — missed calls, phone-only reservations, no website. I'll reply with a free demo idea for your business, no commitment.</p>
+        <div class="row">
+          <a class="btn btn-dark book-primary js-book" href="https://docs.google.com/forms/d/e/1FAIpQLSfS9npvXvXZksSeAhQI0YQd8WdLGgnFvyGvYAKSNMdAsUpLbA/viewform" target="_blank" rel="noopener" data-i18n="book_cta">Book me →</a>
+          <a class="btn btn-line" href="mailto:iqoyum08@gmail.com?subject=Project%20for%20Qoyum" data-i18n="contact_btn">✉ iqoyum08@gmail.com</a>
+          <button class="btn btn-line" id="copy-email" type="button" data-i18n="copy_btn">Copy email</button>
+        </div>
+        <div class="socials">
+          <a href="https://github.com/Lilqee29" target="_blank" rel="noopener">GitHub @Lilqee29 ↗</a>
+          <span>TikTok @qomex_</span>
+          <span>Instagram @qoyum.motion</span>
+          <span data-i18n="social_loc">Rennes, France</span>
+          <span data-i18n="social_lang">EN native · FR B1/B2</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  </div>
+  <div data-view-panel="projects" id="view-projects" role="tabpanel" hidden>
+  <!-- PROJECTS -->
+  <section id="work">
+    <div class="wrap">
+      <span class="sec-num reveal">01 — <span data-i18n="k_work">Selected work</span></span>
+      <h2 class="reveal" data-i18n-html="work_h">Things I've <span class='accent'>shipped</span></h2>
+      <p class="sec-sub reveal" data-i18n="work_sub">Products I've designed and built end to end — from database to interface. More code lives on my GitHub.</p>
+      <div id="proj-list"></div>
+      <div class="stack-label" data-i18n="also_gh">Also on my GitHub</div>
+      <div class="repo-grid" id="repo-grid"></div>
+      <a class="gh-more reveal" href="https://github.com/Lilqee29" target="_blank" rel="noopener">
+        <span data-i18n="gh_more">All 35 repos on GitHub — @Lilqee29</span> ↗
+      </a>
+      <div class="stack-label" data-i18n="stack_lbl">Stack I work in</div>
+      <div class="stack-line" id="stack-line"></div>
+    </div>
+  </section>
+
+  </div>
+  <div data-view-panel="about" id="view-about" role="tabpanel" hidden>
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <span class="sec-num reveal">01 — <span data-i18n="k_about">About me</span></span>
+      <div class="about-grid">
+        <div class="reveal">
+          <h2 data-i18n-html="about_h">Builder first. <span class='accent'>Direct, always.</span></h2>
+          <p class="about-lead" data-i18n-html="about_p1"><strong>I'm Ibrahim Qoyum, based in Rennes.</strong> Full-stack developer and motion designer: I build booking, admin and AI voice systems for businesses, and I edit video in After Effects and Premiere Pro — TikTok @qomex_, Instagram @qoyum.motion.</p>
+          <p class="about-p" data-i18n="about_p2">My focus is software engineering — secure systems, clean interfaces, and tools businesses can actually run. I learn fast, I work fluently with AI, and I'd rather show you a working demo than talk about one.</p>
+          <div class="traits">
+            <span data-i18n="trait1">Direct</span><span data-i18n="trait2">Builder</span><span data-i18n="trait3">Learns fast</span><span data-i18n="trait4">AI-fluent</span>
+          </div>
+          <div class="about-ctas">
+            <a class="btn btn-lime js-book" href="https://docs.google.com/forms/d/e/1FAIpQLSfS9npvXvXZksSeAhQI0YQd8WdLGgnFvyGvYAKSNMdAsUpLbA/viewform" target="_blank" rel="noopener" data-i18n="about_book">Book me →</a>
+            <a class="btn btn-ghost" href="https://github.com/Lilqee29" target="_blank" rel="noopener" data-i18n="about_gh_btn">GitHub @Lilqee29 ↗</a>
+          </div>
+        </div>
+        <dl class="fact-list reveal">
+          <div class="fact"><dt data-i18n="fact_name">Name</dt><dd>Ibrahim Qoyum</dd></div>
+          <div class="fact"><dt data-i18n="fact_based">Based</dt><dd data-i18n="fact_based_v">Rennes, France</dd></div>
+          <div class="fact"><dt data-i18n="fact_goal">Goal</dt><dd data-i18n="fact_goal_v">Software engineering</dd></div>
+          <div class="fact"><dt data-i18n="fact_lang">Languages</dt><dd data-i18n="fact_lang_v">English native · French B1/B2</dd></div>
+          <div class="fact"><dt data-i18n="fact_off">Off-screen</dt><dd data-i18n="fact_off_v">Football player</dd></div>
+          <div class="fact"><dt data-i18n="fact_gh">GitHub</dt><dd><a href="https://github.com/Lilqee29" target="_blank" rel="noopener" data-i18n="fact_gh_v">@Lilqee29 · 35 public repos</a></dd></div>
+        </dl>
+      </div>
+      <div class="stack-label" data-i18n="about_stack">Stack I work in</div>
+      <div class="stack-grid" id="about-stack"></div>
+      <p class="stack-note" data-i18n-html="stack_note"></p>
+      <div class="stack-label" data-i18n="about_find">Find me</div>
+      <div class="handles-grid">
+        <div class="handle-card"><span class="plat">TikTok</span><span class="at">@qomex_</span></div>
+        <div class="handle-card"><span class="plat">Instagram</span><span class="at">@qoyum.motion</span></div>
+        <a class="handle-card" href="https://github.com/Lilqee29" target="_blank" rel="noopener"><span class="plat">GitHub</span><span class="at">@Lilqee29 ↗</span></a>
+        <a class="handle-card" href="mailto:iqoyum08@gmail.com"><span class="plat">Email</span><span class="at">iqoyum08@gmail.com</span></a>
+      </div>
+    </div>
+  </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Qoyum — Ibrahim Qoyum</span>
+    <a href="https://github.com/Lilqee29" target="_blank" rel="noopener">github.com/Lilqee29 ↗</a>
+    <span data-i18n="foot">Full-stack developer &amp; motion designer · Rennes, France</span>
+  </div>
+</footer>
+
+<div class="sticky-cta">
+  <button class="btn btn-ghost" id="tour-start-m" type="button" data-i18n="sticky_tour">✦ Guided tour</button>
+  <a class="btn btn-lime js-book" href="https://docs.google.com/forms/d/e/1FAIpQLSfS9npvXvXZksSeAhQI0YQd8WdLGgnFvyGvYAKSNMdAsUpLbA/viewform" target="_blank" rel="noopener" data-i18n="sticky_mail">Book me</a>
+</div>
+<div class="toast" id="toast"></div>
+
+<!-- GUIDED TOUR -->
+<div id="guide" role="dialog" aria-live="polite" aria-label="Guided tour">
+  <div class="guide-top">
+    <span class="guide-avatar">Q</span>
+    <span class="guide-who" data-i18n="guide_who">Qoyum · your guide</span>
+    <span class="guide-count" id="guide-count"></span>
+    <button class="guide-x" id="guide-x" type="button" aria-label="Close guide">×</button>
+  </div>
+  <div class="guide-bar"><i id="guide-bar-fill"></i></div>
+  <h3 id="guide-title"></h3>
+  <p id="guide-body"></p>
+  <div class="guide-actions">
+    <button class="btn btn-ghost" id="guide-back" type="button" data-i18n="guide_back">← Back</button>
+    <button class="btn btn-lime grow" id="guide-next" type="button">Next →</button>
+  </div>
+  <div class="guide-foot">
+    <button class="guide-skip" id="guide-skip" type="button" data-i18n="guide_skip">Skip the tour, I'll explore myself</button>
+  </div>
+</div>
+
+<script>
+/* ============================================================
+   BOOKING — paste Qoyum's Google Form URL between the quotes
+   below and every "Book me / Réserver" button on the page
+   (nav, hero, About, contact, sticky bar) points to it.
+   Every Book button opens this form in a new tab.
+   ============================================================ */
+var BOOKING_FORM_URL="https://docs.google.com/forms/d/e/1FAIpQLSfS9npvXvXZksSeAhQI0YQd8WdLGgnFvyGvYAKSNMdAsUpLbA/viewform";
+var LANG="en";
+var T={
+en:{
+  nav_cta:"Book me",tab_home:"Home",tab_about:"About",tab_projects:"Projects",tab_book:"Book me",
+  about_stack:"My stack — and what each tool does",about_find:"Find me",
+  stack_note:"<strong>And I adapt.</strong> If your project needs a different tool or skill, I learn it and build with it — the stack serves the project, not the other way round.",
+  stack_info:[
+    {n:"JavaScript",tag:"PRIMARY",p:"My primary language — the foundation of everything I build, front to back."},
+    {n:"Next.js",tag:"FRAMEWORK",p:"My main framework for fast, secure websites and web apps."},
+    {n:"Node.js",tag:"BACKEND",p:"The backend — APIs, booking logic, dispatch and automation."},
+    {n:"Vercel",tag:"HOSTING",p:"Deployment and hosting — your site live, fast, everywhere."},
+    {n:"Supabase",tag:"DATABASE",p:"Database and storage for missions, clients and listings."},
+    {n:"Clerk",tag:"AUTH",p:"Authentication and user management — secure sign-in, roles, protected admin."},
+    {n:"Stripe",tag:"PAYMENTS",p:"International payments — cards, subscriptions, secure checkout."},
+    {n:"Paystack",tag:"PAYMENTS",p:"Payments for Nigeria and Africa-based clients."},
+    {n:"Lemon Squeezy",tag:"PAYMENTS",p:"Payments for digital products and subscriptions — checkout, licensing and taxes handled."},
+    {n:"Expo",tag:"MOBILE",p:"iOS and mobile applications from one codebase."},
+    {n:"After Effects + Premiere Pro",tag:"MOTION",p:"Video edits and motion design that stop the scroll."}
+  ],
+  avail:"Open for work",badge_collab:"Open to contributions / collaborations",badge_remote:"Remote · Worldwide",
+  h1a:"I don't just build websites.",h1b:"I build the first impression",h1c:"that makes people trust your business.",
+  hero_sub:"<strong>Qoyum — full-stack developer &amp; motion designer.</strong> Booking systems, secure admin, AI concierge and motion — designed in Rennes, working with clients anywhere.",
+  cta_tour:"✦ Take the guided tour",cta_demo:"▶ Try the live demo",
+  journey_label:"Follow the path — I'll hold your hand",
+  journey:["Start here","Pick an industry","Book it","Admin dashboard","AI concierge","Video editing","My projects","About me","Book me"],
+  k_demo:"Live demo",k_svc:"Services",k_edit:"Motion editing",k_work:"Selected work",k_proc:"Process",
+  demo_h:"One system. <span class='accent'>Adapted to your business.</span>",
+  demo_badge:"DEMO CONCEPT",
+  demo_sub:"Sentinel Sécurité is a fictional security company — a demo concept, not a client. Pick a service, book a mission, then run it from dispatch. Then switch industry above: same booking, admin and AI concierge, re-skinned live for a restaurant, a gym, a driving school. I adapt the system to your business, not the other way round.",
+  demo_live:"● LIVE DEMO",
+  rest_meta:"Security company · Rennes — guarding, patrols, events & remote monitoring, bookable online",
+  f_day:"3 · Day",f_time:"Time slot",f_guests:"Agents needed",guests_lbl:"agents on site",
+  f_name:"Your name / company",name_ph:"e.g. Marie Dupont — Logistique Nord",
+  book_btn:"Request this mission →",conf_t:"✓ Mission request received!",
+  admin_head:"DISPATCH — MISSIONS",admin_lock:"protected admin",
+  th_name:"Name",th_when:"When",th_guests:"Guests",th_status:"Status",
+  admin_empty:"New requests land here instantly.",
+  voice_head:"AI VOICE CONCIERGE — 02:37, URGENT CALL",
+  voice_play:"Play the call",voice_replay:"Replay the call",
+  voice_note:"answers 24/7 · dispatches · sends you the summary",
+  f_service:"1 · Choose a service",f_site:"2 · Site to protect",site_ph:"e.g. Warehouse, Zone Nord, Rennes",
+  f_slot:"Time slot",f_agents:"Agents needed",agents_lbl:"agents on site",f_phone:"Phone",phone_ph:"+33 6 00 00 00 00",
+  ops_services:"Services listed & bookable",ops_cover:"AI concierge answering",ops_lang:"Languages — FR / EN",ops_roles:"Portal roles & permissions",
+  dispatch_note:"New requests land here instantly. Advance a mission: New → Assigned → In progress → Done.",
+  roster_head:"AGENT ROSTER — AVAILABILITY",roster_note:"Assigning a mission pulls the first available agent — watch the roster update.",
+  roster_free:function(n){return n+" available";},
+  log_head:"INCIDENT & AUDIT LOG",log_live:"● recording",
+  log_note:"Every mission, assignment and login is written to the audit log — who did what, and when.",
+  portal_head:"SECURE CLIENT PORTAL",portal_role:"Sign in as (demo)",portal_btn:"Sign in to the portal →",
+  portal_ok_tpl:function(role){return "<b>✓ Signed in as "+role+" (demo).</b> Session protected — 2FA verified, encrypted connection. Below: exactly what this role is allowed to see and do.";},
+  eng_h:"The engineering <span class='accent'>underneath</span>",
+  eng_p:"Honest demo wording: this page is a front-end maquette with demo data — nothing is sent or saved. In a real build, the same screens sit on secure authentication with roles and permissions, an audit log on every action, encrypted transport (HTTPS/TLS), and a protected admin only your team can open.",
+  eng_badges:["<b>Auth</b> + 2FA","<b>Roles</b> & permissions","<b>Audit log</b> on every action","<b>Encrypted</b> data · TLS","<b>Protected</b> admin","Automatic <b>backups</b>"],
+  demo_services:[
+    {t:"Guarding",d:"Static agents on site — reception, access control, deterrence.",tag:"Gardiennage"},
+    {t:"Patrols & rounds",d:"Scheduled and random rounds with checkpoint reporting.",tag:"Rondes"},
+    {t:"Event security",d:"Crowd safety, entry screening and backstage control.",tag:"Événementiel"},
+    {t:"Remote monitoring",d:"Alarm & CCTV monitoring with verified dispatch.",tag:"Télésurveillance"}
+  ],
+  demo_slots:["06:00 – 14:00","14:00 – 22:00","22:00 – 06:00 · night","Urgent — now"],
+  mission_status:["New","Assigned","In progress","Done"],
+  advance_lbl:["Assign agent →","Start mission →","Complete ✓"],
+  agents_word:function(n){return n+(n>1?" agents":" agent");},
+  unassigned:"No agent yet",
+  roster_roles:["Team leader","Patrol agent","Event agent"],
+  roster_status:["Available","On mission","Resting"],
+  portal_roles:["Admin","Client","Agent"],
+  portal_perms:[
+    ["All missions","Dispatch & assign","Agent roster","Audit log","Billing"],
+    ["My missions","Incident reports","Invoices","Request a mission"],
+    ["My shifts","Checkpoints","Incident report","My availability"]
+  ],
+  log_tpl:{
+    patrol:"<b>Patrol completed</b> — Logistique Nord, 6/6 checkpoints scanned.",
+    alarm_ok:"<b>Alarm verified</b> — remote monitoring, false alarm, client notified.",
+    audit_login:"<b>Audit</b> — admin sign-in, 2FA verified.",
+    created:function(ref,svc){return "<b>Mission created</b> — "+ref+" · "+svc+", status: New.";},
+    assigned:function(ref,agent){return "<b>Agent assigned</b> — "+agent+" dispatched to "+ref+".";},
+    started:function(ref){return "<b>Mission in progress</b> — "+ref+", agent on site.";},
+    done:function(ref){return "<b>Mission completed</b> — "+ref+", report filed.";},
+    portal:function(role){return "<b>Audit</b> — portal sign-in as "+role+" (demo), 2FA verified.";}
+  },
+  conf_tpl2:function(name,svc,site,day,slot,agents,code){return "Thanks "+name+" — <b>"+svc+"</b> at "+site+", "+day+", "+slot+", "+agents+". The request just landed in dispatch as <b>New</b>; a confirmation SMS would go to your phone. <span class='code'>Ref "+code+"</span>";},
+
+  svc_h:"What I <span class='accent'>build</span>",
+  svc_sub:"One person for the whole system — site, bookings, admin, AI phone and the video that brings people in. No agency layers, no hand-offs. And pricing tailored to your project and your pocket — affordable, flexible, agreed before we start.",
+  sec_h:"Security, built in — not bolted on",
+  sec_p:"Honest version: I build on proven, maintained tools (Clerk authentication, Supabase database, Stripe, Paystack & Lemon Squeezy payments, HTTPS everywhere) and lock down what matters — your admin, your customer data, your money. No fake certifications, just solid engineering.",
+  edit_h:"I also cut video that <span class='accent'>stops the scroll.</span>",
+  edit_sub:"Editing is where I started — motion design in After Effects and Premiere Pro, posted on my own channels every week. The same craft, pointed at your business: edits that make people stop, watch, and book.",
+  edit_tools_lbl:"Tools",edit_offer:"Tailored <span class='accent'>to you.</span>",edit_offer_sub:"Affordable pricing shaped around your project and your pocket — tell me what you need, and we'll find a formula that fits your budget.",edit_cta:"Order an edit →",
+  edit_items:[
+    "<b>Promo edits for TikTok &amp; Instagram</b> — vertical, hook-first, cut to the beat so people actually finish watching.",
+    "<b>Motion design &amp; sound design</b> — titles, transitions and SFX in After Effects and Premiere Pro, not a template app.",
+    "<b>Edits that feed your bookings</b> — the video brings them in, the booking system I build catches them. One person, both ends."
+  ],
+  work_h:"Things I've <span class='accent'>shipped</span>",
+  work_sub:"Featured builds first, then the rest of the workshop — 35 public repos on my GitHub, all linked.",
+  gh_more:"All 35 repos on GitHub — @Lilqee29",also_gh:"More from my GitHub",
+  stack_lbl:"Stack I work in",
+  k_about:"About me",
+  about_h:"Builder first. <span class='accent'>Direct, always.</span>",
+  about_p1:"<strong>I'm Ibrahim Qoyum, based in Rennes.</strong> I don't just build websites — I build the first impression that makes people trust your business. Full-stack developer and motion designer: booking systems, secure admin and AI voice concierge for businesses, plus video editing in After Effects and Premiere Pro — TikTok @qomex_, Instagram @qoyum.motion.",
+  about_p2:"My focus is software engineering — secure systems, clean interfaces, and tools businesses can actually run. I learn fast, I work fluently with AI, and I'd rather show you a working demo than talk about one.",
+  fact_name:"Name",fact_based:"Based",fact_based_v:"Rennes, France",
+  fact_goal:"Goal",fact_goal_v:"Software engineering",
+  fact_lang:"Languages",fact_lang_v:"English native · French B1/B2",
+  fact_off:"Off-screen",fact_off_v:"Football player",
+  fact_gh:"GitHub",fact_gh_v:"@Lilqee29 · 35 public repos",
+  trait1:"Direct",trait2:"Builder",trait3:"Learns fast",trait4:"AI-fluent",
+  about_book:"Book me →",about_gh_btn:"GitHub @Lilqee29 ↗",book_cta:"Book me →",
+  proc_h:"How it <span class='accent'>works</span>",
+  proc_sub:"Simple, fast, and you see it before you commit.",
+  proc_note:"<strong>Pricing?</strong> Tailored to your project and your pocket — affordable and flexible. Free demo first, then a quote that fits your budget, agreed before we start.",
+  faq_h:"Questions, <span class='accent'>answered</span>",
+  contact_h:"Got a business<br><span class='outline'>losing bookings?</span>",
+  contact_p:"Tap Book me — it opens my booking form — and tell me what you run and where it hurts — missed calls, phone-only reservations, no website. I'll reply with a free demo idea for your business, no commitment. Pricing is tailored to your project and your pocket: affordable, flexible, and agreed before we start.",
+  contact_btn:"✉ iqoyum08@gmail.com",copy_btn:"Copy email",copied:"Email copied ✓",
+  social_loc:"Rennes, France",social_lang:"EN native · FR B1/B2",
+  foot:"Full-stack developer & motion designer · Rennes, France",
+  sticky_tour:"✦ Guided tour",sticky_mail:"Book me",
+  today:"Today",tomorrow:"Tomorrow",guest_word:"Client",confirmed:"Confirmed",new_badge:"NEW",site_word:"Site to protect (demo)",
+  conf_tpl:function(){return "";},
+  sms_note:"Demo only — nothing was sent or saved. Scroll to dispatch and assign an agent.",
+  guide_who:"Qoyum · your guide",guide_back:"← Back",guide_next:"Next →",guide_start:"Start the tour →",
+  guide_finish:"Finish ✓",guide_skip:"Skip the tour, I'll explore myself",
+  guide_of:function(i,n){return "STEP "+i+" / "+n;},
+  guide_welcome:{t:"Hey, I'm Qoyum 👋",b:"First time here? I'll walk you through everything in about a minute — the live demo, my projects, and how we'd work together. You just tap Next, I hold your hand."},
+  guide_steps:[
+    {sel:"#hero",t:"Commencez ici",b:"Je ne crée pas juste des sites — je crée la première impression qui inspire confiance. Systèmes de réservation, admin sécurisé, concierge IA et motion. Cette visite vous montre chaque pièce, en direct."},
+    {sel:"#industry-switch",t:"Un système, adapté en direct",b:"La sécurité n'est qu'un exemple. Touchez Restaurant, Sport ou Auto-école — toute la démo se réadapte instantanément : services, champs de réservation, dashboard, appel IA. Même système en dessous, adapté au business. Essayez-en un."},
+    {sel:"#booking-card",t:"Réservez comme un client",b:"C'est un business fictif — un concept démo. Choisissez un service, un jour, un créneau, puis réservez. Rien n'est envoyé ni enregistré."},
+    {sel:"#admin-card",t:"Pilotez depuis l'admin",b:"Votre réservation vient d'arriver dans le dashboard protégé, statut Nouveau. Faites-la avancer étape par étape — l'équipe et le journal d'activité se mettent à jour en direct. Toute l'opération sur un écran."},
+    {sel:"#voice-card",t:"L'IA répond, 24/7",b:"Hors horaires, le concierge IA décroche en français ou en anglais, prend la réservation ou la demande urgente, et envoie le résumé au patron. Appuyez sur Écouter l'appel."},
+    {sel:"#editing",t:"Je monte aussi des vidéos",b:"Le motion design est mon autre métier — After Effects, Premiere Pro, des montages sur TikTok @qomex_ et Instagram @qoyum.motion. Le tarif est adapté à votre projet et à votre poche — abordable et flexible."},
+    {sel:"#work",t:"Mes projets",b:"ParkScan et Ardoise en avant, puis polyTRACK, Linkify et le reste de l'atelier — 35 repos publics sur mon GitHub, tous liés."},
+    {sel:"#about",t:"À propos",b:"Je suis Ibrahim Qoyum, basé à Rennes — développeur full-stack et motion designer, cap sur l'ingénierie logicielle. Direct, builder, j'apprends vite, et footballeur hors écran."},
+    {sel:"#contact-card",t:"Me réserver",b:"Appuyez sur Me réserver — ça ouvre mon formulaire de réservation — dites-moi ce que vous gérez et où ça coince, et je vous réponds avec une idée de démo gratuite, sans engagement. Le tarif est adapté à votre projet et à votre poche, on trouve une formule qui rentre dans votre budget. Merci d'avoir fait le chemin avec moi."}
+  ],
+  services:[
+    {icon:"shield",t:"Secure website development",p:"Fast, modern sites built with Next.js — HTTPS, secure authentication and protected data from day one, not patched in later.",tag:"NEXT.JS · CLERK · SUPABASE"},
+    {icon:"cal",t:"Booking sites with calendar",p:"Clients pick a service, a day and a slot and book online — done. Automatic confirmations, reminders and anti no-show flow.",tag:"CALENDAR · SMS CONFIRMATION"},
+    {icon:"dash",t:"Admin & operations dashboard",p:"Every booking, listing and payment in one protected dashboard — assign your team, track status, read the activity log. You control your business, no calling a developer for every change.",tag:"PROTECTED ADMIN · LIVE DATA"},
+    {icon:"mic",t:"AI voice concierge",p:"An AI that answers your phone at 2am, after hours, on Sundays — takes the booking or the urgent request and sends you the summary. French and English.",tag:"24/7 · MULTILINGUAL FR/EN"},
+    {icon:"list",t:"Listings & booking services",p:"Property, venue or service listings with search, availability and secure online payment built in.",tag:"SEARCH · STRIPE PAYMENTS"},
+    {icon:"play",t:"Promo video & motion",p:"Scroll-stopping edits for TikTok and Instagram, cut in After Effects and Premiere Pro — the video that fills the bookings.",tag:"AFTER EFFECTS · PREMIERE PRO"}
+  ],
+  sec_items:["Secure authentication","Protected admin access","Safe payments via Stripe","HTTPS everywhere","Automatic backups","Customer data locked down"],
+  projects:[
+    {name:"ParkScan",kind:"Next.js PWA · AI · Rennes",p:"A Next.js PWA for parking in Rennes, with AI at its core. Public on my GitHub — go read the code.",tags:["Next.js","PWA","AI","Rennes"],gh:"parkscan-app"},
+    {name:"Ardoise",kind:"TypeScript · SaaS restauration",p:"A SaaS product for restaurants, built in TypeScript — booking, admin and payments, end to end.",tags:["TypeScript","SaaS","Restaurants"],gh:"Ardoise"}
+  ],
+  gh_view:"View on GitHub ↗",
+  steps:[
+    {t:"We talk",p:"Tell me about your business and the problem — missed calls, no bookings online, an outdated site."},
+    {t:"Free demo",p:"I build a demo of your system first. You see exactly what you'd get, then we agree a formula tailored to your project and your budget."},
+    {t:"I build it",p:"Site, booking, admin, AI voice — built, secured and tested. You follow progress as it comes together."},
+    {t:"You run it",p:"Launch, handover and a walkthrough of your dashboard. Support and upgrades when you need them."}
+  ],
+  faqs:[
+    {q:"How much does it cost?",a:"It depends on your project — and your pocket. I don't do one-size-fits-all price lists: tell me what you need, you see a free demo first, then I quote a formula tailored to your taste and your budget. Affordable, flexible, agreed before we start — no surprises."},
+    {q:"Is the demo a real client site?",a:"No — and I won't pretend otherwise. Every business in the demo is fictional — security, restaurant, gym, driving school — demo concepts I built to show one system adapting live: service listings, booking, admin dashboard, team roster, activity log, secure portal and AI voice transcript. Your version would be built around your business, your services, your way of working."},
+    {q:"How does the AI voice concierge work?",a:"When a client calls and you can't pick up — after hours, during service, on Sunday — the AI answers in French or English, takes the booking or request details, confirms it, and sends you a summary. You stop losing clients to voicemail."},
+    {q:"How secure is it, really?",a:"Your admin sits behind secure authentication, payments run through Stripe (I never touch card details), everything is served over HTTPS, and your data is backed up. I build on maintained platforms like Clerk and Supabase rather than rolling my own security — that's the honest, professional way."},
+    {q:"Can you do listings / a marketplace, not just bookings?",a:"Yes. Listings with search, availability calendars and secure payment are the same engineering as the booking system. Tell me what you're listing and I'll quote a formula that fits your budget."},
+    {q:"What do you need from me to start?",a:"Your business name, what you offer, your hours, and any photos or logo you have. I handle the rest — and you see a demo before committing to the full build."},
+    {q:"Where are you based? Can we work remotely?",a:"Rennes, France. Local businesses: happy to meet in person. Everywhere else: fully remote, in English or French."}
+  ],
+  voice:[
+    {who:"AI concierge · 02:37",cls:"ai",text:"Sentinel Sécurité, bonsoir — je vous écoute. / Hello, how can I help?"},
+    {who:"Caller · warehouse manager",cls:"caller",text:"Sorry, English please — our alarm just went off at the Zone Nord warehouse."},
+    {who:"AI concierge",cls:"ai",text:"Switching to English. I have your site on file. I'm dispatching the nearest patrol agent now — ETA 12 minutes."},
+    {who:"Caller",cls:"caller",text:"Thank you. Can he call me when he arrives?"},
+    {who:"AI concierge",cls:"ai",text:"Of course. Agent assigned, mission created in dispatch, and the duty manager just received the summary by SMS. Stay on the line if you feel unsafe."}
+  ]
+},
+fr:{
+  nav_cta:"Me réserver",tab_home:"Accueil",tab_about:"À propos",tab_projects:"Projets",tab_book:"Me réserver",
+  about_stack:"Ma stack — et à quoi sert chaque outil",about_find:"Me retrouver",
+  stack_note:"<strong>Et je m'adapte.</strong> Si votre projet demande un autre outil ou une autre compétence, je l'apprends et je construis avec — la stack sert le projet, pas l'inverse.",
+  stack_info:[
+    {n:"JavaScript",tag:"PRINCIPAL",p:"Mon langage principal — la fondation de tout ce que je construis, du front au back."},
+    {n:"Next.js",tag:"FRAMEWORK",p:"Mon framework principal pour des sites et applications web rapides et sécurisés."},
+    {n:"Node.js",tag:"BACKEND",p:"Le backend — APIs, logique de réservation, dispatch et automatisation."},
+    {n:"Vercel",tag:"HÉBERGEMENT",p:"Déploiement et hébergement — votre site en ligne, rapide, partout."},
+    {n:"Supabase",tag:"BASE DE DONNÉES",p:"Base de données et stockage pour les missions, clients et listings."},
+    {n:"Clerk",tag:"AUTH",p:"Authentification et gestion des utilisateurs — connexion sécurisée, rôles, admin protégé."},
+    {n:"Stripe",tag:"PAIEMENTS",p:"Paiements internationaux — cartes, abonnements, checkout sécurisé."},
+    {n:"Paystack",tag:"PAIEMENTS",p:"Paiements pour les clients au Nigeria et en Afrique."},
+    {n:"Lemon Squeezy",tag:"PAIEMENTS",p:"Paiements pour produits digitaux et abonnements — checkout, licences et taxes gérés."},
+    {n:"Expo",tag:"MOBILE",p:"Applications iOS et mobiles depuis une seule codebase."},
+    {n:"After Effects + Premiere Pro",tag:"MOTION",p:"Montages vidéo et motion design qui arrêtent le scroll."}
+  ],
+  avail:"Disponible pour travailler",badge_collab:"Ouvert aux collaborations",badge_remote:"À distance · Partout",
+  h1a:"Je ne crée pas juste des sites.",h1b:"Je crée la première impression",h1c:"qui inspire confiance.",
+  hero_sub:"<strong>Qoyum — développeur full-stack &amp; motion designer.</strong> Systèmes de réservation, admin sécurisé, concierge IA et motion — conçu à Rennes, pour des clients partout dans le monde.",
+  cta_tour:"✦ Faire la visite guidée",cta_demo:"▶ Essayer la démo",
+  journey_label:"Suivez le chemin — je vous tiens la main",
+  journey:["Commencer ici","Choisir un secteur","Réserver","Dashboard admin","Concierge IA","Montage vidéo","Mes projets","À propos","Me réserver"],
+  k_demo:"Démo live",k_svc:"Services",k_edit:"Montage vidéo",k_work:"Projets",k_proc:"Processus",
+  demo_h:"Un système. <span class='accent'>Adapté à votre business.</span>",
+  demo_badge:"CONCEPT DÉMO",
+  demo_sub:"Sentinel Sécurité est une entreprise de sécurité fictive — un concept démo, pas un client. Choisissez un service, réservez une mission, pilotez-la depuis le dispatch. Puis changez de secteur ci-dessus : même réservation, même admin, même concierge IA, réadaptés en direct pour un restaurant, une salle de sport, une auto-école. J'adapte le système à votre business, pas l'inverse.",
+  demo_live:"● DÉMO LIVE",
+  rest_meta:"Entreprise de sécurité · Rennes — gardiennage, rondes, événementiel & télésurveillance, réservables en ligne",
+  f_day:"3 · Jour",f_time:"Créneau",f_guests:"Agents nécessaires",guests_lbl:"agents sur site",
+  f_name:"Votre nom / société",name_ph:"ex. Marie Dupont — Logistique Nord",
+  book_btn:"Demander cette mission →",conf_t:"✓ Demande de mission reçue !",
+  admin_head:"DISPATCH — MISSIONS",admin_lock:"admin protégé",
+  th_name:"Nom",th_when:"Quand",th_guests:"Convives",th_status:"Statut",
+  admin_empty:"Les nouvelles demandes arrivent ici instantanément.",
+  voice_head:"CONCIERGE VOCAL IA — 02H37, APPEL URGENT",
+  voice_play:"Écouter l'appel",voice_replay:"Réécouter l'appel",
+  voice_note:"répond 24/7 · dispatche · vous envoie le résumé",
+  f_service:"1 · Choisissez un service",f_site:"2 · Site à protéger",site_ph:"ex. Entrepôt, Zone Nord, Rennes",
+  f_slot:"Créneau horaire",f_agents:"Agents nécessaires",agents_lbl:"agents sur site",f_phone:"Téléphone",phone_ph:"+33 6 00 00 00 00",
+  ops_services:"Services listés & réservables",ops_cover:"Concierge IA qui répond",ops_lang:"Langues — FR / EN",ops_roles:"Rôles & permissions du portail",
+  dispatch_note:"Les nouvelles demandes arrivent ici instantanément. Faites avancer une mission : Nouveau → Assigné → En cours → Terminé.",
+  roster_head:"ÉQUIPE — DISPONIBILITÉS",roster_note:"Assigner une mission mobilise le premier agent disponible — regardez l'équipe se mettre à jour.",
+  roster_free:function(n){return n+" disponible"+(n>1?"s":"");},
+  log_head:"JOURNAL D'INCIDENTS & D'AUDIT",log_live:"● enregistrement",
+  log_note:"Chaque mission, assignation et connexion est écrite dans le journal d'audit — qui a fait quoi, et quand.",
+  portal_head:"PORTAIL CLIENT SÉCURISÉ",portal_role:"Se connecter en tant que (démo)",portal_btn:"Entrer dans le portail →",
+  portal_ok_tpl:function(role){return "<b>✓ Connecté en tant que "+role+" (démo).</b> Session protégée — 2FA vérifiée, connexion chiffrée. Ci-dessous : exactement ce que ce rôle peut voir et faire.";},
+  eng_h:"L'ingénierie <span class='accent'>en dessous</span>",
+  eng_p:"Version honnête : cette page est une maquette front-end avec des données de démo — rien n'est envoyé ni enregistré. Dans une vraie version, les mêmes écrans reposent sur une authentification sécurisée avec rôles et permissions, un journal d'audit sur chaque action, un transport chiffré (HTTPS/TLS), et un admin protégé que seule votre équipe peut ouvrir.",
+  eng_badges:["<b>Auth</b> + 2FA","<b>Rôles</b> & permissions","<b>Journal d'audit</b> sur chaque action","Données <b>chiffrées</b> · TLS","Admin <b>protégé</b>","<b>Sauvegardes</b> automatiques"],
+  demo_services:[
+    {t:"Gardiennage",d:"Agents statiques sur site — accueil, contrôle d'accès, dissuasion.",tag:"Gardiennage"},
+    {t:"Rondes & patrouilles",d:"Rondes programmées et aléatoires, rapports aux points de contrôle.",tag:"Rondes"},
+    {t:"Événementiel",d:"Sécurité des foules, filtrage à l'entrée, contrôle backstage.",tag:"Événementiel"},
+    {t:"Télésurveillance",d:"Surveillance alarmes & vidéo, intervention vérifiée.",tag:"Télésurveillance"}
+  ],
+  demo_slots:["06h00 – 14h00","14h00 – 22h00","22h00 – 06h00 · nuit","Urgent — maintenant"],
+  mission_status:["Nouveau","Assigné","En cours","Terminé"],
+  advance_lbl:["Assigner un agent →","Lancer la mission →","Terminer ✓"],
+  agents_word:function(n){return n+(n>1?" agents":" agent");},
+  unassigned:"Pas encore d'agent",
+  roster_roles:["Chef d'équipe","Agent de ronde","Agent événementiel"],
+  roster_status:["Disponible","En mission","Repos"],
+  portal_roles:["Admin","Client","Agent"],
+  portal_perms:[
+    ["Toutes les missions","Dispatch & assignation","Équipe","Journal d'audit","Facturation"],
+    ["Mes missions","Rapports d'incidents","Factures","Demander une mission"],
+    ["Mes vacations","Points de contrôle","Rapport d'incident","Mes disponibilités"]
+  ],
+  log_tpl:{
+    patrol:"<b>Ronde terminée</b> — Logistique Nord, 6/6 points de contrôle scannés.",
+    alarm_ok:"<b>Alarme vérifiée</b> — télésurveillance, fausse alerte, client prévenu.",
+    audit_login:"<b>Audit</b> — connexion admin, 2FA vérifiée.",
+    created:function(ref,svc){return "<b>Mission créée</b> — "+ref+" · "+svc+", statut : Nouveau.";},
+    assigned:function(ref,agent){return "<b>Agent assigné</b> — "+agent+" dispatché sur "+ref+".";},
+    started:function(ref){return "<b>Mission en cours</b> — "+ref+", agent sur site.";},
+    done:function(ref){return "<b>Mission terminée</b> — "+ref+", rapport déposé.";},
+    portal:function(role){return "<b>Audit</b> — connexion portail en tant que "+role+" (démo), 2FA vérifiée.";}
+  },
+  conf_tpl2:function(name,svc,site,day,slot,agents,code){return "Merci "+name+" — <b>"+svc+"</b> à "+site+", "+day+", "+slot+", "+agents+". La demande vient d'arriver au dispatch en statut <b>Nouveau</b> ; un SMS de confirmation partirait sur votre téléphone. <span class='code'>Réf "+code+"</span>";},
+
+  svc_h:"Ce que je <span class='accent'>construis</span>",
+  svc_sub:"Une seule personne pour tout le système — site, réservations, admin, téléphone IA et la vidéo qui fait venir les clients. Pas d'agence, pas d'intermédiaires. Et un tarif adapté à votre projet et à votre poche — abordable, flexible, convenu avant de commencer.",
+  sec_h:"La sécurité intégrée, pas rajoutée",
+  sec_p:"Version honnête : je construis sur des outils éprouvés et maintenus (authentification Clerk, base Supabase, paiements Stripe, Paystack & Lemon Squeezy, HTTPS partout) et je verrouille l'essentiel — votre admin, vos données clients, votre argent. Pas de fausses certifications, juste de l'ingénierie solide.",
+  edit_h:"Je monte aussi des vidéos qui <span class='accent'>arrêtent le scroll.</span>",
+  edit_sub:"Le montage, c'est là que j'ai commencé — motion design sur After Effects et Premiere Pro, publié chaque semaine sur mes propres comptes. Le même savoir-faire, au service de votre business : des montages qui font s'arrêter, regarder, réserver.",
+  edit_tools_lbl:"Outils",edit_offer:"Sur mesure, <span class='accent'>pour vous.</span>",edit_offer_sub:"Un tarif abordable, adapté à votre projet et à votre poche — dites-moi ce qu'il vous faut, on trouve une formule qui rentre dans votre budget.",edit_cta:"Commander un montage →",
+  edit_items:[
+    "<b>Montages promo TikTok &amp; Instagram</b> — verticaux, hook dès la première seconde, coupés sur le rythme pour être regardés jusqu'au bout.",
+    "<b>Motion design &amp; sound design</b> — titres, transitions et SFX sur After Effects et Premiere Pro, pas une app à templates.",
+    "<b>Des vidéos qui remplissent vos réservations</b> — la vidéo fait venir, le système de réservation que je construis convertit. Une seule personne, les deux bouts."
+  ],
+  work_h:"Ce que j'ai <span class='accent'>livré</span>",
+  work_sub:"Les projets phares d'abord, puis le reste de l'atelier — 35 repos publics sur mon GitHub, tous liés.",
+  gh_more:"Les 35 repos sur GitHub — @Lilqee29",also_gh:"Plus de projets sur mon GitHub",
+  stack_lbl:"Ma stack",
+  k_about:"À propos",
+  about_h:"Builder d'abord. <span class='accent'>Direct, toujours.</span>",
+  about_p1:"<strong>Je suis Ibrahim Qoyum, basé à Rennes.</strong> Je ne crée pas juste des sites — je crée la première impression qui inspire confiance. Développeur full-stack et motion designer : systèmes de réservation, admin sécurisé et concierge vocal IA pour les businesses, plus montage vidéo sur After Effects et Premiere Pro — TikTok @qomex_, Instagram @qoyum.motion.",
+  about_p2:"Mon cap : l'ingénierie logicielle — des systèmes sécurisés, des interfaces propres, et des outils que les businesses peuvent vraiment piloter. J'apprends vite, je travaille couramment avec l'IA, et je préfère vous montrer une démo qui marche plutôt qu'en parler.",
+  fact_name:"Nom",fact_based:"Basé à",fact_based_v:"Rennes, France",
+  fact_goal:"Objectif",fact_goal_v:"Ingénierie logicielle",
+  fact_lang:"Langues",fact_lang_v:"Anglais natif · Français B1/B2",
+  fact_off:"Hors écran",fact_off_v:"Footballeur",
+  fact_gh:"GitHub",fact_gh_v:"@Lilqee29 · 35 repos publics",
+  trait1:"Direct",trait2:"Builder",trait3:"Apprend vite",trait4:"À l'aise avec l'IA",
+  about_book:"Me réserver →",about_gh_btn:"GitHub @Lilqee29 ↗",book_cta:"Me réserver →",
+  proc_h:"Comment ça <span class='accent'>marche</span>",
+  proc_sub:"Simple, rapide, et vous voyez le résultat avant de vous engager.",
+  proc_note:"<strong>Le tarif ?</strong> Adapté à votre projet et à votre poche — abordable et flexible. Démo gratuite d'abord, puis un devis qui rentre dans votre budget, convenu avant de commencer.",
+  faq_h:"Vos questions, <span class='accent'>mes réponses</span>",
+  contact_h:"Votre business<br><span class='outline'>perd des réservations ?</span>",
+  contact_p:"Appuyez sur Me réserver — ça ouvre mon formulaire — et dites-moi ce que vous gérez et où ça coince — appels manqués, réservations uniquement par téléphone, pas de site web. Je vous réponds avec une idée de démo gratuite, sans engagement. Le tarif est adapté à votre projet et à votre poche : abordable, flexible, et convenu avant de commencer.",
+  contact_btn:"✉ iqoyum08@gmail.com",copy_btn:"Copier l'email",copied:"Email copié ✓",
+  social_loc:"Rennes, France",social_lang:"EN natif · FR B1/B2",
+  foot:"Développeur full-stack & motion designer · Rennes, France",
+  sticky_tour:"✦ Visite guidée",sticky_mail:"Me réserver",
+  today:"Aujourd'hui",tomorrow:"Demain",guest_word:"Client",confirmed:"Confirmé",new_badge:"NOUVEAU",site_word:"Site à protéger (démo)",
+  conf_tpl:function(){return "";},
+  sms_note:"Démo uniquement — rien n'a été envoyé ni enregistré. Descendez au dispatch et assignez un agent.",
+  guide_who:"Qoyum · votre guide",guide_back:"← Retour",guide_next:"Suivant →",guide_start:"Commencer la visite →",
+  guide_finish:"Terminer ✓",guide_skip:"Passer la visite, j'explore seul",
+  guide_of:function(i,n){return "ÉTAPE "+i+" / "+n;},
+  guide_welcome:{t:"Salut, moi c'est Qoyum 👋",b:"Première visite ? Je vous montre tout en une minute environ — la démo live, mes projets, et comment on travaillerait ensemble. Vous appuyez sur Suivant, je vous tiens la main."},
+  guide_steps:[
+    {sel:"#hero",t:"Commencez ici",b:"Je ne crée pas juste des sites — je crée la première impression qui inspire confiance. Systèmes de réservation, admin sécurisé, concierge IA et motion. Cette visite vous montre chaque pièce, en direct, sur une démo d'entreprise de sécurité."},
+    {sel:"#booking-card",t:"Réservez une mission de sécurité",b:"Sentinel Sécurité est une société fictive — un concept démo. Choisissez un service (gardiennage, rondes, événementiel, télésurveillance), un site, un créneau, le nombre d'agents — puis demandez la mission. Rien n'est envoyé ni enregistré."},
+    {sel:"#admin-card",t:"Pilotez-la depuis le dispatch",b:"Votre mission vient d'arriver dans le dispatch protégé, statut Nouveau. Appuyez sur Assigner un agent, puis Lancer la mission — l'équipe et le journal d'incidents & d'audit se mettent à jour en direct. Toute l'opération sur un écran."},
+    {sel:"#voice-card",t:"02h37 — l'IA répond",b:"Un appel d'alarme en pleine nuit. Le concierge IA répond en français, bascule en anglais, dispatche l'agent le plus proche et envoie le résumé. Appuyez sur Écouter l'appel."},
+    {sel:"#editing",t:"Je monte aussi des vidéos",b:"Le motion design est mon autre métier — After Effects, Premiere Pro, des montages sur TikTok @qomex_ et Instagram @qoyum.motion. Le tarif est adapté à votre projet et à votre poche — abordable et flexible."},
+    {sel:"#work",t:"Mes projets",b:"ParkScan et Ardoise en avant, puis polyTRACK, Linkify et le reste de l'atelier — 35 repos publics sur mon GitHub, tous liés."},
+    {sel:"#about",t:"À propos",b:"Je suis Ibrahim Qoyum, basé à Rennes — développeur full-stack et motion designer, cap sur l'ingénierie logicielle. Direct, builder, j'apprends vite, et footballeur hors écran."},
+    {sel:"#contact-card",t:"Me réserver",b:"Appuyez sur Me réserver — ça ouvre mon formulaire de réservation — dites-moi ce que vous gérez et où ça coince, et je vous réponds avec une idée de démo gratuite, sans engagement. Le tarif est adapté à votre projet et à votre poche, on trouve une formule qui rentre dans votre budget. Merci d'avoir fait le chemin avec moi."}
+  ],
+  services:[
+    {icon:"shield",t:"Développement de sites sécurisés",p:"Des sites rapides et modernes en Next.js — HTTPS, authentification sécurisée et données protégées dès le premier jour, pas rafistolés après.",tag:"NEXT.JS · CLERK · SUPABASE"},
+    {icon:"cal",t:"Sites de réservation + calendrier",p:"Vos clients choisissent un service, un jour et un créneau et réservent en ligne — c'est fait. Confirmations automatiques, rappels et anti no-show.",tag:"CALENDRIER · CONFIRMATION SMS"},
+    {icon:"dash",t:"Dashboard admin & opérations",p:"Toutes vos réservations, listings et paiements dans un tableau de bord protégé — assignez votre équipe, suivez les statuts, lisez le journal d'activité. Vous contrôlez votre business, sans appeler un développeur à chaque changement.",tag:"ADMIN PROTÉGÉ · DONNÉES LIVE"},
+    {icon:"mic",t:"Concierge vocal IA",p:"Une IA qui répond à votre téléphone à 2h du matin, après la fermeture, le dimanche — prend la réservation ou la demande urgente et vous envoie le résumé. En français et en anglais.",tag:"24/7 · MULTILINGUE FR/EN"},
+    {icon:"list",t:"Listings & services de réservation",p:"Listings de biens, lieux ou services avec recherche, disponibilités et paiement en ligne sécurisé intégrés.",tag:"RECHERCHE · PAIEMENTS STRIPE"},
+    {icon:"play",t:"Vidéo promo & motion",p:"Des montages qui arrêtent le scroll sur TikTok et Instagram, réalisés sur After Effects et Premiere Pro — la vidéo qui remplit vos réservations.",tag:"AFTER EFFECTS · PREMIERE PRO"}
+  ],
+  sec_items:["Authentification sécurisée","Accès admin protégé","Paiements sûrs via Stripe","HTTPS partout","Sauvegardes automatiques","Données clients verrouillées"],
+  projects:[
+    {name:"ParkScan",kind:"PWA Next.js · IA · Rennes",p:"Une PWA Next.js pour le stationnement à Rennes, avec l'IA au cœur. En public sur mon GitHub — allez lire le code.",tags:["Next.js","PWA","IA","Rennes"],gh:"parkscan-app"},
+    {name:"Ardoise",kind:"TypeScript · SaaS restauration",p:"Un produit SaaS pour la restauration, construit en TypeScript — réservation, admin et paiements, de bout en bout.",tags:["TypeScript","SaaS","Restauration"],gh:"Ardoise"}
+  ],
+  gh_view:"Voir sur GitHub ↗",
+  steps:[
+    {t:"On discute",p:"Parlez-moi de votre business et du problème — appels manqués, pas de réservation en ligne, site dépassé."},
+    {t:"Démo gratuite",p:"Je construis d'abord une démo de votre système. Vous voyez exactement ce que vous obtiendrez, puis on convient d'une formule adaptée à votre projet et à votre budget."},
+    {t:"Je construis",p:"Site, réservation, admin, voix IA — construit, sécurisé et testé. Vous suivez l'avancement en direct."},
+    {t:"Vous gérez",p:"Lancement, remise des clés et formation à votre dashboard. Support et évolutions quand vous en avez besoin."}
+  ],
+  faqs:[
+    {q:"Combien ça coûte ?",a:"Ça dépend de votre projet — et de votre poche. Pas de grille tarifaire unique : dites-moi ce qu'il vous faut, vous voyez d'abord une démo gratuite, puis je vous propose une formule adaptée à votre goût et à votre budget. Abordable, flexible, convenue avant de commencer — sans surprise."},
+    {q:"La démo est-elle un vrai site client ?",a:"Non — et je ne prétendrai pas le contraire. Tous les businesses de la démo sont fictifs — sécurité, restaurant, sport, auto-école — des concepts démo pour montrer un même système qui s'adapte en direct : listings de services, réservation, dashboard admin, équipe, journal d'activité, portail sécurisé et transcription de l'appel IA. Votre version serait construite autour de votre business, vos services, votre façon de travailler."},
+    {q:"Comment fonctionne le concierge vocal IA ?",a:"Quand un client appelle et que vous ne pouvez pas décrocher — hors horaires, pendant le service, le dimanche — l'IA répond en français ou en anglais, prend les détails de la réservation ou de la demande, la confirme, et vous envoie un résumé. Vous arrêtez de perdre des clients sur répondeur."},
+    {q:"C'est vraiment sécurisé ?",a:"Votre admin est derrière une authentification sécurisée, les paiements passent par Stripe (je ne touche jamais aux cartes), tout est servi en HTTPS et vos données sont sauvegardées. Je construis sur des plateformes maintenues comme Clerk et Supabase plutôt que d'inventer ma propre sécurité — c'est la façon honnête et professionnelle."},
+    {q:"Vous faites aussi des listings / marketplaces ?",a:"Oui. Listings avec recherche, calendriers de disponibilité et paiement sécurisé : c'est la même ingénierie que le système de réservation. Dites-moi ce que vous listez et je vous propose une formule adaptée à votre budget."},
+    {q:"De quoi avez-vous besoin pour commencer ?",a:"Le nom de votre business, ce que vous proposez, vos horaires, et les photos ou le logo que vous avez. Je m'occupe du reste — et vous voyez une démo avant de vous engager sur la version complète."},
+    {q:"Vous êtes où ? On peut travailler à distance ?",a:"Rennes, France. Businesses locaux : ravi de se rencontrer en personne. Partout ailleurs : 100% à distance, en anglais ou en français."}
+  ],
+  voice:[
+    {who:"Concierge IA · 02h37",cls:"ai",text:"Sentinel Sécurité, bonsoir — je vous écoute."},
+    {who:"Appelant · responsable d'entrepôt",cls:"caller",text:"Bonsoir, l'alarme vient de se déclencher à l'entrepôt Zone Nord."},
+    {who:"Concierge IA",cls:"ai",text:"Je retrouve votre site. Je dispatche l'agent de ronde le plus proche — arrivée estimée dans 12 minutes."},
+    {who:"Appelant",cls:"caller",text:"Merci. Il peut m'appeler en arrivant ?"},
+    {who:"Concierge IA",cls:"ai",text:"Bien sûr. Agent assigné, mission créée au dispatch, et le responsable de permanence vient de recevoir le résumé par SMS."}
+  ]
+}
+};
+/* ---------- industry switcher: one system, adapted live ---------- */
+var INDUSTRY="security";
+var IND_ORDER=["security","restaurant","gym","driving"];
+function secInd(l){var t=T[l];return{
+  tab:l==="fr"?"Sécurité":"Security",ghost:"SENTINEL",
+  brand:'Sentinel <span class="accent">Sécurité</span>',domain:"sentinel-securite.demo",
+  meta:t.rest_meta,sub:t.demo_sub,opsSvc:t.ops_services,
+  svcLbl:t.f_service,siteLbl:t.f_site,sitePh:t.site_ph,siteWord:t.site_word,
+  dayLbl:t.f_day,slotLbl:t.f_slot,qtyLbl:t.f_agents,qtyUnit:t.agents_lbl,qtyWord:t.agents_word,
+  nameLbl:t.f_name,namePh:t.name_ph,bookBtn:t.book_btn,confT:t.conf_t,conf:t.conf_tpl2,sms:t.sms_note,
+  adminHead:t.admin_head,dispatchNote:t.dispatch_note,rosterHead:t.roster_head,rosterNote:t.roster_note,
+  logHead:t.log_head,logNote:t.log_note,portalHead:t.portal_head,portalEmail:"demo@sentinel-securite.demo",
+  voiceHead:t.voice_head,voiceNote:t.voice_note,
+  services:t.demo_services,slots:t.demo_slots,statuses:t.mission_status,advance:t.advance_lbl,
+  unassigned:t.unassigned,rosterRoles:t.roster_roles,rosterStatus:t.roster_status,
+  portalRoles:t.portal_roles,portalPerms:t.portal_perms,
+  log:{seed1:t.log_tpl.patrol,seed2:t.log_tpl.alarm_ok,seed3:t.log_tpl.audit_login,created:t.log_tpl.created,assigned:t.log_tpl.assigned,started:t.log_tpl.started,done:t.log_tpl.done,portal:t.log_tpl.portal},
+  voice:t.voice,words:["Gardiennage","Rondes","Événementiel","Télésurveillance","Dispatch 24/7","AI concierge FR/EN","Audit log","Portail sécurisé"],
+  ref:"SEN",defService:1,defSlot:2,defQty:2};}
+var IND={
+en:{
+restaurant:{
+  tab:"Restaurant",ghost:"MAISON",brand:'Maison <span class="accent">Saveur</span>',domain:"maison-saveur.demo",
+  meta:"Restaurant · Rennes — lunch, dinner & private events, bookable online",
+  sub:"Maison Saveur is a fictional restaurant — same system, new skin. Pick a service, book a table, then run the service from the dashboard: confirm, seat your guests, read the activity log. This is what I'd build for a real restaurant.",
+  opsSvc:"Services listed & bookable",
+  svcLbl:"1 · Choose a service",siteLbl:"2 · Seating preference",sitePh:"e.g. Terrace, quiet corner, window",siteWord:"Best available table (demo)",
+  dayLbl:"3 · Day",slotLbl:"Time",qtyLbl:"Guests",qtyUnit:"guests at the table",
+  qtyWord:function(n){return n+(n>1?" guests":" guest");},
+  nameLbl:"Your name",namePh:"e.g. Marie Dupont",
+  bookBtn:"Book this table →",confT:"✓ Table booked!",
+  conf:function(name,svc,site,day,slot,qty,code){return "Thanks "+name+" — <b>"+svc+"</b>, "+site+", "+day+", "+slot+", "+qty+". The booking just landed in the dashboard as <b>New</b>; a confirmation SMS would go to your phone. <span class='code'>Ref "+code+"</span>";},
+  sms:"Demo only — nothing was sent or saved. Scroll to the dashboard and confirm the booking.",
+  adminHead:"SERVICE — BOOKINGS",dispatchNote:"New bookings land here instantly. Advance one: New → Confirmed → Seated → Done.",
+  rosterHead:"FLOOR TEAM — AVAILABILITY",rosterNote:"Confirming a booking assigns the first available server — watch the team update.",
+  logHead:"ACTIVITY & AUDIT LOG",logNote:"Every booking, confirmation and login is written to the log — who did what, and when.",
+  portalHead:"SECURE OWNER PORTAL",portalEmail:"demo@maison-saveur.demo",
+  voiceHead:"AI VOICE CONCIERGE — 23:12, AFTER SERVICE",voiceNote:"answers 24/7 · books · sends you the summary",
+  services:[
+    {t:"Lunch service",d:"Weekday lunch, fast seating, menu of the day.",tag:"Déjeuner"},
+    {t:"Dinner service",d:"Evening tables, tasting menu, wine pairing.",tag:"Dîner"},
+    {t:"Private event",d:"Birthdays & company dinners, private room.",tag:"Événement privé"},
+    {t:"Chef's counter",d:"Six seats facing the kitchen, one seating.",tag:"Comptoir du chef"}],
+  slots:["12:00","12:45","19:30","20:45"],
+  statuses:["New","Confirmed","Seated","Done"],
+  advance:["Confirm →","Seat guests →","Complete ✓"],
+  unassigned:"No server yet",
+  rosterRoles:["Maître d'hôtel","Server","Sommelier"],
+  rosterStatus:["Available","On service","Off today"],
+  portalRoles:["Owner","Manager","Staff"],
+  portalPerms:[["All bookings","Menu & services","Team roster","Audit log","Payments"],["Today's service","Confirm bookings","No-show list"],["My tables","Today's bookings","Shift notes"]],
+  log:{seed1:"<b>Service closed</b> — 42 covers, 2 no-shows flagged automatically.",
+       seed2:"<b>Reminder sent</b> — SMS to tonight's 19:30 bookings.",
+       seed3:"<b>Audit</b> — owner sign-in, 2FA verified.",
+       created:function(ref,svc){return "<b>Booking created</b> — "+ref+" · "+svc+", status: New.";},
+       assigned:function(ref,who){return "<b>Booking confirmed</b> — "+who+" takes table "+ref+".";},
+       started:function(ref){return "<b>Guests seated</b> — "+ref+", service started.";},
+       done:function(ref){return "<b>Table completed</b> — "+ref+", bill settled.";},
+       portal:function(role){return "<b>Audit</b> — portal sign-in as "+role+" (demo), 2FA verified.";}},
+  voice:[
+    {who:"AI concierge · 23:12",cls:"ai",text:"Maison Saveur, bonsoir — je vous écoute. / Hello, how can I help?"},
+    {who:"Caller",cls:"caller",text:"Hi, do you have a table for two tomorrow evening?"},
+    {who:"AI concierge",cls:"ai",text:"Tomorrow we have 19:30 or 20:45, terrace or dining room. Which suits you?"},
+    {who:"Caller",cls:"caller",text:"20:45, terrace please. It's our anniversary."},
+    {who:"AI concierge",cls:"ai",text:"Booked — table for two, terrace, 20:45, anniversary noted for the team. Confirmation SMS on its way."}],
+  words:["Table booking","Lunch & dinner","Private events","No-show reminders","AI concierge FR/EN","Owner dashboard","Secure portal","Promo video"],
+  ref:"MAI",defService:1,defSlot:3,defQty:2},
+gym:{
+  tab:"Gym / Coaching",ghost:"PULSE",brand:'Pulse <span class="accent">Coaching</span>',domain:"pulse-coaching.demo",
+  meta:"Gym & coaching studio · Rennes — trial sessions, classes & personal training, bookable online",
+  sub:"Pulse Coaching is a fictional gym — same system, new skin. Book a trial session, then run it from the dashboard: confirm, assign a coach, start the session. This is what I'd build for a real studio.",
+  opsSvc:"Sessions listed & bookable",
+  svcLbl:"1 · Choose a session",siteLbl:"2 · Your goal",sitePh:"e.g. Lose weight, build strength, first time",siteWord:"General fitness (demo)",
+  dayLbl:"3 · Day",slotLbl:"Time",qtyLbl:"Participants",qtyUnit:"people in the session",
+  qtyWord:function(n){return n+(n>1?" participants":" participant");},
+  nameLbl:"Your name",namePh:"e.g. Sarah Martin",
+  bookBtn:"Book this session →",confT:"✓ Session booked!",
+  conf:function(name,svc,site,day,slot,qty,code){return "Thanks "+name+" — <b>"+svc+"</b> ("+site+"), "+day+", "+slot+", "+qty+". The booking just landed in the dashboard as <b>New</b>; a confirmation SMS would go to your phone. <span class='code'>Ref "+code+"</span>";},
+  sms:"Demo only — nothing was sent or saved. Scroll to the dashboard and assign a coach.",
+  adminHead:"STUDIO — SESSIONS",dispatchNote:"New bookings land here instantly. Advance one: New → Confirmed → In session → Done.",
+  rosterHead:"COACHES — AVAILABILITY",rosterNote:"Confirming a session assigns the first available coach — watch the roster update.",
+  logHead:"ACTIVITY & AUDIT LOG",logNote:"Every booking, assignment and login is written to the log — who did what, and when.",
+  portalHead:"SECURE MEMBER PORTAL",portalEmail:"demo@pulse-coaching.demo",
+  voiceHead:"AI VOICE CONCIERGE — 21:40, AFTER HOURS",voiceNote:"answers 24/7 · books trials · sends you the summary",
+  services:[
+    {t:"Free trial session",d:"First visit — tour, assessment, light workout.",tag:"Séance d'essai"},
+    {t:"Personal training",d:"1-to-1 coaching, programme built for you.",tag:"Coaching perso"},
+    {t:"Small-group class",d:"Max 8 people — strength, HIIT, mobility.",tag:"Cours collectif"},
+    {t:"Nutrition check-in",d:"30 minutes on food, habits and targets.",tag:"Nutrition"}],
+  slots:["07:00","12:15","18:30","19:45"],
+  statuses:["New","Confirmed","In session","Done"],
+  advance:["Assign coach →","Start session →","Complete ✓"],
+  unassigned:"No coach yet",
+  rosterRoles:["Head coach","Strength coach","Mobility coach"],
+  rosterStatus:["Available","In session","Resting"],
+  portalRoles:["Owner","Coach","Member"],
+  portalPerms:[["All sessions","Memberships","Coach roster","Audit log","Payments"],["My sessions","Client notes","My availability"],["My bookings","My programme","Book a session"]],
+  log:{seed1:"<b>Class completed</b> — HIIT 18:30, 8/8 attended.",
+       seed2:"<b>Trial reminder sent</b> — SMS to tomorrow's first visits.",
+       seed3:"<b>Audit</b> — owner sign-in, 2FA verified.",
+       created:function(ref,svc){return "<b>Session booked</b> — "+ref+" · "+svc+", status: New.";},
+       assigned:function(ref,who){return "<b>Coach assigned</b> — "+who+" takes session "+ref+".";},
+       started:function(ref){return "<b>Session started</b> — "+ref+", coach on the floor.";},
+       done:function(ref){return "<b>Session completed</b> — "+ref+", follow-up sent.";},
+       portal:function(role){return "<b>Audit</b> — portal sign-in as "+role+" (demo), 2FA verified.";}},
+  voice:[
+    {who:"AI concierge · 21:40",cls:"ai",text:"Pulse Coaching, bonsoir — je vous écoute. / Hello, how can I help?"},
+    {who:"Caller",cls:"caller",text:"Hi, I've never been to a gym. Can I try before joining?"},
+    {who:"AI concierge",cls:"ai",text:"Of course — the trial session is free. Tomorrow at 18:30 with Coach Léa, or Saturday 10:00?"},
+    {who:"Caller",cls:"caller",text:"Tomorrow 18:30 works."},
+    {who:"AI concierge",cls:"ai",text:"Booked. Bring sport shoes and water — confirmation SMS and directions are on their way."}],
+  words:["Trial sessions","Personal training","Small-group classes","Coach roster","AI concierge FR/EN","Member portal","Secure payments","Promo video"],
+  ref:"PLS",defService:0,defSlot:2,defQty:1},
+driving:{
+  tab:"Driving school",ghost:"PERMIS",brand:'Conduite <span class="accent">Plus</span>',domain:"conduite-plus.demo",
+  meta:"Driving school · Rennes — lessons, code training & exam prep, bookable online",
+  sub:"Conduite Plus is a fictional driving school — same system, new skin. Book a lesson, then run it from the dashboard: confirm, assign an instructor, start the lesson. This is what I'd build for a real auto-école.",
+  opsSvc:"Lessons listed & bookable",
+  svcLbl:"1 · Choose a lesson",siteLbl:"2 · Pickup point",sitePh:"e.g. République, station, your street",siteWord:"School office (demo)",
+  dayLbl:"3 · Day",slotLbl:"Time",qtyLbl:"Learners",qtyUnit:"learners in the car",
+  qtyWord:function(n){return n+(n>1?" learners":" learner");},
+  nameLbl:"Your name",namePh:"e.g. Lucas Bernard",
+  bookBtn:"Book this lesson →",confT:"✓ Lesson booked!",
+  conf:function(name,svc,site,day,slot,qty,code){return "Thanks "+name+" — <b>"+svc+"</b>, pickup: "+site+", "+day+", "+slot+", "+qty+". The booking just landed in the dashboard as <b>New</b>; a confirmation SMS would go to your phone. <span class='code'>Ref "+code+"</span>";},
+  sms:"Demo only — nothing was sent or saved. Scroll to the dashboard and assign an instructor.",
+  adminHead:"SCHOOL — LESSONS",dispatchNote:"New bookings land here instantly. Advance one: New → Confirmed → Lesson running → Done.",
+  rosterHead:"INSTRUCTORS — AVAILABILITY",rosterNote:"Confirming a lesson assigns the first available instructor — watch the roster update.",
+  logHead:"ACTIVITY & AUDIT LOG",logNote:"Every booking, assignment and login is written to the log — who did what, and when.",
+  portalHead:"SECURE LEARNER PORTAL",portalEmail:"demo@conduite-plus.demo",
+  voiceHead:"AI VOICE CONCIERGE — 20:05, AFTER HOURS",voiceNote:"answers 24/7 · books lessons · sends you the summary",
+  services:[
+    {t:"Driving lesson",d:"One hour on the road with an instructor.",tag:"Leçon de conduite"},
+    {t:"Code training",d:"Highway-code class + mock tests.",tag:"Code de la route"},
+    {t:"Exam preparation",d:"Mock exam on the real test routes.",tag:"Prépa examen"},
+    {t:"Refresher hour",d:"Back behind the wheel after a break.",tag:"Remise à niveau"}],
+  slots:["09:00","11:00","14:00","17:30"],
+  statuses:["New","Confirmed","Lesson running","Done"],
+  advance:["Assign instructor →","Start lesson →","Complete ✓"],
+  unassigned:"No instructor yet",
+  rosterRoles:["Senior instructor","Instructor","Code teacher"],
+  rosterStatus:["Available","On a lesson","Resting"],
+  portalRoles:["Owner","Instructor","Learner"],
+  portalPerms:[["All lessons","Learner files","Instructor roster","Audit log","Payments"],["My lessons","Learner progress","My availability"],["My lessons","Code results","Book a lesson"]],
+  log:{seed1:"<b>Mock exam passed</b> — 2 minor faults, exam booked.",
+       seed2:"<b>Lesson reminder sent</b> — SMS to tomorrow's learners.",
+       seed3:"<b>Audit</b> — owner sign-in, 2FA verified.",
+       created:function(ref,svc){return "<b>Lesson booked</b> — "+ref+" · "+svc+", status: New.";},
+       assigned:function(ref,who){return "<b>Instructor assigned</b> — "+who+" takes lesson "+ref+".";},
+       started:function(ref){return "<b>Lesson running</b> — "+ref+", learner picked up.";},
+       done:function(ref){return "<b>Lesson completed</b> — "+ref+", progress saved.";},
+       portal:function(role){return "<b>Audit</b> — portal sign-in as "+role+" (demo), 2FA verified.";}},
+  voice:[
+    {who:"AI concierge · 20:05",cls:"ai",text:"Conduite Plus, bonsoir — je vous écoute. / Hello, how can I help?"},
+    {who:"Caller",cls:"caller",text:"Hi, I passed my code last week. Can I start lessons?"},
+    {who:"AI concierge",cls:"ai",text:"Congratulations! First lesson tomorrow at 17:30, pickup at République — does that work?"},
+    {who:"Caller",cls:"caller",text:"Perfect. What do I bring?"},
+    {who:"AI concierge",cls:"ai",text:"Your ID and learner booklet. Booked — confirmation SMS on its way."}],
+  words:["Driving lessons","Code training","Exam prep","Instructor roster","AI concierge FR/EN","Learner portal","Secure payments","Promo video"],
+  ref:"CDP",defService:0,defSlot:3,defQty:1}
+},
+fr:{
+restaurant:{
+  tab:"Restaurant",ghost:"MAISON",brand:'Maison <span class="accent">Saveur</span>',domain:"maison-saveur.demo",
+  meta:"Restaurant · Rennes — déjeuner, dîner & événements privés, réservables en ligne",
+  sub:"Maison Saveur est un restaurant fictif — même système, nouvelle peau. Choisissez un service, réservez une table, puis pilotez le service depuis le dashboard : confirmez, installez vos convives, lisez le journal. C'est ce que je construirais pour un vrai restaurant.",
+  opsSvc:"Services listés & réservables",
+  svcLbl:"1 · Choisissez un service",siteLbl:"2 · Préférence de table",sitePh:"ex. Terrasse, coin calme, fenêtre",siteWord:"Meilleure table dispo (démo)",
+  dayLbl:"3 · Jour",slotLbl:"Heure",qtyLbl:"Convives",qtyUnit:"convives à table",
+  qtyWord:function(n){return n+(n>1?" convives":" convive");},
+  nameLbl:"Votre nom",namePh:"ex. Marie Dupont",
+  bookBtn:"Réserver cette table →",confT:"✓ Table réservée !",
+  conf:function(name,svc,site,day,slot,qty,code){return "Merci "+name+" — <b>"+svc+"</b>, "+site+", "+day+", "+slot+", "+qty+". La réservation vient d'arriver au dashboard en statut <b>Nouveau</b> ; un SMS de confirmation partirait sur votre téléphone. <span class='code'>Réf "+code+"</span>";},
+  sms:"Démo uniquement — rien n'a été envoyé ni enregistré. Descendez au dashboard et confirmez la réservation.",
+  adminHead:"SERVICE — RÉSERVATIONS",dispatchNote:"Les nouvelles réservations arrivent ici instantanément. Faites-en avancer une : Nouveau → Confirmé → Installé → Terminé.",
+  rosterHead:"ÉQUIPE DE SALLE — DISPONIBILITÉS",rosterNote:"Confirmer une réservation assigne le premier serveur disponible — regardez l'équipe se mettre à jour.",
+  logHead:"JOURNAL D'ACTIVITÉ & D'AUDIT",logNote:"Chaque réservation, confirmation et connexion est écrite dans le journal — qui a fait quoi, et quand.",
+  portalHead:"PORTAIL PATRON SÉCURISÉ",portalEmail:"demo@maison-saveur.demo",
+  voiceHead:"CONCIERGE VOCAL IA — 23H12, APRÈS LE SERVICE",voiceNote:"répond 24/7 · réserve · vous envoie le résumé",
+  services:[
+    {t:"Service du midi",d:"Déjeuner en semaine, installation rapide, plat du jour.",tag:"Déjeuner"},
+    {t:"Service du soir",d:"Tables du soir, menu dégustation, accords mets-vins.",tag:"Dîner"},
+    {t:"Événement privé",d:"Anniversaires & dîners d'entreprise, salle privée.",tag:"Événement privé"},
+    {t:"Comptoir du chef",d:"Six places face à la cuisine, un seul service.",tag:"Comptoir du chef"}],
+  slots:["12h00","12h45","19h30","20h45"],
+  statuses:["Nouveau","Confirmé","Installé","Terminé"],
+  advance:["Confirmer →","Installer →","Terminer ✓"],
+  unassigned:"Pas encore de serveur",
+  rosterRoles:["Maître d'hôtel","Serveur","Sommelier"],
+  rosterStatus:["Disponible","En service","Repos"],
+  portalRoles:["Patron","Manager","Équipe"],
+  portalPerms:[["Toutes les réservations","Menu & services","Équipe","Journal d'audit","Paiements"],["Service du jour","Confirmer les résas","No-shows"],["Mes tables","Résas du jour","Notes de service"]],
+  log:{seed1:"<b>Service terminé</b> — 42 couverts, 2 no-shows signalés automatiquement.",
+       seed2:"<b>Rappel envoyé</b> — SMS aux réservations de 19h30 ce soir.",
+       seed3:"<b>Audit</b> — connexion patron, 2FA vérifiée.",
+       created:function(ref,svc){return "<b>Réservation créée</b> — "+ref+" · "+svc+", statut : Nouveau.";},
+       assigned:function(ref,who){return "<b>Réservation confirmée</b> — "+who+" prend la table "+ref+".";},
+       started:function(ref){return "<b>Convives installés</b> — "+ref+", service lancé.";},
+       done:function(ref){return "<b>Table terminée</b> — "+ref+", addition réglée.";},
+       portal:function(role){return "<b>Audit</b> — connexion portail en tant que "+role+" (démo), 2FA vérifiée.";}},
+  voice:[
+    {who:"Concierge IA · 23h12",cls:"ai",text:"Maison Saveur, bonsoir — je vous écoute."},
+    {who:"Appelant",cls:"caller",text:"Bonsoir, vous avez une table pour deux demain soir ?"},
+    {who:"Concierge IA",cls:"ai",text:"Demain, il reste 19h30 ou 20h45, en terrasse ou en salle. Qu'est-ce qui vous arrange ?"},
+    {who:"Appelant",cls:"caller",text:"20h45 en terrasse. C'est notre anniversaire."},
+    {who:"Concierge IA",cls:"ai",text:"C'est réservé — table pour deux, terrasse, 20h45, anniversaire noté pour l'équipe. SMS de confirmation en route."}],
+  words:["Réservation de table","Midi & soir","Événements privés","Rappels anti no-show","Concierge IA FR/EN","Dashboard patron","Portail sécurisé","Vidéo promo"],
+  ref:"MAI",defService:1,defSlot:3,defQty:2},
+gym:{
+  tab:"Sport / Coaching",ghost:"PULSE",brand:'Pulse <span class="accent">Coaching</span>',domain:"pulse-coaching.demo",
+  meta:"Salle de sport & coaching · Rennes — séances d'essai, cours & coaching perso, réservables en ligne",
+  sub:"Pulse Coaching est une salle fictive — même système, nouvelle peau. Réservez une séance d'essai, puis pilotez-la depuis le dashboard : confirmez, assignez un coach, lancez la séance. C'est ce que je construirais pour un vrai studio.",
+  opsSvc:"Séances listées & réservables",
+  svcLbl:"1 · Choisissez une séance",siteLbl:"2 · Votre objectif",sitePh:"ex. Perdre du poids, prendre du muscle, première fois",siteWord:"Forme générale (démo)",
+  dayLbl:"3 · Jour",slotLbl:"Heure",qtyLbl:"Participants",qtyUnit:"personnes dans la séance",
+  qtyWord:function(n){return n+(n>1?" participants":" participant");},
+  nameLbl:"Votre nom",namePh:"ex. Sarah Martin",
+  bookBtn:"Réserver cette séance →",confT:"✓ Séance réservée !",
+  conf:function(name,svc,site,day,slot,qty,code){return "Merci "+name+" — <b>"+svc+"</b> ("+site+"), "+day+", "+slot+", "+qty+". La réservation vient d'arriver au dashboard en statut <b>Nouveau</b> ; un SMS de confirmation partirait sur votre téléphone. <span class='code'>Réf "+code+"</span>";},
+  sms:"Démo uniquement — rien n'a été envoyé ni enregistré. Descendez au dashboard et assignez un coach.",
+  adminHead:"STUDIO — SÉANCES",dispatchNote:"Les nouvelles réservations arrivent ici instantanément. Faites-en avancer une : Nouveau → Confirmé → En séance → Terminé.",
+  rosterHead:"COACHS — DISPONIBILITÉS",rosterNote:"Confirmer une séance assigne le premier coach disponible — regardez l'équipe se mettre à jour.",
+  logHead:"JOURNAL D'ACTIVITÉ & D'AUDIT",logNote:"Chaque réservation, assignation et connexion est écrite dans le journal — qui a fait quoi, et quand.",
+  portalHead:"PORTAIL MEMBRE SÉCURISÉ",portalEmail:"demo@pulse-coaching.demo",
+  voiceHead:"CONCIERGE VOCAL IA — 21H40, HORS HORAIRES",voiceNote:"répond 24/7 · réserve les essais · vous envoie le résumé",
+  services:[
+    {t:"Séance d'essai gratuite",d:"Première visite — tour, bilan, entraînement léger.",tag:"Séance d'essai"},
+    {t:"Coaching personnel",d:"Coaching 1-à-1, programme construit pour vous.",tag:"Coaching perso"},
+    {t:"Cours en petit groupe",d:"8 personnes max — force, HIIT, mobilité.",tag:"Cours collectif"},
+    {t:"Bilan nutrition",d:"30 minutes sur l'alimentation, les habitudes, les objectifs.",tag:"Nutrition"}],
+  slots:["07h00","12h15","18h30","19h45"],
+  statuses:["Nouveau","Confirmé","En séance","Terminé"],
+  advance:["Assigner un coach →","Lancer la séance →","Terminer ✓"],
+  unassigned:"Pas encore de coach",
+  rosterRoles:["Coach principal","Coach force","Coach mobilité"],
+  rosterStatus:["Disponible","En séance","Repos"],
+  portalRoles:["Patron","Coach","Membre"],
+  portalPerms:[["Toutes les séances","Abonnements","Équipe de coachs","Journal d'audit","Paiements"],["Mes séances","Notes clients","Mes disponibilités"],["Mes réservations","Mon programme","Réserver une séance"]],
+  log:{seed1:"<b>Cours terminé</b> — HIIT 18h30, 8/8 présents.",
+       seed2:"<b>Rappel d'essai envoyé</b> — SMS aux premières visites de demain.",
+       seed3:"<b>Audit</b> — connexion patron, 2FA vérifiée.",
+       created:function(ref,svc){return "<b>Séance réservée</b> — "+ref+" · "+svc+", statut : Nouveau.";},
+       assigned:function(ref,who){return "<b>Coach assigné</b> — "+who+" prend la séance "+ref+".";},
+       started:function(ref){return "<b>Séance lancée</b> — "+ref+", coach sur le plateau.";},
+       done:function(ref){return "<b>Séance terminée</b> — "+ref+", suivi envoyé.";},
+       portal:function(role){return "<b>Audit</b> — connexion portail en tant que "+role+" (démo), 2FA vérifiée.";}},
+  voice:[
+    {who:"Concierge IA · 21h40",cls:"ai",text:"Pulse Coaching, bonsoir — je vous écoute."},
+    {who:"Appelante",cls:"caller",text:"Bonsoir, je n'ai jamais fait de salle. Je peux essayer avant de m'inscrire ?"},
+    {who:"Concierge IA",cls:"ai",text:"Bien sûr — la séance d'essai est gratuite. Demain 18h30 avec Coach Léa, ou samedi 10h ?"},
+    {who:"Appelante",cls:"caller",text:"Demain 18h30, ça me va."},
+    {who:"Concierge IA",cls:"ai",text:"C'est réservé. Apportez des chaussures de sport et de l'eau — SMS de confirmation et itinéraire en route."}],
+  words:["Séances d'essai","Coaching personnel","Cours en petit groupe","Équipe de coachs","Concierge IA FR/EN","Portail membre","Paiements sécurisés","Vidéo promo"],
+  ref:"PLS",defService:0,defSlot:2,defQty:1},
+driving:{
+  tab:"Auto-école",ghost:"PERMIS",brand:'Conduite <span class="accent">Plus</span>',domain:"conduite-plus.demo",
+  meta:"Auto-école · Rennes — leçons, code & préparation examen, réservables en ligne",
+  sub:"Conduite Plus est une auto-école fictive — même système, nouvelle peau. Réservez une leçon, puis pilotez-la depuis le dashboard : confirmez, assignez un moniteur, lancez la leçon. C'est ce que je construirais pour une vraie auto-école.",
+  opsSvc:"Leçons listées & réservables",
+  svcLbl:"1 · Choisissez une leçon",siteLbl:"2 · Point de rendez-vous",sitePh:"ex. République, gare, votre rue",siteWord:"Bureau de l'école (démo)",
+  dayLbl:"3 · Jour",slotLbl:"Heure",qtyLbl:"Élèves",qtyUnit:"élèves dans la voiture",
+  qtyWord:function(n){return n+(n>1?" élèves":" élève");},
+  nameLbl:"Votre nom",namePh:"ex. Lucas Bernard",
+  bookBtn:"Réserver cette leçon →",confT:"✓ Leçon réservée !",
+  conf:function(name,svc,site,day,slot,qty,code){return "Merci "+name+" — <b>"+svc+"</b>, rendez-vous : "+site+", "+day+", "+slot+", "+qty+". La réservation vient d'arriver au dashboard en statut <b>Nouveau</b> ; un SMS de confirmation partirait sur votre téléphone. <span class='code'>Réf "+code+"</span>";},
+  sms:"Démo uniquement — rien n'a été envoyé ni enregistré. Descendez au dashboard et assignez un moniteur.",
+  adminHead:"ÉCOLE — LEÇONS",dispatchNote:"Les nouvelles réservations arrivent ici instantanément. Faites-en avancer une : Nouveau → Confirmé → Leçon en cours → Terminé.",
+  rosterHead:"MONITEURS — DISPONIBILITÉS",rosterNote:"Confirmer une leçon assigne le premier moniteur disponible — regardez l'équipe se mettre à jour.",
+  logHead:"JOURNAL D'ACTIVITÉ & D'AUDIT",logNote:"Chaque réservation, assignation et connexion est écrite dans le journal — qui a fait quoi, et quand.",
+  portalHead:"PORTAIL ÉLÈVE SÉCURISÉ",portalEmail:"demo@conduite-plus.demo",
+  voiceHead:"CONCIERGE VOCAL IA — 20H05, HORS HORAIRES",voiceNote:"répond 24/7 · réserve les leçons · vous envoie le résumé",
+  services:[
+    {t:"Leçon de conduite",d:"Une heure sur la route avec un moniteur.",tag:"Leçon de conduite"},
+    {t:"Cours de code",d:"Cours de code + examens blancs.",tag:"Code de la route"},
+    {t:"Préparation examen",d:"Examen blanc sur les vrais parcours.",tag:"Prépa examen"},
+    {t:"Heure de remise à niveau",d:"Reprendre le volant après une pause.",tag:"Remise à niveau"}],
+  slots:["09h00","11h00","14h00","17h30"],
+  statuses:["Nouveau","Confirmé","Leçon en cours","Terminé"],
+  advance:["Assigner un moniteur →","Lancer la leçon →","Terminer ✓"],
+  unassigned:"Pas encore de moniteur",
+  rosterRoles:["Moniteur senior","Moniteur","Prof de code"],
+  rosterStatus:["Disponible","En leçon","Repos"],
+  portalRoles:["Patron","Moniteur","Élève"],
+  portalPerms:[["Toutes les leçons","Dossiers élèves","Équipe de moniteurs","Journal d'audit","Paiements"],["Mes leçons","Progression des élèves","Mes disponibilités"],["Mes leçons","Résultats de code","Réserver une leçon"]],
+  log:{seed1:"<b>Examen blanc réussi</b> — 2 fautes mineures, examen réservé.",
+       seed2:"<b>Rappel de leçon envoyé</b> — SMS aux élèves de demain.",
+       seed3:"<b>Audit</b> — connexion patron, 2FA vérifiée.",
+       created:function(ref,svc){return "<b>Leçon réservée</b> — "+ref+" · "+svc+", statut : Nouveau.";},
+       assigned:function(ref,who){return "<b>Moniteur assigné</b> — "+who+" prend la leçon "+ref+".";},
+       started:function(ref){return "<b>Leçon en cours</b> — "+ref+", élève récupéré.";},
+       done:function(ref){return "<b>Leçon terminée</b> — "+ref+", progression enregistrée.";},
+       portal:function(role){return "<b>Audit</b> — connexion portail en tant que "+role+" (démo), 2FA vérifiée.";}},
+  voice:[
+    {who:"Concierge IA · 20h05",cls:"ai",text:"Conduite Plus, bonsoir — je vous écoute."},
+    {who:"Appelant",cls:"caller",text:"Bonsoir, j'ai eu mon code la semaine dernière. Je peux commencer les leçons ?"},
+    {who:"Concierge IA",cls:"ai",text:"Félicitations ! Première leçon demain 17h30, rendez-vous à République — ça vous va ?"},
+    {who:"Appelant",cls:"caller",text:"Parfait. J'apporte quoi ?"},
+    {who:"Concierge IA",cls:"ai",text:"Votre pièce d'identité et votre livret d'apprentissage. C'est réservé — SMS de confirmation en route."}],
+  words:["Leçons de conduite","Cours de code","Prépa examen","Équipe de moniteurs","Concierge IA FR/EN","Portail élève","Paiements sécurisés","Vidéo promo"],
+  ref:"CDP",defService:0,defSlot:3,defQty:1}
+}
+};
+IND.en.security=secInd("en");IND.fr.security=secInd("fr");
+function cur(){return IND[LANG][INDUSTRY];}
+var ICONS={
+  shield:'<svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>',
+  cal:'<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
+  dash:'<svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="10" rx="2"/><rect x="13" y="3" width="8" height="6" rx="2"/><rect x="13" y="11" width="8" height="10" rx="2"/><rect x="3" y="15" width="8" height="6" rx="2"/></svg>',
+  mic:'<svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>',
+  list:'<svg viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="4" cy="6" r="1" fill="currentColor"/><circle cx="4" cy="12" r="1" fill="currentColor"/><circle cx="4" cy="18" r="1" fill="currentColor"/></svg>',
+  play:'<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3V9z"/></svg>'
+};
+var STACK=["JavaScript","Next.js","Node.js","Vercel","Supabase","Clerk","Stripe","Paystack","Lemon Squeezy","Expo","After Effects","Premiere Pro"];
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+</script>
+<script>
+/* ---------- demo state (per industry, survives switching) ---------- */
+var selService=1,selDay=0,selSlot=2,qty=2,voicePlayed=false,portalRole=0,portalIn=false;
+var DEMO={
+security:{
+  missions:[
+    {client:"Logistique Nord",service:1,site:"Entrepôt — Zone Nord",dayOffset:0,slot:2,qty:2,status:2,ref:"SEN-1042",agent:"K. Martin"},
+    {client:"Festival Rives",service:2,site:"Parc des expositions",dayOffset:2,slot:1,qty:6,status:1,ref:"SEN-1043",agent:"S. Diallo"}],
+  roster:[{name:"K. Martin",role:0,status:1},{name:"S. Diallo",role:1,status:1},{name:"L. Bernard",role:2,status:0},{name:"M. Petit",role:1,status:0},{name:"A. Nguyen",role:1,status:2}],
+  logs:[{time:"02:14",type:"seed1"},{time:"01:47",type:"seed2"},{time:"23:58",type:"seed3"}]},
+restaurant:{
+  missions:[
+    {client:"Famille Leroy",service:1,site:"Terrasse",dayOffset:0,slot:3,qty:4,status:2,ref:"MAI-2041",agent:"N. Perrin"},
+    {client:"M. Aubert",service:2,site:"Salle privée",dayOffset:2,slot:2,qty:10,status:1,ref:"MAI-2042",agent:"J. Costa"}],
+  roster:[{name:"N. Perrin",role:0,status:1},{name:"J. Costa",role:1,status:1},{name:"E. Fontaine",role:2,status:0},{name:"R. Simon",role:1,status:0},{name:"T. Blanc",role:1,status:2}],
+  logs:[{time:"23:02",type:"seed1"},{time:"18:15",type:"seed2"},{time:"11:30",type:"seed3"}]},
+gym:{
+  missions:[
+    {client:"Sarah M.",service:0,site:"Perdre du poids",dayOffset:0,slot:2,qty:1,status:2,ref:"PLS-3110",agent:"Coach Léa"},
+    {client:"Team Nord",service:2,site:"Force — salle B",dayOffset:1,slot:3,qty:8,status:1,ref:"PLS-3111",agent:"Coach Hugo"}],
+  roster:[{name:"Coach Léa",role:0,status:1},{name:"Coach Hugo",role:1,status:1},{name:"Coach Inès",role:2,status:0},{name:"Coach Noah",role:1,status:0},{name:"Coach Mia",role:2,status:2}],
+  logs:[{time:"19:45",type:"seed1"},{time:"17:20",type:"seed2"},{time:"08:05",type:"seed3"}]},
+driving:{
+  missions:[
+    {client:"Lucas B.",service:0,site:"République",dayOffset:0,slot:3,qty:1,status:2,ref:"CDP-720",agent:"P. Moreau"},
+    {client:"Emma R.",service:2,site:"Centre d'examen",dayOffset:2,slot:0,qty:1,status:1,ref:"CDP-721",agent:"D. Leroux"}],
+  roster:[{name:"P. Moreau",role:0,status:1},{name:"D. Leroux",role:1,status:1},{name:"C. Fabre",role:2,status:0},{name:"Y. Haddad",role:1,status:0},{name:"F. Noël",role:1,status:2}],
+  logs:[{time:"16:40",type:"seed1"},{time:"15:10",type:"seed2"},{time:"09:02",type:"seed3"}]}
+};
+var missions=DEMO[INDUSTRY].missions,roster=DEMO[INDUSTRY].roster,logEntries=DEMO[INDUSTRY].logs;
+function nowTime(){var d=new Date();return ("0"+d.getHours()).slice(-2)+":"+("0"+d.getMinutes()).slice(-2);}
+function addLog(type,a,b){logEntries.unshift({time:nowTime(),type:type,a:a,b:b});renderLog();}
+function dayLabel(offset){
+  var d=new Date();d.setDate(d.getDate()+offset);
+  var loc=LANG==="fr"?"fr-FR":"en-GB";
+  var wd=d.toLocaleDateString(loc,{weekday:"short"});
+  var dm=d.toLocaleDateString(loc,{day:"numeric",month:"short"});
+  var rel=offset===0?T[LANG].today:(offset===1?T[LANG].tomorrow:wd);
+  return{top:rel,sub:dm,full:rel+" "+dm};
+}
+function renderServices(){
+  document.getElementById("service-opts").innerHTML=cur().services.map(function(sv,i){
+    return '<button type="button" class="pick'+(selService===i?" on":"")+'" data-svc="'+i+'"><span class="pt">'+esc(sv.t)+'<i>0'+(i+1)+'</i></span><span class="pd">'+esc(sv.d)+'</span><span class="ptag">'+esc(sv.tag)+'</span></button>';
+  }).join("");
+  document.querySelectorAll("#service-opts .pick").forEach(function(b){
+    b.addEventListener("click",function(){selService=+this.getAttribute("data-svc");renderServices();});
+  });
+}
+function renderDays(){
+  var h="";
+  for(var i=0;i<4;i++){var l=dayLabel(i);
+    h+='<button type="button" class="opt'+(selDay===i?" on":"")+'" data-day="'+i+'">'+esc(l.top)+'<small>'+esc(l.sub)+'</small></button>';}
+  document.getElementById("day-opts").innerHTML=h;
+  document.querySelectorAll("#day-opts .opt").forEach(function(b){
+    b.addEventListener("click",function(){selDay=+this.getAttribute("data-day");renderDays();});
+  });
+}
+function renderSlots(){
+  document.getElementById("slot-opts").innerHTML=cur().slots.map(function(t,i){
+    return '<button type="button" class="opt'+(selSlot===i?" on":"")+'" data-slot="'+i+'">'+esc(t)+'</button>';
+  }).join("");
+  document.querySelectorAll("#slot-opts .opt").forEach(function(b){
+    b.addEventListener("click",function(){selSlot=+this.getAttribute("data-slot");renderSlots();});
+  });
+}
+var PILL=["pill-new","pill-assign","pill-run","pill-done"];
+function renderMissions(freshIdx){
+  var t=cur();
+  document.getElementById("mission-list").innerHTML=missions.map(function(m,i){
+    var svc=t.services[m.service].t;
+    var when=dayLabel(m.dayOffset).full+" · "+t.slots[m.slot];
+    var adv=m.status<3?'<button type="button" class="advance-btn" data-adv="'+i+'">'+esc(t.advance[m.status])+'</button>':"";
+    return '<div class="mission'+(i===freshIdx?" fresh":"")+'"><div class="m-top"><span class="m-client">'+esc(m.client)+'</span><span class="m-ref">'+esc(m.ref)+'</span></div>'+
+      '<div class="m-meta"><b style="color:var(--ink)">'+esc(svc)+'</b> · '+esc(m.site)+'<br>'+esc(when)+' · '+esc(t.qtyWord(m.qty))+'</div>'+
+      '<div class="m-row"><span class="pill '+PILL[m.status]+'">'+esc(t.statuses[m.status])+'</span>'+
+      '<span class="m-agent">'+esc(m.agent||t.unassigned)+'</span>'+adv+'</div></div>';
+  }).join("");
+  document.querySelectorAll("[data-adv]").forEach(function(b){
+    b.addEventListener("click",function(){advanceMission(+this.getAttribute("data-adv"));});
+  });
+}
+function advanceMission(i){
+  var m=missions[i];if(!m||m.status>=3)return;
+  m.status++;
+  if(m.status===1){
+    var free=roster.filter(function(r){return r.status===0;})[0];
+    if(free){free.status=1;m.agent=free.name;}
+    addLog("assigned",m.ref,m.agent||"—");
+  }else if(m.status===2){
+    addLog("started",m.ref);
+  }else if(m.status===3){
+    var ag=roster.filter(function(r){return r.name===m.agent;})[0];
+    if(ag&&ag.status===1)ag.status=0;
+    addLog("done",m.ref);
+  }
+  renderMissions(-1);renderRoster();
+  if(window.gsap&&!window.__reducedMotion){
+    var rows=document.querySelectorAll("#mission-list .mission");
+    if(rows[i])gsap.fromTo(rows[i],{scale:.985},{scale:1,duration:.45,ease:"power3.out",clearProps:"scale"});
+  }
+}
+function renderRoster(){
+  var t=cur(),free=0;
+  document.getElementById("roster-list").innerHTML=roster.map(function(r){
+    if(r.status===0)free++;
+    var cls=r.status===0?"free":(r.status===1?"busy":"rest");
+    var initials=r.name.replace(".","").split(" ").map(function(w){return w[0];}).join("");
+    return '<div class="roster-row"><span class="avatar">'+esc(initials)+'</span><span><span class="r-name">'+esc(r.name)+'</span><br><span class="r-role">'+esc(t.rosterRoles[r.role])+'</span></span><span class="r-status '+cls+'"><i></i>'+esc(t.rosterStatus[r.status])+'</span></div>';
+  }).join("");
+  document.getElementById("roster-count").textContent=T[LANG].roster_free(free);
+}
+function renderLog(){
+  var tpl=cur().log;
+  document.getElementById("log-list").innerHTML=logEntries.slice(0,6).map(function(e){
+    var fn=tpl[e.type];
+    var txt=typeof fn==="function"?fn(esc(e.a||""),esc(e.b||"")):fn;
+    return '<div class="log-row"><time>'+esc(e.time)+'</time><span>'+txt+'</span></div>';
+  }).join("");
+}
+function renderPortal(){
+  var t=cur();
+  document.getElementById("role-opts").innerHTML=t.portalRoles.map(function(r,i){
+    return '<button type="button" class="opt'+(portalRole===i?" on":"")+'" data-role="'+i+'">'+esc(r)+'</button>';
+  }).join("");
+  document.querySelectorAll("#role-opts .opt").forEach(function(b){
+    b.addEventListener("click",function(){portalRole=+this.getAttribute("data-role");portalIn=false;renderPortal();});
+  });
+  var ok=document.getElementById("portal-ok");
+  if(portalIn){
+    ok.innerHTML=T[LANG].portal_ok_tpl(esc(t.portalRoles[portalRole]));
+    ok.classList.add("show");
+    document.getElementById("perm-chips").innerHTML=t.portalPerms[portalRole].map(function(x){return "<span>"+esc(x)+"</span>";}).join("");
+  }else{
+    ok.classList.remove("show");ok.innerHTML="";
+    document.getElementById("perm-chips").innerHTML="";
+  }
+}
+document.getElementById("portal-btn").addEventListener("click",function(){
+  portalIn=true;renderPortal();
+  addLog("portal",cur().portalRoles[portalRole]);
+});
+
+function setTxt(id,v){var el=document.getElementById(id);if(el)el.textContent=v;}
+function renderIndustryChrome(){
+  var c=cur(),t=T[LANG];
+  setTxt("is-label",LANG==="fr"?"Même système, adapté en direct — choisissez un business":"Same system, adapted live — pick a business");
+  document.getElementById("is-opts").innerHTML=IND_ORDER.map(function(k){
+    return '<button type="button" role="tab" aria-selected="'+(k===INDUSTRY)+'" class="is-opt'+(k===INDUSTRY?" on":"")+'" data-ind="'+k+'">'+esc(IND[LANG][k].tab)+'</button>';
+  }).join("");
+  document.querySelectorAll("#is-opts .is-opt").forEach(function(b){
+    b.addEventListener("click",function(){switchIndustry(this.getAttribute("data-ind"));});
+  });
+  setTxt("demo-ghost",c.ghost);
+  document.getElementById("demo-brand").innerHTML=c.brand;
+  setTxt("demo-domain",c.domain);
+  setTxt("demo-meta",c.meta);
+  setTxt("demo-sub",c.sub);
+  setTxt("ops-svc-lbl",c.opsSvc);
+  setTxt("lbl-service",c.svcLbl);setTxt("lbl-site",c.siteLbl);
+  document.getElementById("bk-site").placeholder=c.sitePh;
+  setTxt("lbl-day",c.dayLbl);setTxt("lbl-slot",c.slotLbl);
+  setTxt("lbl-qty",c.qtyLbl);setTxt("qty-unit",c.qtyUnit);
+  setTxt("g-n",qty);
+  setTxt("lbl-name",c.nameLbl);
+  document.getElementById("bk-name").placeholder=c.namePh;
+  setTxt("book-btn",c.bookBtn);setTxt("conf-title",c.confT);
+  setTxt("admin-head-txt",c.adminHead);setTxt("dispatch-note",c.dispatchNote);
+  setTxt("roster-head-txt",c.rosterHead);setTxt("roster-note",c.rosterNote);
+  setTxt("portal-head-txt",c.portalHead);
+  setTxt("portal-role-lbl",t.portal_role);
+  setTxt("portal-email",c.portalEmail);
+  setTxt("portal-btn",t.portal_btn);
+  setTxt("log-head-txt",c.logHead);setTxt("log-note",c.logNote);
+  setTxt("voice-head-txt",c.voiceHead);setTxt("voice-note-txt",c.voiceNote);
+  var seq=c.words.map(function(w){return "<span><b>✦</b> "+esc(w)+"</span>";}).join("");
+  document.getElementById("marquee-track").innerHTML=seq+seq;
+}
+function switchIndustry(key){
+  if(key===INDUSTRY||!DEMO[key])return;
+  INDUSTRY=key;
+  missions=DEMO[key].missions;roster=DEMO[key].roster;logEntries=DEMO[key].logs;
+  var c=cur();
+  selService=c.defService;selSlot=c.defSlot;selDay=0;qty=c.defQty;
+  portalRole=0;portalIn=false;voicePlayed=false;
+  document.getElementById("bk-site").value="";
+  document.getElementById("confirm").classList.remove("show");
+  clearInterval(voiceTimer);
+  document.querySelector("#voice-play span").textContent=T[LANG].voice_play;
+  renderDemo();renderVoice();
+  if(window.gsap&&!window.__reducedMotion){
+    gsap.fromTo(".demo-card,.ops",{opacity:.15,y:13},{opacity:1,y:0,duration:.55,stagger:.045,ease:"power3.out",clearProps:"transform,opacity"});
+    gsap.fromTo("#demo-ghost",{x:-34,opacity:0},{x:0,opacity:1,duration:.8,ease:"power3.out",clearProps:"transform,opacity"});
+    gsap.fromTo("#demo-sub",{opacity:0,y:8},{opacity:1,y:0,duration:.5,ease:"power3.out",clearProps:"transform,opacity"});
+  }
+  if(guideStep===1){setTimeout(function(){if(guideStep===1)goStep(2);},1100);}
+}
+function renderDemo(){
+  renderIndustryChrome();
+  renderServices();renderDays();renderSlots();renderMissions(-1);renderRoster();renderLog();renderPortal();
+  document.getElementById("eng-badges").innerHTML=T[LANG].eng_badges.map(function(x){return "<span>"+x+"</span>";}).join("");
+}
+document.getElementById("g-minus").addEventListener("click",function(){if(qty>1)qty--;document.getElementById("g-n").textContent=qty;});
+document.getElementById("g-plus").addEventListener("click",function(){if(qty<20)qty++;document.getElementById("g-n").textContent=qty;});
+document.getElementById("book-btn").addEventListener("click",function(){
+  var t=cur();
+  var name=document.getElementById("bk-name").value.trim()||T[LANG].guest_word;
+  var site=document.getElementById("bk-site").value.trim()||t.siteWord;
+  var code=t.ref+"-"+Math.random().toString(36).slice(2,7).toUpperCase();
+  missions.unshift({client:name,service:selService,site:site,dayOffset:selDay,slot:selSlot,qty:qty,status:0,ref:code,agent:""});
+  renderMissions(0);
+  addLog("created",code,t.services[selService].t);
+  document.getElementById("confirm-text").innerHTML=
+    t.conf(esc(name),esc(t.services[selService].t),esc(site),esc(dayLabel(selDay).full),esc(t.slots[selSlot]),esc(t.qtyWord(qty)),code)+
+    '<br><span style="color:var(--dim);font-size:12.5px">'+t.sms+'</span>';
+  var c=document.getElementById("confirm");
+  c.classList.remove("show");void c.offsetWidth;c.classList.add("show");
+  if(window.gsap&&!window.__reducedMotion){
+    gsap.fromTo("#admin-card",{scale:.985},{scale:1,duration:.6,ease:"power3.out",clearProps:"scale"});
+  }
+  if(guideStep===2){
+    setTimeout(function(){if(guideStep===2)goStep(3);},1600);
+  }else if(window.innerWidth<920){
+    setTimeout(function(){document.getElementById("admin-card").scrollIntoView({behavior:"smooth",block:"center"});},650);
+  }
+});
+
+/* voice */
+var voiceTimer=null;
+function renderVoice(){
+  document.getElementById("voice-lines").innerHTML=cur().voice.map(function(v){
+    return '<div class="vline '+v.cls+'"><span class="who">'+esc(v.who)+'</span>'+esc(v.text)+'</div>';
+  }).join("");
+}
+document.getElementById("voice-play").addEventListener("click",function(){
+  renderVoice();
+  var lines=document.querySelectorAll("#voice-lines .vline"),i=0;
+  clearInterval(voiceTimer);
+  var show=function(){if(i<lines.length){lines[i].classList.add("show");i++;}else clearInterval(voiceTimer);};
+  show();voiceTimer=setInterval(show,1000);
+  voicePlayed=true;
+  document.querySelector("#voice-play span").textContent=T[LANG].voice_replay;
+});
+
+/* ---------- tab navigation ---------- */
+var currentView="home";
+function showView(name,opts){
+  opts=opts||{};
+  currentView=name;
+  document.querySelectorAll("[data-view-panel]").forEach(function(pn){
+    pn.hidden=pn.getAttribute("data-view-panel")!==name;
+  });
+  document.querySelectorAll(".tab[data-view]").forEach(function(tb){
+    var on=tb.getAttribute("data-view")===name;
+    tb.classList.toggle("on",on);
+    tb.setAttribute("aria-selected",on?"true":"false");
+  });
+  if(opts.hash!==false&&window.history&&history.replaceState){
+    history.replaceState(null,"","#"+name);
+  }
+  if(opts.scroll!==false)window.scrollTo(0,0);
+  document.querySelectorAll("#view-"+name+" .reveal").forEach(function(el){el.classList.add("in");});
+  if(window.ScrollTrigger)setTimeout(function(){ScrollTrigger.refresh();},80);
+  if(window.__panelIn)window.__panelIn(name);
+}
+document.querySelectorAll(".tab[data-view]").forEach(function(tb){
+  tb.addEventListener("click",function(){
+    if(guideStep>=-1)closeGuide();
+    showView(this.getAttribute("data-view"));
+  });
+});
+/* in-page anchors switch to the tab that owns the target */
+document.addEventListener("click",function(e){
+  var a=e.target.closest?e.target.closest('a[href^="#"]'):null;
+  if(!a)return;
+  var id=a.getAttribute("href").slice(1);
+  if(id==="top"||id===""){e.preventDefault();showView("home");return;}
+  var target=document.getElementById(id);
+  if(!target)return;
+  var panel=target.closest?target.closest("[data-view-panel]"):null;
+  if(panel){
+    e.preventDefault();
+    showView(panel.getAttribute("data-view-panel"),{scroll:false});
+    setTimeout(function(){target.scrollIntoView({behavior:"smooth",block:"start"});},40);
+  }
+});
+function initViewFromHash(){
+  var h=(location.hash||"").slice(1);
+  var map={home:"home",about:"about",projects:"projects",work:"projects"};
+  if(map[h]){showView(map[h],{hash:false});return;}
+  var target=h?document.getElementById(h):null;
+  if(target&&target.closest){
+    var panel=target.closest("[data-view-panel]");
+    if(panel){showView(panel.getAttribute("data-view-panel"),{scroll:false,hash:false});
+      setTimeout(function(){target.scrollIntoView({block:"start"});},60);}
+  }
+}
+
+/* ---------- guided tour ---------- */
+var guideStep=-2; /* -2 hidden, -1 welcome, 0..n-1 steps */
+var guideEl=document.getElementById("guide");
+function clearSpot(){document.querySelectorAll(".spotlight").forEach(function(e){e.classList.remove("spotlight");});}
+function renderGuide(){
+  var t=T[LANG],n=t.guide_steps.length;
+  var title=document.getElementById("guide-title"),body=document.getElementById("guide-body");
+  var count=document.getElementById("guide-count"),fill=document.getElementById("guide-bar-fill");
+  var back=document.getElementById("guide-back"),next=document.getElementById("guide-next");
+  if(guideStep===-1){
+    title.textContent=t.guide_welcome.t;body.textContent=t.guide_welcome.b;
+    count.textContent=t.guide_of(0,n);fill.style.width="0%";
+    back.style.display="none";next.textContent=t.guide_start;
+  }else if(guideStep>=0){
+    var s=t.guide_steps[guideStep];
+    title.textContent=s.t;body.textContent=s.b;
+    count.textContent=t.guide_of(guideStep+1,n);
+    fill.style.width=((guideStep+1)/n*100)+"%";
+    back.style.display=guideStep===0?"none":"";
+    next.textContent=guideStep===n-1?t.guide_finish:t.guide_next;
+  }
+}
+function goStep(i){
+  var t=T[LANG],n=t.guide_steps.length;
+  if(i>=n){closeGuide();return;}
+  guideStep=i;
+  guideEl.classList.add("show");
+  document.body.classList.add("guide-open");
+  clearSpot();
+  renderGuide();
+  var target=document.querySelector(t.guide_steps[i].sel);
+  if(target){
+    var panel=target.closest?target.closest("[data-view-panel]"):null;
+    if(panel&&panel.getAttribute("data-view-panel")!==currentView){
+      showView(panel.getAttribute("data-view-panel"),{scroll:false});
+    }
+    target.classList.add("spotlight");
+    target.classList.add("in");
+    setTimeout(function(){
+      target.scrollIntoView({behavior:"smooth",block:i===0?"start":"center"});
+    },60);
+  }
+}
+function showWelcome(){
+  guideStep=-1;clearSpot();renderGuide();
+  guideEl.classList.add("show");
+  document.body.classList.add("guide-open");
+}
+function closeGuide(){
+  guideStep=-2;clearSpot();
+  guideEl.classList.remove("show");
+  document.body.classList.remove("guide-open");
+}
+document.getElementById("guide-next").addEventListener("click",function(){goStep(guideStep+1);});
+document.getElementById("guide-back").addEventListener("click",function(){if(guideStep>0)goStep(guideStep-1);});
+document.getElementById("guide-x").addEventListener("click",closeGuide);
+document.getElementById("guide-skip").addEventListener("click",closeGuide);
+document.getElementById("tour-start").addEventListener("click",function(){goStep(0);});
+document.getElementById("tour-start-m").addEventListener("click",function(){goStep(0);});
+document.addEventListener("keydown",function(e){
+  if(guideStep<-1)return;
+  if(e.key==="Escape")closeGuide();
+  else if(e.key==="ArrowRight")goStep(guideStep+1);
+  else if(e.key==="ArrowLeft"&&guideStep>0)goStep(guideStep-1);
+});
+
+/* ---------- render dynamic sections ---------- */
+function renderAll(){
+  var t=T[LANG];
+  document.documentElement.lang=LANG;
+  document.querySelectorAll("[data-i18n]").forEach(function(el){var k=el.getAttribute("data-i18n");if(t[k])el.textContent=t[k];});
+  document.querySelectorAll("[data-i18n-html]").forEach(function(el){var k=el.getAttribute("data-i18n-html");if(t[k])el.innerHTML=t[k];});
+  document.querySelectorAll("[data-i18n-ph]").forEach(function(el){var k=el.getAttribute("data-i18n-ph");if(t[k])el.placeholder=t[k];});
+  document.getElementById("lang-en").classList.toggle("on",LANG==="en");
+  document.getElementById("lang-fr").classList.toggle("on",LANG==="fr");
+
+  document.getElementById("journey-path").innerHTML=t.journey.map(function(j,i){
+    return (i?'<span class="jarrow">→</span>':'')+
+      '<button type="button" class="jstep" data-step="'+i+'"><b>0'+(i+1)+'</b>'+esc(j)+'</button>';
+  }).join("");
+  document.querySelectorAll(".jstep").forEach(function(b){
+    b.addEventListener("click",function(){goStep(+this.getAttribute("data-step"));});
+  });
+
+  document.getElementById("svc-grid").innerHTML=t.services.map(function(s){
+    return '<div class="svc gs-up"><div class="ic">'+ICONS[s.icon]+'</div><h3>'+esc(s.t)+'</h3><p>'+esc(s.p)+'</p><div class="tag">'+esc(s.tag)+'</div></div>';
+  }).join("");
+  document.getElementById("sec-items").innerHTML=t.sec_items.map(function(s){return "<span>"+esc(s)+"</span>";}).join("");
+  document.getElementById("edit-list").innerHTML=t.edit_items.map(function(x,i){
+    return '<li><span class="n">0'+(i+1)+'</span><span>'+x+'</span></li>';
+  }).join("");
+  document.getElementById("proj-list").innerHTML=t.projects.map(function(p,i){
+    var repo=p.gh?'https://github.com/Lilqee29/'+p.gh:'';
+    var name=p.gh?'<a href="'+repo+'" target="_blank" rel="noopener">'+esc(p.name)+'</a>':esc(p.name);
+    var gh=p.gh?'<a class="gh-link" href="'+repo+'" target="_blank" rel="noopener">'+esc(t.gh_view)+'</a>':'';
+    return '<article class="proj gs-up"><div class="idx">0'+(i+1)+'</div><div><h3>'+name+'</h3><div class="kind">'+esc(p.kind)+'</div></div><div><p>'+esc(p.p)+'</p><div class="tags">'+p.tags.map(function(x){return "<span>"+esc(x)+"</span>";}).join("")+'</div>'+gh+'</div></article>';
+  }).join("");
+  var REPOS=[["polyTRACK","JavaScript"],["soiree","TypeScript"],["Qr-ordering","TypeScript"],["restaurant","JavaScript"],["Listify","TypeScript"],["volley","TypeScript"],["VIctory","Rust"],["Linkify","JavaScript"],["monument-ai","TypeScript"],["tally-app","TypeScript"],["Vast","TypeScript"],["stash","TypeScript"],["pystreak","TypeScript"],["Karaoke","JavaScript"]];
+  document.getElementById("repo-grid").innerHTML=REPOS.map(function(r){
+    return '<a class="repo-card gs-up" href="https://github.com/Lilqee29/'+r[0]+'" target="_blank" rel="noopener"><span class="rname">'+esc(r[0])+'</span><span class="rlang">'+esc(r[1])+'</span><span class="rarrow">↗</span></a>';
+  }).join("");
+  document.getElementById("stack-line").innerHTML=STACK.map(function(s,i){
+    return '<span class="'+(i<4?"hot":"")+'">'+esc(s)+'</span>'+(i<STACK.length-1?'<span class="sep">/</span>':"");
+  }).join("");
+  document.getElementById("about-stack").innerHTML=t.stack_info.map(function(x){
+    return '<div class="stack-card gs-up"><div class="s-name">'+esc(x.n)+'<i>'+esc(x.tag)+'</i></div><p class="s-purpose">'+esc(x.p)+'</p></div>';
+  }).join("");
+  document.getElementById("steps").innerHTML=t.steps.map(function(s,i){
+    return '<div class="step gs-up"><div class="n">0'+(i+1)+'</div><h3>'+esc(s.t)+'</h3><p>'+esc(s.p)+'</p></div>';
+  }).join("");
+  document.getElementById("faq").innerHTML=t.faqs.map(function(f){
+    return '<details class="gs-up"><summary>'+esc(f.q)+'</summary><div class="a">'+esc(f.a)+'</div></details>';
+  }).join("");
+
+  applyBookingLinks();
+  renderDemo();renderVoice();
+  if(voicePlayed){
+    document.querySelectorAll("#voice-lines .vline").forEach(function(l){l.classList.add("show");});
+    document.querySelector("#voice-play span").textContent=t.voice_replay;
+  }
+  if(guideStep>=-1)renderGuide();
+}
+document.getElementById("lang-en").addEventListener("click",function(){LANG="en";renderAll();if(window.__motionRefresh)window.__motionRefresh();});
+document.getElementById("lang-fr").addEventListener("click",function(){LANG="fr";renderAll();if(window.__motionRefresh)window.__motionRefresh();});
+
+/* booking buttons: Google Form when BOOKING_FORM_URL is set, email until then */
+function applyBookingLinks(){
+  document.querySelectorAll(".js-book").forEach(function(a){
+    if(BOOKING_FORM_URL){
+      a.href=BOOKING_FORM_URL;a.target="_blank";a.rel="noopener";
+    }else{
+      var subj=a.getAttribute("data-subject")||"Booking request";
+      a.href="mailto:iqoyum08@gmail.com?subject="+encodeURIComponent(subj);
+      a.removeAttribute("target");
+    }
+  });
+}
+
+/* copy email */
+document.getElementById("copy-email").addEventListener("click",function(){
+  var done=function(){var toast=document.getElementById("toast");toast.textContent=T[LANG].copied;toast.classList.add("show");setTimeout(function(){toast.classList.remove("show");},2200);};
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText("iqoyum08@gmail.com").then(done,done);}
+  else{var ta=document.createElement("textarea");ta.value="iqoyum08@gmail.com";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");}catch(e){}document.body.removeChild(ta);done();}
+});
+
+/* scroll progress */
+var prog=document.getElementById("progress");
+function onScroll(){
+  var h=document.documentElement;
+  var max=h.scrollHeight-h.clientHeight;
+  prog.style.width=(max>0?(h.scrollTop/max*100):0)+"%";
+}
+window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+
+/* reveal on scroll */
+var io=new IntersectionObserver(function(es){
+  es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});
+},{threshold:.1});
+document.querySelectorAll(".reveal").forEach(function(el){io.observe(el);});
+
+renderAll();
+initViewFromHash();
+/* greet first-time visitors with the guide (dismissible, never blocks) */
+setTimeout(showWelcome,1250);
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+  "use strict";
+  var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  window.__reducedMotion=reduced;
+
+  /* ---------- loader (max ~1.2s, skippable, reduced-motion safe) ---------- */
+  var loader=document.getElementById("loader");
+  function hideLoader(){if(loader&&!loader.classList.contains("done")){loader.classList.add("done");setTimeout(function(){if(loader.parentNode)loader.parentNode.removeChild(loader);},600);}}
+  if(reduced){hideLoader();}
+  else{
+    setTimeout(hideLoader,1000);
+    var skip=document.getElementById("loader-skip");
+    if(skip)skip.addEventListener("click",hideLoader);
+    if(loader)loader.addEventListener("click",function(e){if(e.target===loader)hideLoader();});
+  }
+
+  /* ---------- particle network following the cursor (desktop, capped) ---------- */
+  (function particles(){
+    var fine=window.matchMedia("(pointer: fine)").matches;
+    if(reduced||!fine||window.innerWidth<760)return;
+    var cv=document.getElementById("particles");if(!cv)return;
+    var ctx=cv.getContext("2d");
+    var W=0,H=0,DPR=Math.min(window.devicePixelRatio||1,1.5);
+    var mouse={x:-9999,y:-9999},pts=[],trail=[],MAX=64,raf=null,running=true;
+    function resize(){
+      W=window.innerWidth;H=window.innerHeight;
+      cv.width=W*DPR;cv.height=H*DPR;cv.style.width=W+"px";cv.style.height=H+"px";
+      ctx.setTransform(DPR,0,0,DPR,0,0);
+    }
+    resize();
+    var rT;window.addEventListener("resize",function(){clearTimeout(rT);rT=setTimeout(resize,180);});
+    for(var i=0;i<MAX;i++)pts.push({x:Math.random()*window.innerWidth,y:Math.random()*window.innerHeight,vx:(Math.random()-.5)*.28,vy:(Math.random()-.5)*.28,r:Math.random()*1.6+.7});
+    window.addEventListener("mousemove",function(e){
+      mouse.x=e.clientX;mouse.y=e.clientY;
+      if(trail.length<26)trail.push({x:e.clientX,y:e.clientY,life:1,r:Math.random()*2+1});
+    },{passive:true});
+    document.addEventListener("mouseleave",function(){mouse.x=-9999;mouse.y=-9999;});
+    document.addEventListener("visibilitychange",function(){
+      running=!document.hidden;
+      if(running&&!raf)raf=requestAnimationFrame(frame);
+    });
+    function frame(){
+      raf=null;
+      if(!running)return;
+      ctx.clearRect(0,0,W,H);
+      var i,j,p,q,dx,dy,d;
+      for(i=0;i<pts.length;i++){
+        p=pts[i];
+        dx=p.x-mouse.x;dy=p.y-mouse.y;d=Math.sqrt(dx*dx+dy*dy);
+        if(d<130&&d>0.1){p.vx+=dx/d*.012;p.vy+=dy/d*.012;}
+        p.vx*=.985;p.vy*=.985;
+        if(Math.abs(p.vx)<.06)p.vx+=(Math.random()-.5)*.02;
+        if(Math.abs(p.vy)<.06)p.vy+=(Math.random()-.5)*.02;
+        p.x+=p.vx;p.y+=p.vy;
+        if(p.x<0)p.x=W;if(p.x>W)p.x=0;if(p.y<0)p.y=H;if(p.y>H)p.y=0;
+      }
+      ctx.lineWidth=1;
+      for(i=0;i<pts.length;i++)for(j=i+1;j<pts.length;j++){
+        p=pts[i];q=pts[j];dx=p.x-q.x;dy=p.y-q.y;
+        if(dx*dx+dy*dy<12100){
+          d=Math.sqrt(dx*dx+dy*dy);
+          ctx.strokeStyle="rgba(198,241,53,"+(0.10*(1-d/110)).toFixed(3)+")";
+          ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.stroke();
+        }
+      }
+      for(i=0;i<pts.length;i++){
+        p=pts[i];dx=p.x-mouse.x;dy=p.y-mouse.y;d=Math.sqrt(dx*dx+dy*dy);
+        ctx.fillStyle=d<160?"rgba(198,241,53,.75)":"rgba(198,241,53,.34)";
+        ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,6.2832);ctx.fill();
+        if(d<160){ctx.strokeStyle="rgba(198,241,53,"+(0.22*(1-d/160)).toFixed(3)+")";ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(mouse.x,mouse.y);ctx.stroke();}
+      }
+      for(i=trail.length-1;i>=0;i--){
+        p=trail[i];p.life-=.035;p.y-=.35;
+        if(p.life<=0){trail.splice(i,1);continue;}
+        ctx.fillStyle="rgba(198,241,53,"+(0.5*p.life).toFixed(3)+")";
+        ctx.beginPath();ctx.arc(p.x,p.y,p.r*p.life,0,6.2832);ctx.fill();
+      }
+      raf=requestAnimationFrame(frame);
+    }
+    raf=requestAnimationFrame(frame);
+  })();
+
+  /* ---------- GSAP scroll motion ---------- */
+  if(reduced||!window.gsap||!window.ScrollTrigger){
+    document.querySelectorAll(".count-num").forEach(function(el){el.textContent=el.getAttribute("data-count");});
+    return;
+  }
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.defaults({ease:"power3.out"});
+  document.querySelectorAll(".reveal").forEach(function(el){el.classList.add("in");});
+
+  /* hero intro, after the loader */
+  var intro=gsap.timeline({delay:.82});
+  intro.from(".hero-badges > *",{y:21,opacity:0,duration:.7,stagger:.09})
+    .from("h1 > span",{y:55,opacity:0,duration:.95,stagger:.13},"-=.4")
+    .from(".hero-sub",{y:34,opacity:0,duration:.8},"-=.55")
+    .from(".hero-ctas .btn",{y:21,opacity:0,duration:.65,stagger:.09},"-=.5")
+    .from(".journey",{y:21,opacity:0,duration:.7},"-=.4")
+    .from(".hero-ghost",{x:89,opacity:0,duration:1.2},"-=1");
+
+  /* pinned hero sequence on desktop; scrub parallax elsewhere */
+  var mm=gsap.matchMedia();
+  mm.add("(min-width: 900px)",function(){
+    var tl=gsap.timeline({scrollTrigger:{trigger:"#hero",start:"top 118px",end:"+=68%",scrub:.6,pin:true,anticipatePin:1}});
+    tl.to(".hero-ghost",{xPercent:-34,opacity:.25,ease:"none"},0)
+      .to("h1",{yPercent:-13,scale:.965,opacity:.22,ease:"none"},0)
+      .to(".hero-sub",{y:-34,opacity:0,ease:"none"},0)
+      .to(".hero-ctas",{y:-21,opacity:0,ease:"none"},0.08)
+      .to(".journey",{y:34,opacity:0,ease:"none"},0.12)
+      .to(".hero-badges",{y:-13,opacity:0,ease:"none"},0.05);
+    return function(){};
+  });
+  mm.add("(max-width: 899px)",function(){
+    gsap.to(".hero-ghost",{xPercent:-22,ease:"none",scrollTrigger:{trigger:"#hero",start:"top top",end:"bottom top",scrub:.5}});
+    gsap.to("h1",{yPercent:-6,opacity:.55,ease:"none",scrollTrigger:{trigger:"#hero",start:"top top",end:"bottom 30%",scrub:.5}});
+    return function(){};
+  });
+
+  /* parallax ghost + demo cards coming alive */
+  gsap.to(".demo-ghost",{xPercent:16,ease:"none",scrollTrigger:{trigger:"#demo",start:"top bottom",end:"bottom top",scrub:.6}});
+  gsap.utils.toArray(".demo-card").forEach(function(card,i){
+    gsap.from(card,{y:55,opacity:0,rotate:i%2? .6:-.6,duration:.95,
+      scrollTrigger:{trigger:card,start:"top 90%",once:true}});
+  });
+  gsap.utils.toArray(".ops").forEach(function(el,i){
+    gsap.from(el,{y:34,opacity:0,duration:.75,delay:i*.07,scrollTrigger:{trigger:".ops-strip",start:"top 88%",once:true}});
+  });
+
+  /* animated counters */
+  document.querySelectorAll(".count-num").forEach(function(el){
+    var target=+el.getAttribute("data-count"),obj={v:0};
+    gsap.to(obj,{v:target,duration:1.4,ease:"power2.out",
+      scrollTrigger:{trigger:el,start:"top 92%",once:true},
+      onUpdate:function(){el.textContent=Math.round(obj.v);}});
+  });
+
+  /* section headings + lines */
+  gsap.utils.toArray("section .sec-num").forEach(function(el){
+    gsap.from(el,{x:-21,opacity:0,duration:.7,scrollTrigger:{trigger:el,start:"top 90%",once:true}});
+  });
+  gsap.utils.toArray("section h2").forEach(function(el){
+    gsap.from(el,{y:42,opacity:0,duration:.9,scrollTrigger:{trigger:el,start:"top 90%",once:true}});
+  });
+  gsap.utils.toArray(".sec-sub,.about-lead,.about-p").forEach(function(el){
+    gsap.from(el,{y:26,opacity:0,duration:.8,scrollTrigger:{trigger:el,start:"top 92%",once:true}});
+  });
+  gsap.from(".contact",{scale:.96,y:34,opacity:0,duration:.95,scrollTrigger:{trigger:".contact",start:"top 90%",once:true}});
+  gsap.from(".eng-strip",{y:42,opacity:0,duration:.9,scrollTrigger:{trigger:".eng-strip",start:"top 90%",once:true}});
+  gsap.utils.toArray(".eng-badges span").forEach(function(el,i){
+    gsap.from(el,{y:16,opacity:0,duration:.55,delay:i*.06,scrollTrigger:{trigger:".eng-badges",start:"top 94%",once:true}});
+  });
+
+  /* dynamic grids (rebuilt on language switch) */
+  function dynamicReveals(){
+    ScrollTrigger.getAll().forEach(function(st){if(st.vars.id&&String(st.vars.id).indexOf("dyn")===0)st.kill();});
+    var els=gsap.utils.toArray(".gs-up,.fact,.handle-card,.edit-list li,.traits span,.stack-line span");
+    els.forEach(function(el,i){
+      var panel=el.closest?el.closest("[data-view-panel]"):null;
+      if(panel&&panel.hidden)return;
+      var r=el.getBoundingClientRect();
+      if(r.top<window.innerHeight*.92)return; /* already on screen: leave it */
+      gsap.from(el,{y:34,opacity:0,duration:.75,delay:(i%4)*.05,clearProps:"transform",
+        scrollTrigger:{id:"dyn-"+i,trigger:el,start:"top 92%",once:true}});
+    });
+    ScrollTrigger.refresh();
+  }
+  window.__motionRefresh=dynamicReveals;
+  dynamicReveals();
+
+  /* panel switch entrance */
+  var panelSeen={home:true};
+  window.__panelIn=function(name){
+    if(panelSeen[name]){ScrollTrigger.refresh();return;}
+    panelSeen[name]=true;
+    var els=document.querySelectorAll("#view-"+name+" .gs-up, #view-"+name+" .fact, #view-"+name+" .handle-card");
+    gsap.from(els,{y:34,opacity:0,duration:.7,stagger:.05,clearProps:"transform",onComplete:function(){ScrollTrigger.refresh();}});
+  };
+
+  /* magnetic micro-interaction on hero CTAs (fine pointers) */
+  if(window.matchMedia("(pointer: fine)").matches){
+    document.querySelectorAll(".hero-ctas .btn").forEach(function(btn){
+      btn.addEventListener("mousemove",function(e){
+        var r=btn.getBoundingClientRect();
+        gsap.to(btn,{x:(e.clientX-r.left-r.width/2)*.14,y:(e.clientY-r.top-r.height/2)*.22,duration:.4});
+      });
+      btn.addEventListener("mouseleave",function(){gsap.to(btn,{x:0,y:0,duration:.55,ease:"elastic.out(1,.45)"});});
+    });
+  }
+
+  window.addEventListener("load",function(){ScrollTrigger.refresh();});
+})();
+</script>
+</body>
+</html>
